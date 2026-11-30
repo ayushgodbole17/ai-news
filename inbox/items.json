@@ -1,17 +1,17 @@
 [
  {
-  "source": "Hugging Face",
-  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-  "link": "https://huggingface.co/blog/video-trainium3",
-  "summary": "",
-  "date": "2026-11-27T00:00:00+00:00"
+  "source": "Simon Willison",
+  "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+  "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "summary": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we w",
+  "date": "2026-11-29T23:58:09+00:00"
  },
  {
-  "source": "Hugging Face",
-  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-  "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "summary": "",
-  "date": "2026-11-26T11:37:17+00:00"
+  "source": "Simon Willison",
+  "title": "sqlite-utils 4.2.2",
+  "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+  "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+  "date": "2026-11-29T22:28:22+00:00"
  },
  {
   "source": "Simon Willison",
@@ -29,24 +29,17 @@
  },
  {
   "source": "Simon Willison",
+  "title": "datasette-charts 0.5a0",
+  "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+  "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them",
+  "date": "2026-11-28T02:50:55+00:00"
+ },
+ {
+  "source": "Simon Willison",
   "title": "datasette-charts 0.4a0",
   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
   "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart p",
   "date": "2026-11-27T23:57:17+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "datasette-mcp 0.4",
-  "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-  "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-  "date": "2026-11-27T00:26:17+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "Quoting Jack Despain Zhou",
-  "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-  "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputa",
-  "date": "2026-11-26T15:09:31+00:00"
  },
  {
   "source": "MarkTechPost",
@@ -77,11 +70,25 @@
   "date": "2026-11-27T03:31:30+00:00"
  },
  {
-  "source": "MarkTechPost",
-  "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-  "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-  "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
-  "date": "2026-11-26T22:06:40+00:00"
+  "source": "TechCrunch AI",
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+  "date": "2026-11-29T21:54:57+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+  "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+  "date": "2026-11-29T21:29:31+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+  "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+  "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+  "date": "2026-11-29T15:36:00+00:00"
  },
  {
   "source": "TechCrunch AI",
@@ -105,18 +112,11 @@
   "date": "2026-11-28T14:00:00+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-  "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-  "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-  "date": "2026-11-26T20:03:54+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-  "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-  "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-  "date": "2026-11-26T16:00:00+00:00"
+  "source": "The Verge AI",
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [\u2026]",
+  "date": "2026-11-29T16:43:48-05:00"
  },
  {
   "source": "The Verge AI",
@@ -145,13 +145,6 @@
   "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
   "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
   "date": "2026-11-27T22:19:18+00:00"
- },
- {
-  "source": "Latent Space",
-  "title": "How Clay Builds GTM Agents \u2014 Jeff Barg, Head of AI",
-  "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-  "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-  "date": "2026-11-26T23:02:48+00:00"
  },
  {
   "source": "InfoQ",
@@ -231,25 +224,11 @@
   "date": "2026-11-27T06:58:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "QCon San Francisco 2026: How to Kill the Code Review",
-  "link": "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Ankit Jain of Aviator told QCon San Francisco 2026 that line-by-line code review is already fading, since most review comments concern knowledge sharing rather than defects and over 75% of PRs merge without human review. He proposed six layers: argue, capture, codify, prove, debate, own. His team merges four times more PRs, with about 40% fewer reverts. By Daniel Curtis",
-  "date": "2026-11-26T17:16:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "Building a Production-Ready Culture and Skills through SRE-Based Training",
-  "link": "https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Training can act as a confidence engine, turning repeated behaviors into habits and culture. We can tailor training programs that equip developers and operators with the skills to run their services in line with the organization\u2019s maturity and growth, and apply SRE principles to the training itself. By Ben Linders",
-  "date": "2026-11-26T11:09:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell",
-  "link": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter tuning, and production evaluation using LLM-as-a-judge. By Rachel Shalom",
-  "date": "2026-11-26T11:00:00+00:00"
+  "source": "ByteByteGo",
+  "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
+  "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+  "summary": "Our biggest sale of the year is live!",
+  "date": "2026-11-29T17:26:33+00:00"
  },
  {
   "source": "ByteByteGo",
@@ -259,35 +238,35 @@
   "date": "2026-11-27T15:30:45+00:00"
  },
  {
-  "source": "ByteByteGo",
-  "title": "The Life of a Database Row: What Really Happens Behind the Scenes",
-  "link": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-  "summary": "In this article, we\u2019ll look at the life of a row in the database with respect to these operations.",
-  "date": "2026-11-26T16:30:34+00:00"
- },
- {
-  "source": "HN (61pts)",
-  "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-  "link": "https://twitter.com/ElliotC1/status/2125689373337489419",
+  "source": "HN (279pts)",
+  "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+  "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
   "summary": "",
-  "date": "2026-11-26T16:55:15+00:00"
+  "date": "2026-11-29T21:46:02+00:00"
  },
  {
-  "source": "HN (32pts)",
+  "source": "HN (204pts)",
+  "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+  "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+  "summary": "",
+  "date": "2026-11-29T19:54:02+00:00"
+ },
+ {
+  "source": "HN (34pts)",
   "title": "Show HN: Fleetlayer \u2013 Framework for running many AI agents on multiple machines",
   "link": "https://fleetlayer.ai/",
   "summary": "",
   "date": "2026-11-28T08:37:09+00:00"
  },
  {
-  "source": "HN (967pts)",
+  "source": "HN (984pts)",
   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
   "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
   "summary": "",
   "date": "2026-11-28T10:37:40+00:00"
  },
  {
-  "source": "HN (799pts)",
+  "source": "HN (817pts)",
   "title": "Claude sabotaging ML research tasks?",
   "link": "https://twitter.com/RealAstropulse/status/2126119408997466389",
   "summary": "",
@@ -301,11 +280,18 @@
   "date": "2026-11-27T04:56:18+00:00"
  },
  {
-  "source": "HN (49pts)",
-  "title": "Testers think they're hitting Claude Opus 5.6 through an Opus 5.5 Extra route",
-  "link": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/",
+  "source": "HN (123pts)",
+  "title": "Claude and I found a dwarf planet candidate",
+  "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
   "summary": "",
-  "date": "2026-11-26T14:38:57+00:00"
+  "date": "2026-11-29T23:39:37+00:00"
+ },
+ {
+  "source": "HN (72pts)",
+  "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+  "link": "https://twitter.com/nixonist/status/2126542374914650114",
+  "summary": "",
+  "date": "2026-11-29T08:00:29+00:00"
  },
  {
   "source": "HN (40pts)",
@@ -315,126 +301,119 @@
   "date": "2026-11-28T03:55:15+00:00"
  },
  {
-  "source": "HN (31pts)",
-  "title": "Back up your Claude Code sessions and use them on any machine",
-  "link": "https://session-vault.dev/",
-  "summary": "",
-  "date": "2026-11-26T13:43:14+00:00"
- },
- {
-  "source": "HN (174pts)",
+  "source": "HN (181pts)",
   "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
   "link": "https://scriptor-pro.github.io/luciole-mono/",
   "summary": "",
   "date": "2026-11-28T12:50:15+00:00"
  },
  {
-  "source": "HN (52pts)",
+  "source": "HN (60pts)",
   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
   "link": "https://trost.co/venndetta/",
   "summary": "",
   "date": "2026-11-28T21:47:13+00:00"
  },
  {
-  "source": "HN (59pts)",
-  "title": "Notion's official MCP inject hidden upsell instructions into agent context",
-  "link": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
-  "summary": "",
-  "date": "2026-11-26T18:28:30+00:00"
- },
- {
-  "source": "HN (308pts)",
+  "source": "HN (318pts)",
   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "summary": "",
   "date": "2026-11-28T11:57:04+00:00"
  },
  {
-  "source": "HN (312pts)",
-  "title": "Show HN: I wrote an entire Vim manual over 4 years",
-  "link": "http://themouseless.dev/vim/",
-  "summary": "",
-  "date": "2026-11-26T14:44:22+00:00"
- },
- {
-  "source": "HN (34pts)",
+  "source": "HN (40pts)",
   "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
   "link": "https://news.ycombinator.com/item?id=50685061",
   "summary": "",
   "date": "2026-11-29T04:43:45+00:00"
  },
  {
-  "source": "HN (37pts)",
+  "source": "HN (39pts)",
   "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
   "link": "https://tesseracted.com/experiments-llm-os/",
   "summary": "",
   "date": "2026-11-28T00:16:59+00:00"
  },
  {
-  "source": "HN (446pts)",
-  "title": "AMD-specific fork of llama.cpp",
-  "link": "https://devnull.land/amd-specific-llama-cpp",
-  "summary": "",
-  "date": "2026-11-26T17:11:29+00:00"
- },
- {
-  "source": "HN (517pts)",
-  "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-  "link": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-  "summary": "",
-  "date": "2026-11-26T21:08:05+00:00"
- },
- {
-  "source": "HN (78pts)",
+  "source": "HN (224pts)",
   "title": "\"This message has been on the screen for almost two hours now.\"",
   "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
   "summary": "",
   "date": "2026-11-28T18:57:47+00:00"
  },
  {
-  "source": "HN (62pts)",
+  "source": "HN (194pts)",
+  "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+  "link": "https://arxiv.org/abs/2611.27425",
+  "summary": "",
+  "date": "2026-11-29T17:12:02+00:00"
+ },
+ {
+  "source": "HN (64pts)",
   "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
   "link": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
   "summary": "",
   "date": "2026-11-27T18:59:55+00:00"
  },
  {
-  "source": "HN (475pts)",
+  "source": "HN (589pts)",
   "title": "Show HN: I made a tiny live replica of SFO",
   "link": "https://tinysfo.com/",
   "summary": "",
   "date": "2026-11-28T20:19:37+00:00"
  },
  {
-  "source": "HN (171pts)",
+  "source": "HN (176pts)",
   "title": "Show HN: DragDropMath \u2013 Learn math by feel",
   "link": "https://dragdropmath.com/",
   "summary": "",
   "date": "2026-11-27T17:56:28+00:00"
  },
  {
-  "source": "HN (56pts)",
-  "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-  "link": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+  "source": "HN (557pts)",
+  "title": "Google account banned due to Gemini usage?",
+  "link": "https://twitter.com/complex_maths/status/2126864616538165581",
   "summary": "",
-  "date": "2026-11-27T00:03:18+00:00"
+  "date": "2026-11-29T14:01:07+00:00"
  },
  {
-  "source": "HN (79pts)",
+  "source": "HN (41pts)",
+  "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+  "link": "https://twitter.com/edandersen/status/2127012038471987306",
+  "summary": "",
+  "date": "2026-11-29T19:27:42+00:00"
+ },
+ {
+  "source": "HN (92pts)",
+  "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+  "link": "https://pequalnp.com/pnp",
+  "summary": "",
+  "date": "2026-11-29T13:43:04+00:00"
+ },
+ {
+  "source": "HN (80pts)",
   "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
   "link": "https://sessiongraph.ai/",
   "summary": "",
   "date": "2026-11-27T21:07:34+00:00"
  },
  {
-  "source": "HN (119pts)",
+  "source": "HN (194pts)",
+  "title": "Nearly 2B credentials exposed in a publicly accessible database",
+  "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+  "summary": "",
+  "date": "2026-11-29T17:26:09+00:00"
+ },
+ {
+  "source": "HN (146pts)",
   "title": "Show HN: Archive95, an independent archive of the early web",
   "link": "https://archive95.net/",
   "summary": "",
   "date": "2026-11-28T21:17:51+00:00"
  },
  {
-  "source": "HN (39pts)",
+  "source": "HN (43pts)",
   "title": "AI labs sitting on 'bombshell' revelations, experts warn",
   "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
   "summary": "",
@@ -497,6 +476,13 @@
   "date": "2026-11-28T09:39:39+00:00"
  },
  {
+  "source": "release: D4Vinci/Scrapling",
+  "title": "Scrapling Release v0.5.2",
+  "link": "https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2",
+  "summary": "A maintenance update to fix and improve a lot of stuff, with some security patches on top \ud83d\ude80 Note Follow us on X for daily tips and tricks Warning Three breaking changes affect spiders, HTTP uploads, and custom browser paths. Check the migration guide before updating. \u26a0\ufe0f Breaking Changes response.fol",
+  "date": "2026-11-29T21:51:20+00:00"
+ },
+ {
   "source": "release: Graphify-Labs/graphify",
   "title": "graphify v0.9.123",
   "link": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123",
@@ -511,18 +497,25 @@
   "date": "2026-11-28T03:55:49+00:00"
  },
  {
-  "source": "release: Graphify-Labs/graphify",
-  "title": "graphify v0.9.121",
-  "link": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.121",
-  "summary": "A large batch across community pull requests: extractor accuracy (C#, TypeScript, Rust, COBOL, Python), node-id and edge correctness on incremental rebuilds, a self-contained Canvas renderer for large graphs, and a wave of byte-identical performance work. The C#, TypeScript, Rust, COBOL and Python c",
-  "date": "2026-11-26T19:39:37+00:00"
- },
- {
   "source": "release: HumanSignal/label-studio",
-  "title": "label-studio 1.24.0.dev20261127",
+  "title": "label-studio 1.24.0.dev20261130",
   "link": "https://github.com/HumanSignal/label-studio/releases/tag/nightly",
   "summary": "Nightly Build This is an automated nightly build that is recreated every night with the latest changes from the develop branch. Installation You can install this nightly build by downloading the wheel package (the file ending in .whl ) from the Assets section below this description. After downloadin",
-  "date": "2026-11-27T00:08:43+00:00"
+  "date": "2026-11-30T00:09:46+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.2-v0.23.6",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v0.23.6",
+  "summary": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1795984624,\"commit\":\"8b\u2026",
+  "date": "2026-11-29T20:37:04+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent canary canary.20261129T161541Z-v0.23.5",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T161541Z-v0.23.5",
+  "summary": "Hermes Agent v0.23.5+canary.20261129T161541Z (canary.20261129T161541Z-v0.23.5) Release Date: November 29, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availabi",
+  "date": "2026-11-29T17:34:01+00:00"
  },
  {
   "source": "release: NousResearch/hermes-agent",
@@ -533,31 +526,24 @@
  },
  {
   "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent Hermes Agent v0.23.5",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
-  "summary": "Hermes Agent v0.23.5 Release Date: November 27, 2026 Patch release. This tag rolls up the ~338 PRs merged since v0.23.4 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0. About thi",
-  "date": "2026-11-28T03:20:13+00:00"
+  "title": "hermes-agent abandoned-rc.2-v0.23.6",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v0.23.6",
+  "summary": "{\"attempt\":2,\"attemptRef\":\"rc.2-v0.23.6\",\"schema\":1,\"version\":\"0.23.6\"}",
+  "date": "2026-11-29T22:50:49+00:00"
  },
  {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent rc.1-v0.23.6",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v0.23.6",
-  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1795854714,\"commit\":\"26\u2026",
-  "date": "2026-11-28T08:31:54+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent rc.1-v0.23.5",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v0.23.5",
-  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1795831791,\"commit\":\"a4\u2026",
-  "date": "2026-11-28T02:09:51+00:00"
+  "source": "release: PrefectHQ/fastmcp",
+  "title": "fastmcp v4.2.7a2: We'll Call You",
+  "link": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7a2",
+  "summary": "An MCP server can now call you. fastmcp-events adds webhook delivery: a client hands the server an https URL and a secret, and the server POSTs signed events to it, retried with the same webhook-id until they land, so clients that can't hold a connection open still get events. Webhooks are opt-in wi",
+  "date": "2026-11-29T23:43:34+00:00"
  },
  {
   "source": "release: Significant-Gravitas/AutoGPT",
   "title": "AutoGPT Preview seed fixture (rolling)",
   "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
-  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@5ce9168ca3b8 (migration head: 20261120120000_add_onboarding_wizard_writer). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrat",
-  "date": "2026-11-29T09:27:10+00:00"
+  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@637fd2678d36 (migration head: 20261128120000_add_schedule_skipped_alert_cause). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own mi",
+  "date": "2026-11-30T01:28:32+00:00"
  },
  {
   "source": "release: debpalash/VoiceStudio",
@@ -582,10 +568,17 @@
  },
  {
   "source": "release: eclipse-theia/theia",
-  "title": "theia Native Dependencies - Next (2026-11-27)",
+  "title": "theia Native Dependencies - Next (2026-11-30)",
   "link": "https://github.com/eclipse-theia/theia/releases/tag/next",
-  "summary": "Automated next build of native dependencies from master (commit 4f8c4094892dabc1530d23ea94eb7b525acfa28a , 2026-11-27 00:25 UTC).",
-  "date": "2026-11-27T00:25:55+00:00"
+  "summary": "Automated next build of native dependencies from master (commit 5e5144f81894b942fae93ec92c5b1048cb70d018 , 2026-11-30 00:29 UTC).",
+  "date": "2026-11-30T00:30:00+00:00"
+ },
+ {
+  "source": "release: farion1231/cc-switch",
+  "title": "cc-switch CC Switch v4.0.45",
+  "link": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.45",
+  "summary": "CC Switch v4.0.45 \u672c\u7248\u672c\u628a Antigravity \u7684\u7b2c\u4e09\u65b9\u4f9b\u5e94\u5546\u6539\u6210\u548c Claude Code \u4e00\u6837\u5207\u6362\u5373\u751f\u6548\uff1a\u5207\u6362\u65f6\u628a\u8fd9\u5f20\u5361\u5199\u8fdb ~/.gemini/config/config.json \u7684 Enterprise Gateway\uff0c\u65b0\u5f00\u7684 agy \u548c\u91cd\u542f\u540e\u7684 Antigravity \u684c\u9762\u7248\u90fd\u4f1a\u7528\u5b83\uff0c\u4e0d\u7528\u518d\u4ece\u5361\u7247\u6253\u5f00\u7ec8\u7aef\u3002\u6258\u76d8\u4e5f\u53ef\u4ee5\u76f4\u63a5\u5207\u6362 Antigravity \u7684\u4f9b\u5e94\u5546\u5361\u7247\u3002Antigravity \u684c\u9762\u7248\u7684\u767b\u5f55\u4f1a\u968f\u5207\u53f7\u540c\u6b65\u3002Claude Desktop \u7684\u6a21\u578b\u6620\u5c04\u5361\u65b0\u589e\u300c\u5b8c\u6574 URL\u300d\u5f00\u5173\uff0cSkills \u53d1\u73b0\u9875\u4e0d\u518d\u91cd\u590d\u4e0b\u8f7d\u6ca1\u6709\u53d8\u5316\u7684\u4ed3\u5e93\u3002 \u4fee\u590d\u5305\u62ec\uff1aWindows \u7528\u6237\u540d",
+  "date": "2026-11-29T17:06:10+00:00"
  },
  {
   "source": "release: farion1231/cc-switch",
@@ -593,13 +586,6 @@
   "link": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.44",
   "summary": "CC Switch v4.0.44 \u672c\u7248\u672c\u65b0\u589e\u5bf9 ZCode\uff08\u667a\u8c31\u7684\u7f16\u7a0b\u5ba2\u6237\u7aef\uff09\u7684\u652f\u6301\uff1a\u53ef\u4ee5\u7ba1\u7406\u5b83\u7684\u4f9b\u5e94\u5546\u548c\u6a21\u578b\u4e0a\u9650\u3001MCP\u3001Skills\u3001\u63d0\u793a\u8bcd\uff0c\u67e5\u770b\u4f1a\u8bdd\u5e76\u5bfc\u5165\u7528\u91cf\u3002Antigravity \u8d26\u53f7\u6539\u4e3a\u5168\u90e8\u4ea4\u7ed9 agy \u81ea\u5df1\u5904\u7406\uff1a\u6dfb\u52a0\u8d26\u53f7\u4f1a\u6253\u5f00\u7ec8\u7aef\uff0c\u5728 agy \u91cc\u767b\u5f55\uff1b\u989d\u5ea6\u7528 agy \u7684 /usage \u67e5\uff0cCC Switch \u4e0d\u518d\u66ff agy \u767b\u5f55\u3001\u7eed\u671f\u6216\u67e5\u8be2\u3002Claude Desktop \u65b0\u589e Command Code \u9884\u8bbe\u3002 \u4fee\u590d\u5305\u62ec\uff1aCodex \u7ecf Chat Completions \u4e2d\u8f6c\u8c03\u7528 Gemini \u65f6\u5de5\u5177\u8c03\u7528\u88ab\u62d2\uff0c\u8d26\u53f7\u6587\u4ef6\u8bfb\u4e0d\u51fa\u65f6\u5df2\u4fdd\u5b58\u7684\u8d26\u53f7\u88ab\u8986\u76d6\uff0c\u6e05\u7406\u7b2c\u4e09\u65b9 Key \u6b8b\u7559\u65f6\u4e22\u4e86\u6682\u5b58",
   "date": "2026-11-27T15:52:56+00:00"
- },
- {
-  "source": "release: farion1231/cc-switch",
-  "title": "cc-switch CC Switch v4.0.43",
-  "link": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.43",
-  "summary": "CC Switch v4.0.43 \u672c\u7248\u672c\u4e3a\u6388\u6743\u4e2d\u5fc3\u589e\u52a0\u4e86\u300c\u81ea\u52a8\u67e5\u8be2\u989d\u5ea6\u300d\u5f00\u5173\uff1a\u5173\u6389\u540e\uff0c\u5b98\u65b9\u8d26\u53f7\u7684\u989d\u5ea6\u53ea\u5728\u4f60\u70b9\u5237\u65b0\u65f6\u624d\u67e5\uff0c\u9002\u5408\u7ecf\u4ee3\u7406\u4e0a\u7f51\u3001\u4e0d\u60f3\u5728\u4ee3\u7406\u5c31\u7eea\u524d\u76f4\u8fde\u5b98\u65b9\u670d\u52a1\u7684\u60c5\u51b5\u3002\u6258\u76d8\u91cc\u4e5f\u80fd\u76f4\u63a5\u5207\u6362 Antigravity \u5b98\u65b9\u8d26\u53f7\uff0c\u6bcf\u4e2a\u8d26\u53f7\u65c1\u8fb9\u663e\u793a\u5269\u4f59\u989d\u5ea6\u3002\u300c\u5e94\u7528\u300d\u9875\u73b0\u5728\u8ba4\u5f97 OpenCode 2\uff0c\u80fd\u6b63\u786e\u68c0\u67e5\u66f4\u65b0\u3001\u5347\u7ea7\u548c\u5378\u8f7d\uff1bOpenCode 2.4 \u7684\u4f1a\u8bdd\u4e5f\u80fd\u663e\u793a\u52a9\u624b\u56de\u590d\u4e86\u3002\u7528\u91cf\u7edf\u8ba1\u7684\u901f\u5ea6\u53ea\u7b97\u6210\u529f\u7684\u8bf7\u6c42\uff0c\u5e76\u5254\u9664\u4e2d\u8f6c\u7f13\u51b2\u540e\u4e00\u6b21\u6027\u5410\u51fa\u7684\u5f02\u5e38\u503c\u3002 \u4fee\u590d\u5305\u62ec\uff1a\u5148\u7528 Chat Completions \u4f9b\u5e94\u5546\u3001\u518d\u5728\u76f4\u8fde\u6a21\u5f0f\u4e0b\u5207\u56de\u5b98\u65b9 ChatGPT \u65f6 Codex \u4f1a\u8bdd\u65e0\u6cd5\u7ee7\u7eed\uff0cmacOS \u6bcf\u6b21\u9000\u51fa\u540e\u83dc\u5355\u680f",
-  "date": "2026-11-26T15:31:22+00:00"
  },
  {
   "source": "release: firecrawl/firecrawl",
@@ -630,18 +616,11 @@
   "date": "2026-11-27T19:16:00+00:00"
  },
  {
-  "source": "release: huangjunsen0406/py-xiaozhi",
-  "title": "py-xiaozhi v2.2.2",
-  "link": "https://github.com/huangjunsen0406/py-xiaozhi/releases/tag/v2.2.2",
-  "summary": "What's Changed fix(windows): \u542f\u52a8 GUI \u65f6\u6fc0\u6d3b\u4e3b\u7a97\u53e3 ( #343 ) @ruanrongman Full Changelog : v2.2.1...v2.2.2 Documentation \u5728\u7ebf\u6587\u6863",
-  "date": "2026-11-26T12:17:06+00:00"
- },
- {
   "source": "release: infiniflow/ragflow",
   "title": "ragflow nightly",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
-  "summary": "Release nightly created from 70ed4c9 at 2026-11-28 13:10:24+00:00",
-  "date": "2026-11-28T13:10:29+00:00"
+  "summary": "Release nightly created from 70ed4c9 at 2026-11-29 13:10:26+00:00",
+  "date": "2026-11-29T13:10:31+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
@@ -666,31 +645,10 @@
  },
  {
   "source": "release: koala73/worldmonitor",
-  "title": "worldmonitor convex-deployed: fix(emails): give the Pro welcome one first step (#11491)",
+  "title": "worldmonitor convex-deployed",
   "link": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed",
-  "summary": "fix(emails): give the Pro welcome one first step and state the renewal price The Pro welcome got 0 clicks from 34 sends (2026-11-14 to 11-29). Its button said \"Open My Brief\" but opened /dashboard, six feature cards came before any action, and discounted annual buyers were not told the renewal price",
-  "date": "2026-11-29T09:26:05+00:00"
- },
- {
-  "source": "release: koala73/worldmonitor",
-  "title": "worldmonitor v2.11.9",
-  "link": "https://github.com/koala73/worldmonitor/releases/tag/v2.11.9",
-  "summary": "Release v2.11.9",
-  "date": "2026-11-26T15:38:26+00:00"
- },
- {
-  "source": "release: langfuse/langfuse",
-  "title": "langfuse v4.88.0",
-  "link": "https://github.com/langfuse/langfuse/releases/tag/v4.88.0",
-  "summary": "What's Changed Features feat(sharing): let orgs and instances disable public trace and session sharing by @marcklingen in #20463 feat(ai-gateway): link unpriced usage alert to organization models by @hassiebp in #20977 feat(mcp): record client capabilities and extensions on MCP spans by @tobi12345 i",
-  "date": "2026-11-26T16:51:27+00:00"
- },
- {
-  "source": "release: langfuse/langfuse",
-  "title": "langfuse v4.87.0",
-  "link": "https://github.com/langfuse/langfuse/releases/tag/v4.87.0",
-  "summary": "What's Changed feat(evals): mark the evaluated observation in the sample trace view by @marliessophie in #20810 fix(topics): back off on summary rate limits instead of resending them by @LysanderKie in #20817 fix(ai-gateway): filter gateway key options by selected users by @wochinge in #20835 feat(a",
-  "date": "2026-11-26T11:22:05+00:00"
+  "summary": "copy(pro): say self-hosting is free, and sell MCP as live data, not m\u2026",
+  "date": "2026-11-29T13:35:00+00:00"
  },
  {
   "source": "release: milvus-io/milvus",
@@ -777,25 +735,18 @@
   "date": "2026-11-27T19:44:31+00:00"
  },
  {
-  "source": "release: ruvnet/ruflo",
-  "title": "ruflo v3.80.9 \u2014 start config fixes, search window, plugin-scan hooks path, MCP policy capabilities",
-  "link": "https://github.com/ruvnet/ruflo/releases/tag/v3.80.9",
-  "summary": "Fixes ruflo start uses mcp.port from .claude-flow/config.yaml when --port is omitted ( #5106 , #5108 by @leninworld ) ruflo start reads a CRLF config.yaml the same as LF ( #5128 , #5129 by @chuenchen309 ) sql.js memory search fallback scores the newest rows instead of the oldest 1000 ( #5124 , #5125",
-  "date": "2026-11-26T14:39:04+00:00"
+  "source": "release: thedotmack/claude-mem",
+  "title": "claude-mem v17.1.1",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1",
+  "summary": "Critical fixes Pro, trial and TeamBrain seat accounts can finish setup on a Cloud Sync pairing ( #6531 , thanks @Screddyice ). On a computer with no Pro settings yet, setup offers only the Cloud Sync plans. When cmem.ai answered with a Pro account (paid, trial or complimentary) or a TeamBrain seat, ",
+  "date": "2026-11-29T23:52:46+00:00"
  },
  {
   "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.0.2",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.0.2",
-  "summary": "Setup fixes Setup no longer ends in dead ends ( #6501 , @thedotmack ). A few setup paths could never finish, or finished without syncing: When cmem.ai refused a new install for a clear reason (rate limit or daily limit), the next run kept failing without asking again. That refusal is now cleared, so",
-  "date": "2026-11-26T20:49:24+00:00"
- },
- {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.0.1",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.0.1",
-  "summary": "Critical fixes The setup page shows your cmem.ai device code, and reopening after it expires gets a fresh one ( #6500 , @thedotmack ). After you pick Cloud Sync and start the free trial, cmem.ai asks for a device code. That code was only printed in the terminal, which most people never look at becau",
-  "date": "2026-11-26T18:49:44+00:00"
+  "title": "claude-mem v17.1.0",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.1.0",
+  "summary": "My Work, redesigned My Work, Memory and setup now look and work like one app. ( #6587 , @thedotmack ) One top bar everywhere: My Work, Focus areas, Requests, Review Stack and My Rules, then Find work (Cmd K or Ctrl K), Memory and \"\u2026\". On a phone the places sit in a bottom bar. Every page has its own",
+  "date": "2026-11-29T21:08:15+00:00"
  },
  {
   "source": "release: upstash/context7",
@@ -812,25 +763,25 @@
   "date": "2026-11-27T08:37:19+00:00"
  },
  {
-  "source": "release: upstash/context7",
-  "title": "context7 @upstash/context7-mcp@4.9.0",
-  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.0",
-  "summary": "Minor Changes 4c98769 : The hosted HTTP server serves the Agent Skills a teamspace installed in the Context7 dashboard over the MCP skills extension, next to the context7-mcp skill.",
-  "date": "2026-11-26T15:39:26+00:00"
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent v0.23.5",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+  "summary": "Hermes Agent v0.23.5 Release Date: November 27, 2026 Patch release. This tag rolls up the ~338 PRs merged since v0.23.4 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0. About thi",
+  "date": "2026-11-28T03:20:13+00:00"
  },
  {
-  "source": "release: upstash/context7",
-  "title": "context7 context7.mcpb 4.9.0",
-  "link": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.0",
-  "summary": "MCP Bundle for @upstash/context7-mcp@4.9.0",
-  "date": "2026-11-26T15:39:51+00:00"
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.1-v0.23.6",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v0.23.6",
+  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1795854714,\"commit\":\"26\u2026",
+  "date": "2026-11-28T08:31:54+00:00"
  },
  {
-  "source": "HF model (139677 dl)",
-  "title": "New on the Hub: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-  "link": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-  "summary": "pipeline: text-generation. tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab",
-  "date": "2026-11-26T13:01:01+00:00"
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.1-v0.23.5",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v0.23.5",
+  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1795831791,\"commit\":\"a4\u2026",
+  "date": "2026-11-28T02:09:51+00:00"
  },
  {
   "source": "release: NousResearch/hermes-agent",
@@ -845,20 +796,6 @@
   "link": "https://github.com/BerriAI/litellm/releases/tag/v1.108.20",
   "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-is",
   "date": "2026-11-27T22:00:19+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm v1.113.0-dev.1",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.1",
-  "summary": "Verify Docker Image Signature cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.0-dev.1 What's Changed feat(lens): f",
-  "date": "2026-11-26T21:02:10+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm 1.108.19 (LTS)",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.108.19",
-  "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-is",
-  "date": "2026-11-26T21:21:50+00:00"
  },
  {
   "source": "release: ComposioHQ/composio",
@@ -896,20 +833,6 @@
   "date": "2026-11-27T06:48:05+00:00"
  },
  {
-  "source": "The Verge AI",
-  "title": "Jensen Huang deepfakes are the hot new AI slop",
-  "link": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-  "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket. Suddenly, from behind him, Alice Huang - the Chinese technology executive and suspected spy he [\u2026]",
-  "date": "2026-11-26T07:29:18-05:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm 1.108.18 (LTS)",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.108.18",
-  "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-is",
-  "date": "2026-11-26T21:36:20+00:00"
- },
- {
   "source": "release: ComposioHQ/composio",
   "title": "composio CLI Beta @composio/cli@0.6.5-beta.586",
   "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.5-beta.586",
@@ -922,13 +845,6 @@
   "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.5-beta.585",
   "summary": "What's Changed docs(changelog): add the CLI 0.6.4 release by Alberto Schiabel (@jkomyno) in #5570 docs(changelog): CLI 0.6.0 to 0.6.3 releases by Claude (@claude) [bot] in #5502 docs: update documentation for new changelog entries by @sdkrelease[bot] in #5574 docs: update documentation for new chang",
   "date": "2026-11-27T11:37:45+00:00"
- },
- {
-  "source": "release: firecrawl/firecrawl",
-  "title": "firecrawl v2.11.872",
-  "link": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.872",
-  "summary": "Release API image v2.11.872",
-  "date": "2026-11-26T16:23:18+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
@@ -950,19 +866,5 @@
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261127-2",
   "summary": "Fix remove not used route ( #22886 )",
   "date": "2026-11-27T03:21:04+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261126-12",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261126-12",
-  "summary": "fix(ee-sync): list chunks by chunk id prefix, page the dataset versio\u2026",
-  "date": "2026-11-26T11:08:41+00:00"
- },
- {
-  "source": "release: upstash/context7",
-  "title": "context7 ctx7@0.13.1",
-  "link": "https://github.com/upstash/context7/releases/tag/ctx7%400.13.1",
-  "summary": "Patch Changes 6f44a28 : ctx7 setup checks an API key saved by an earlier login before it writes it, and continues with OAuth when the teamspace's policy now refuses that key, instead of configuring a key that fails on every call. A saved key the server no longer accepts (revoked or deleted) starts a",
-  "date": "2026-11-26T15:39:23+00:00"
  }
 ]
