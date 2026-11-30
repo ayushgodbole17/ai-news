@@ -1,5 +1,12 @@
 [
  {
+  "source": "Hugging Face",
+  "title": "Edge AI in wonderland",
+  "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "summary": "",
+  "date": "2026-11-30T11:16:32+00:00"
+ },
+ {
   "source": "Simon Willison",
   "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -54,6 +61,13 @@
   "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
   "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token appeared first on MarkTechPost .",
   "date": "2026-11-28T09:45:33+00:00"
+ },
+ {
+  "source": "MIT News",
+  "title": "A new model helps AI and humans team up effectively",
+  "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+  "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+  "date": "2026-11-30T00:00:00-05:00"
  },
  {
   "source": "TechCrunch AI",
@@ -134,6 +148,27 @@
  },
  {
   "source": "InfoQ",
+  "title": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
+  "link": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code. He explains how immutable data and pure functions enhance code quality, maintainability, and testability. By Uberto Barbini",
+  "date": "2026-11-30T11:00:00+00:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+  "link": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching. The release adds ensureStatic, navigation() and prefetch(), Turbopack improvements, React 19.3, and agent-based upgrade tooling. A security patch followed on October 14. By Daniel Curtis",
+  "date": "2026-11-30T06:46:00+00:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+  "link": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
+  "date": "2026-11-30T06:31:00+00:00"
+ },
+ {
+  "source": "InfoQ",
   "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
   "link": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
@@ -189,27 +224,6 @@
   "date": "2026-11-27T12:00:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
-  "link": "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-hop latency budgets, async fanout tradeoffs, thread pool sizing, caching, and circuit breakers. Learn actionable strategies to eliminate tail-latency bottlenecks and establish performance-first engineering practices. By Saranya Vedagiri",
-  "date": "2026-11-27T11:00:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "Article: Engineering Reliable Telematics from Smartphone Sensors",
-  "link": "https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectivity in a single device. But the convenience comes with a trade-off: device placement varies, sampling behavior is managed by the mobile platform, and measurements have different timing and coordinate semantics. This article explores a six-stage architecture to address these challenges. ",
-  "date": "2026-11-27T09:00:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window",
-  "link": "https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for users in France, the US and Canada. Users can choose among several models, and Mistral agreed to zero data retention. Beta feedback is mixed. By Daniel Curtis",
-  "date": "2026-11-27T06:58:00+00:00"
- },
- {
   "source": "ByteByteGo",
   "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
   "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
@@ -224,14 +238,14 @@
   "date": "2026-11-27T15:30:45+00:00"
  },
  {
-  "source": "HN (303pts)",
+  "source": "HN (478pts)",
   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
   "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
   "summary": "",
   "date": "2026-11-29T19:54:02+00:00"
  },
  {
-  "source": "HN (285pts)",
+  "source": "HN (289pts)",
   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
   "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
   "summary": "",
@@ -245,35 +259,21 @@
   "date": "2026-11-28T08:37:09+00:00"
  },
  {
-  "source": "HN (985pts)",
+  "source": "HN (991pts)",
   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
   "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
   "summary": "",
   "date": "2026-11-28T10:37:40+00:00"
  },
  {
-  "source": "HN (818pts)",
-  "title": "Claude sabotaging ML research tasks?",
-  "link": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-  "summary": "",
-  "date": "2026-11-27T08:28:08+00:00"
- },
- {
-  "source": "HN (213pts)",
-  "title": "\"What's Claude's fursona?\" and other questions",
-  "link": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-  "summary": "",
-  "date": "2026-11-27T04:56:18+00:00"
- },
- {
-  "source": "HN (212pts)",
+  "source": "HN (394pts)",
   "title": "Claude and I found a dwarf planet candidate",
   "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
   "summary": "",
   "date": "2026-11-29T23:39:37+00:00"
  },
  {
-  "source": "HN (73pts)",
+  "source": "HN (75pts)",
   "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
   "link": "https://twitter.com/nixonist/status/2126542374914650114",
   "summary": "",
@@ -287,28 +287,28 @@
   "date": "2026-11-28T03:55:15+00:00"
  },
  {
-  "source": "HN (181pts)",
+  "source": "HN (185pts)",
   "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
   "link": "https://scriptor-pro.github.io/luciole-mono/",
   "summary": "",
   "date": "2026-11-28T12:50:15+00:00"
  },
  {
-  "source": "HN (60pts)",
+  "source": "HN (61pts)",
   "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
   "link": "https://trost.co/venndetta/",
   "summary": "",
   "date": "2026-11-28T21:47:13+00:00"
  },
  {
-  "source": "HN (319pts)",
+  "source": "HN (321pts)",
   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "summary": "",
   "date": "2026-11-28T11:57:04+00:00"
  },
  {
-  "source": "HN (40pts)",
+  "source": "HN (42pts)",
   "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
   "link": "https://news.ycombinator.com/item?id=50685061",
   "summary": "",
@@ -322,14 +322,28 @@
   "date": "2026-11-28T00:16:59+00:00"
  },
  {
-  "source": "HN (242pts)",
+  "source": "HN (39pts)",
+  "title": "Porting Old Llamasoft Games to iOS",
+  "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+  "summary": "",
+  "date": "2026-11-29T23:37:49+00:00"
+ },
+ {
+  "source": "HN (227pts)",
+  "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+  "link": "https://news.ycombinator.com/item?id=50697631",
+  "summary": "",
+  "date": "2026-11-30T09:28:41+00:00"
+ },
+ {
+  "source": "HN (291pts)",
   "title": "\"This message has been on the screen for almost two hours now.\"",
   "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
   "summary": "",
   "date": "2026-11-28T18:57:47+00:00"
  },
  {
-  "source": "HN (204pts)",
+  "source": "HN (236pts)",
   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
   "link": "https://arxiv.org/abs/2611.27425",
   "summary": "",
@@ -343,7 +357,7 @@
   "date": "2026-11-27T18:59:55+00:00"
  },
  {
-  "source": "HN (591pts)",
+  "source": "HN (601pts)",
   "title": "Show HN: I made a tiny live replica of SFO",
   "link": "https://tinysfo.com/",
   "summary": "",
@@ -357,21 +371,28 @@
   "date": "2026-11-27T17:56:28+00:00"
  },
  {
-  "source": "HN (563pts)",
+  "source": "HN (583pts)",
   "title": "Google account banned due to Gemini usage?",
   "link": "https://twitter.com/complex_maths/status/2126864616538165581",
   "summary": "",
   "date": "2026-11-29T14:01:07+00:00"
  },
  {
-  "source": "HN (42pts)",
+  "source": "HN (48pts)",
   "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
   "link": "https://twitter.com/edandersen/status/2127012038471987306",
   "summary": "",
   "date": "2026-11-29T19:27:42+00:00"
  },
  {
-  "source": "HN (92pts)",
+  "source": "HN (37pts)",
+  "title": "Google CEO promises to review Gemini-related Google account bans",
+  "link": "https://twitter.com/sundarpichai/status/2127253022636130380",
+  "summary": "",
+  "date": "2026-11-30T05:12:15+00:00"
+ },
+ {
+  "source": "HN (94pts)",
   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
   "link": "https://pequalnp.com/pnp",
   "summary": "",
@@ -385,14 +406,14 @@
   "date": "2026-11-27T21:07:34+00:00"
  },
  {
-  "source": "HN (208pts)",
+  "source": "HN (255pts)",
   "title": "Nearly 2B credentials exposed in a publicly accessible database",
   "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
   "summary": "",
   "date": "2026-11-29T17:26:09+00:00"
  },
  {
-  "source": "HN (147pts)",
+  "source": "HN (153pts)",
   "title": "Show HN: Archive95, an independent archive of the early web",
   "link": "https://archive95.net/",
   "summary": "",
@@ -491,6 +512,13 @@
  },
  {
   "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent canary canary.20261130T065826Z-v0.23.5",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261130T065826Z-v0.23.5",
+  "summary": "Hermes Agent v0.23.5+canary.20261130T065826Z (canary.20261130T065826Z-v0.23.5) Release Date: November 30, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIX Windows ARM (arm64 / aarch64) MSIX Native install/chat smoke Download availabi",
+  "date": "2026-11-30T08:28:26+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
   "title": "hermes-agent rc.2-v0.23.6",
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v0.23.6",
   "summary": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1795984624,\"commit\":\"8b\u2026",
@@ -511,13 +539,6 @@
   "date": "2026-11-29T07:50:38+00:00"
  },
  {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent abandoned-rc.2-v0.23.6",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v0.23.6",
-  "summary": "{\"attempt\":2,\"attemptRef\":\"rc.2-v0.23.6\",\"schema\":1,\"version\":\"0.23.6\"}",
-  "date": "2026-11-29T22:50:49+00:00"
- },
- {
   "source": "release: PrefectHQ/fastmcp",
   "title": "fastmcp v4.2.7a2: We'll Call You",
   "link": "https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7a2",
@@ -528,8 +549,8 @@
   "source": "release: Significant-Gravitas/AutoGPT",
   "title": "AutoGPT Preview seed fixture (rolling)",
   "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
-  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@637fd2678d36 (migration head: 20261128120000_add_schedule_skipped_alert_cause). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own mi",
-  "date": "2026-11-30T01:28:32+00:00"
+  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@8e36219e2f35 (migration head: 20261128120000_add_schedule_skipped_alert_cause). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own mi",
+  "date": "2026-11-30T06:20:24+00:00"
  },
  {
   "source": "release: debpalash/VoiceStudio",
@@ -602,6 +623,13 @@
   "date": "2026-11-27T19:16:00+00:00"
  },
  {
+  "source": "release: ggml-org/whisper.cpp",
+  "title": "whisper.cpp v1.9.6",
+  "link": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6",
+  "summary": "Overview New version has been released. Nightly build: b5907 More info: dist : releases and versioning of ggml-org projects Changelog since v1.9.5 96ec4d9 ggml : revert 5922450 ( #4200 ) 5eaee0c ci : update CUDA 11.8.0 CUBLAS version to 11.11.3.6 ( #4195 ) 258bb62 ci : update deploy-examples-wasm wo",
+  "date": "2026-11-30T06:59:02+00:00"
+ },
+ {
   "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261130",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261130",
@@ -610,24 +638,45 @@
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow nightly",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
-  "summary": "Release nightly created from 70ed4c9 at 2026-11-29 13:10:26+00:00",
-  "date": "2026-11-29T13:10:31+00:00"
+  "title": "ragflow dev-20261130-4",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261130-4",
+  "summary": "Admin api key - stub ( #22994 )",
+  "date": "2026-11-30T10:19:40+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261127-7: refactor login command (#22927)",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261127-7",
-  "summary": "Signed-off-by: Jin Hai haijin.chn@gmail.com",
-  "date": "2026-11-27T12:45:18+00:00"
+  "title": "ragflow dev-20261130-3",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261130-3",
+  "summary": "Fix: drop the agentic mode description from the reasoning selector (#\u2026",
+  "date": "2026-11-30T08:29:35+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261130-2",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261130-2",
+  "summary": "Feat: Add a \"back\" button to the detail page to allow navigation back\u2026",
+  "date": "2026-11-30T05:18:14+00:00"
  },
  {
   "source": "release: koala73/worldmonitor",
   "title": "worldmonitor convex-deployed",
   "link": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed",
-  "summary": "fix(billing): grant both plans' features to a Pro Business holder who\u2026",
-  "date": "2026-11-30T02:40:34+00:00"
+  "summary": "feat(investigations): shadow foundation, zero-day sensor sandbox, and\u2026",
+  "date": "2026-11-30T10:57:01+00:00"
+ },
+ {
+  "source": "release: meilisearch/meilisearch",
+  "title": "meilisearch latest",
+  "link": "https://github.com/meilisearch/meilisearch/releases/tag/latest",
+  "summary": "Latest stable release of Meilisearch",
+  "date": "2026-11-30T09:10:12+00:00"
+ },
+ {
+  "source": "release: meilisearch/meilisearch",
+  "title": "meilisearch v1.59.0 \ud83e\udde9",
+  "link": "https://github.com/meilisearch/meilisearch/releases/tag/v1.59.0",
+  "summary": "\u2728 Enhancement Extend the available _vector filters provided by the multimodal experimental feature by @ManyTheFish in #6701 Two new filter are available to help the debugging of the embedding phase of the indexing process: _vectors.{embedder_name}.renderingError EXIST : provides the list of document",
+  "date": "2026-11-30T09:44:36+00:00"
  },
  {
   "source": "release: milvus-io/milvus",
@@ -635,13 +684,6 @@
   "link": "https://github.com/milvus-io/milvus/releases/tag/v3.0.7",
   "summary": "Release note is coming soon...",
   "date": "2026-11-30T03:56:50+00:00"
- },
- {
-  "source": "release: milvus-io/milvus",
-  "title": "milvus pkg/v3.0.7",
-  "link": "https://github.com/milvus-io/milvus/releases/tag/pkg%2Fv3.0.7",
-  "summary": "enhance: [3.0] Propagate caller context in console metadata handlers \u2026",
-  "date": "2026-11-27T10:36:13+00:00"
  },
  {
   "source": "release: mlflow/mlflow",
@@ -652,45 +694,52 @@
  },
  {
   "source": "release: modelcontextprotocol/servers",
-  "title": "servers v2.6.0",
-  "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
-  "summary": "Security fixes v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade mcp-server-git to 2026.11.27, @modelcontextprotocol/server-memory to 2.2.2 and mcp-server-fetch to 2026.11.27; on Windows, also @modelcontextprotocol/server-filesystem to 2.4.1.",
-  "date": "2026-11-27T09:58:10+00:00"
- },
- {
-  "source": "release: modelcontextprotocol/servers",
   "title": "servers v2.5.0",
   "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0",
   "summary": "Security fixes v2.5.0 fixes eight vulnerabilities in three servers. Upgrade mcp-server-git to 2026.11.18, @modelcontextprotocol/server-filesystem to 2.4.0 and @modelcontextprotocol/server-everything to 2.3.1. Package Affected Fixed in mcp-server-git through 2026.11.11 2026.11.18 @modelcontextprotoco",
   "date": "2026-11-27T21:07:33+00:00"
  },
  {
+  "source": "release: morluto/rea",
+  "title": "rea rea-release-attempt/fc6867c5145d81031fe7637a56b75e4b720f20c9: chore(main): release rea-agents 7.0.0 (#15143)",
+  "link": "https://github.com/morluto/rea/releases/tag/rea-release-attempt%2Ffc6867c5145d81031fe7637a56b75e4b720f20c9",
+  "summary": "chore(main): release rea-agents 6.11.0 chore(release): finalize REA 7.0.0 notes and metadata chore(release): format the 7.0.0 contribution inventory docs(release): highlight firmware and embedded CPU support Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+  "date": "2026-11-30T04:07:05+00:00"
+ },
+ {
+  "source": "release: morluto/rea",
+  "title": "rea rea-agents: v7.0.0",
+  "link": "https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0",
+  "summary": "7.0.0 (2026-11-30) Highlights Large analyses stay usable in agent sessions. REA can return a compact answer and keep the complete Evidence available to page, including partial observations from failed calls. Focused CLI commands and MCP sessions load less at startup. Native readers use bounded file ",
+  "date": "2026-11-30T04:45:17+00:00"
+ },
+ {
   "source": "release: n8n-io/n8n",
   "title": "n8n stable",
   "link": "https://github.com/n8n-io/n8n/releases/tag/stable",
-  "summary": "2.49.8 (2026-11-27)",
-  "date": "2026-11-27T08:19:18+00:00"
+  "summary": "2.49.9 (2026-11-30) Bug Fixes core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45454 ) ( f243df4 ) core: Assign binary data stored before its execution to that execution ( #45520 ) ( a2a08c2 ) core: Stop retrying permanent LLM provider errors ( #45465 ) ( 03572a7 ) core",
+  "date": "2026-11-30T08:19:28+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
-  "title": "n8n n8n@2.50.3",
-  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.3",
-  "summary": "2.50.3 (2026-11-27) Bug Fixes editor: Show a stopped agent chat run as a status line ( #45273 ) ( a5310b6 ) Features editor: Show thinking and tool calls in one shared activity trace ( #45370 ) ( 3aff99e )",
-  "date": "2026-11-27T08:20:30+00:00"
+  "title": "n8n n8n@2.50.4",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.4",
+  "summary": "2.50.4 (2026-11-30) Bug Fixes ai-builder: Use approval modes in Assistant threads that build agents ( #45547 ) ( d5e5c89 ) core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45453 ) ( 2092b93 ) core: Assign binary data stored before its execution to that execution ( #4551",
+  "date": "2026-11-30T08:21:58+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
-  "title": "n8n n8n@2.49.8",
-  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.8",
-  "summary": "2.49.8 (2026-11-27)",
-  "date": "2026-11-27T08:20:49+00:00"
+  "title": "n8n n8n@2.49.9",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.9",
+  "summary": "2.49.9 (2026-11-30) Bug Fixes core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45454 ) ( f243df4 ) core: Assign binary data stored before its execution to that execution ( #45520 ) ( a2a08c2 ) core: Stop retrying permanent LLM provider errors ( #45465 ) ( 03572a7 ) core",
+  "date": "2026-11-30T08:21:05+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
   "title": "n8n beta",
   "link": "https://github.com/n8n-io/n8n/releases/tag/beta",
-  "summary": "2.50.3 (2026-11-27) Bug Fixes editor: Show a stopped agent chat run as a status line ( #45273 ) ( a5310b6 ) Features editor: Show thinking and tool calls in one shared activity trace ( #45370 ) ( 3aff99e )",
-  "date": "2026-11-27T08:19:04+00:00"
+  "summary": "2.50.4 (2026-11-30) Bug Fixes ai-builder: Use approval modes in Assistant threads that build agents ( #45547 ) ( d5e5c89 ) core: Ask the caller to reconnect when the OAuth2 refresh token is rejected ( #45453 ) ( 2092b93 ) core: Assign binary data stored before its execution to that execution ( #4551",
+  "date": "2026-11-30T08:20:27+00:00"
  },
  {
   "source": "release: ruvnet/ruflo",
@@ -728,25 +777,445 @@
   "date": "2026-11-29T21:08:15+00:00"
  },
  {
-  "source": "release: upstash/context7",
-  "title": "context7 @upstash/context7-mcp@4.9.1",
-  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.1",
-  "summary": "Patch Changes 41f84a1 : The hosted HTTP server sends the version of the snapshots it holds in X-Context7-Snapshot-Version , so polls without a change skip the download again.",
-  "date": "2026-11-27T08:36:51+00:00"
+  "source": "release: volcengine/OpenViking",
+  "title": "OpenViking OpenViking SuperAgent 0.5.7-preview",
+  "link": "https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.7-preview",
+  "summary": "Install macOS / Linux / WSL2 (this version): curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.7-preview/install.sh | sh -s -- --version 0.5.7-preview Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separatel",
+  "date": "2026-11-30T08:00:29+00:00"
  },
  {
-  "source": "release: upstash/context7",
-  "title": "context7 context7.mcpb 4.9.1",
-  "link": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.1",
-  "summary": "MCP Bundle for @upstash/context7-mcp@4.9.1",
-  "date": "2026-11-27T08:37:19+00:00"
+  "source": "arXiv",
+  "title": "Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition",
+  "link": "https://arxiv.org/abs/2611.35000",
+  "summary": "Traditional evaluation of language models (LM) for automatic speech recognition (ASR) uses either the information theoretic -motivated perplexity (PPL) or the word error rate (WER) --- measured by plugging the model in a speech recognizer. It is a well known fact that WER and PPL and poorly correlated. The main reason is probably the fact that PPL measures the predictive power of the LM on correct",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic",
+  "link": "https://arxiv.org/abs/2611.35185",
+  "summary": "Published word error rates (WER) for dialectal Arabic speech recognition are hard to compare, because text normalisation, decoding settings and data splits often go unreported. For practitioners who choose a model for real users, this matters. We re-evaluate Whisper on Sudanese Arabic with a fully specified protocol. (1) An independent run of a public fine-tuned checkpoint reproduces its reported ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "An Eight-Layer Framework for Synthetic ATC Speech Generation: Real-First ASR Adaptation and Operational Information Preservation at KDAB",
+  "link": "https://arxiv.org/abs/2611.35366",
+  "summary": "Airport-specific automatic speech recognition (ASR) depends on verified local recordings, which are costly to transcribe. An eight-layer framework generates synthetic air traffic control speech by linking each operational scenario and reference transcript to its speech-synthesis settings and radio-channel treatment. Using 963 verified transmissions from Daytona Beach International Airport (KDAB), ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Prominence and Boundary Strength Modulation in Speech Synthesis",
+  "link": "https://arxiv.org/abs/2611.36104",
+  "summary": "In Text-to-Speech synthesis (TTS), the prediction and control of prosody from text is a difficult challenge. Previous studies have shown that prosodic annotations from an oracle benefit TTS models, improve their prosodic rendering as well as their controllability, and can be predicted solely from text. In this paper, we investigate different strategies of prosodic modulation and control in a FastS",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Efficient domain-adaptation of Whisper on resource constrained devices",
+  "link": "https://arxiv.org/abs/2611.36405",
+  "summary": "Mobile speech recognition presents a persistent dilemma: rely on complex and expensive domain-specifically tuned cloud infrastructure or deploy generic on-device models that suf- fer from poor domain adaptation. The evolution of edge devices in terms of computational capabilities opens new avenues to bridge this gap. Achieving the high accuracy of resource- intensive cloud systems on constrained e",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "An evaluation study of consonants in synthetic speech: fricatives stand out",
+  "link": "https://arxiv.org/abs/2611.36516",
+  "summary": "Text-to-speech (TTS) quality is conventionally assessed at the utterance level, which does not localise where synthetic speech departs from human speech. Earlier work on one speaker and older systems implicated fricatives, and we test whether this generalises. We compare human speech with 11 TTS systems, three of which clone a voice, on two corpora (VCTK with 30 speakers, and LJSpeech) and five ph",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study",
+  "link": "https://arxiv.org/abs/2611.36616",
+  "summary": "Medical note transcription converts medical conversations or notes into structured fields, such as drug names, doses, and frequencies. Tools like cTAKES, Med7, and systems based on large language models (LLMs) are used for this task to reduce labor costs and increase throughput. In practice, the input to these systems may contain errors, for example from speech recognition. How do existing AI-base",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding",
+  "link": "https://arxiv.org/abs/2611.36921",
+  "summary": "Residual Vector Quantization (RVQ) is widely used in neural codecs to improve quantization accuracy through multi-stage residual quantization in the latent space. We propose WaveRVQ, which recursively reconstructs waveforms by computing residuals in the waveform domain rather than the latent space. At each iteration, the residual between the input and reconstructed waveforms is processed by the en",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Hierarchical Permutation Consistency Learning for Self-Conditioned End-to-End Speaker Diarization",
+  "link": "https://arxiv.org/abs/2611.37193",
+  "summary": "Self-conditioned (SC) end-to-end neural diarization (EEND) iteratively refines speaker predictions across layers. However, conventional layer-wise permutation invariant training (PIT) independently determines the optimal speaker permutation at each layer. This layer-specific permutation selection causes hierarchical permutation inconsistency (HPI), propagating permutation noise into the SC path an",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+  "link": "https://arxiv.org/abs/2611.37197",
+  "summary": "Text-to-speech (TTS) models learn pronunciation from transcribed speech but must read written text, whose vocabulary is often rare in speech. This gap is especially severe in Japanese, where many written kanji words are rarely spoken and hard to read from their characters. We quantify this gap and bridge it with large-scale synthetic speech. Comparing 247k hours of podcast transcripts with written",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
+  "link": "https://arxiv.org/abs/2611.37415",
+  "summary": "Automatic speech recognition (ASR) systems are increasingly employed to transcribe real-life spoken interactions. The outputs of these systems are known to contain errors, though developers often report only overall error rates which conceal vital information about the errors and their impacts on the transcript. The current article applies linguistic and phonetic analysis to errors produced by a s",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
+  "link": "https://arxiv.org/abs/2611.37690",
+  "summary": "There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions. ASR systems consistently perform less well with spontaneous speech compared with planned speech. Using a dataset of thirteen adult males of non-standard varieties of British English, we provide a linguistic evaluation of by-speaker ASR performance, analysing disflu",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents",
+  "link": "https://arxiv.org/abs/2611.35621",
+  "summary": "Enabling agent skills to autonomously refine reusable knowledge is a central challenge in adapting large language model (LLM) agents to real-world applications. Recent work treats skills as trainable external parameters, following the iterative optimization paradigm of deep learning. However, these methods typically optimize a single skill across tasks, so revisions that benefit one task group can",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+  "link": "https://arxiv.org/abs/2611.35645",
+  "summary": "Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subse",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "NFTBench: LLM Agents on Executable NFT Tasks",
+  "link": "https://arxiv.org/abs/2611.35667",
+  "summary": "Non-fungible tokens (NFTs) originally represented asset ownership under ERC-721. Subsequent standards introduce programmable rights, such as time-limited usage and control over associated assets. These extensions make NFT instructions state-dependent, requiring LLM agents to reason about contract states and signing permissions. However, existing blockchain agent benchmarks primarily evaluate trans",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "TIMA: Test-Time Internalization for Agentic Memory",
+  "link": "https://arxiv.org/abs/2611.35707",
+  "summary": "Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+  "link": "https://arxiv.org/abs/2611.35727",
+  "summary": "When an action fails, an LLM agent retains the action text and its feedback in the context used for subsequent decisions. We study the downstream impact of this retained content as the Cost of Failure. We define Error Token Density (ETD) as the fraction of an interaction history occupied by execution-failure content. On natural ALFWorld rollouts from Qwen3-8B, success is 40.1% at zero ETD and 6.7%",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
+  "link": "https://arxiv.org/abs/2611.35777",
+  "summary": "AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open how to aggregate and propagate uncertainty across different types of actions within an agent trajectory. We formulate UQ for LLM agents as Ba",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+  "link": "https://arxiv.org/abs/2611.35886",
+  "summary": "LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw-lineage agent runtimes that we audit check only whether a message may reach the agent and pass each instruction to the model as plain text, so the model makes almost every authorization decision with insufficient evidence. We p",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+  "link": "https://arxiv.org/abs/2611.36134",
+  "summary": "LLM agents solve complex tasks through long-horizon interactions with APIs and tools. Existing evaluations primarily measure end-to-end task success or assess individual tool-use capabilities separately, leaving their downstream effects on task completion less understood. Meanwhile, growing efforts to improve tool use across complex tasks highlight the need to identify which capabilities most affe",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Learning When Skills Work: Boundary-Aware Composition for LLM Agents",
+  "link": "https://arxiv.org/abs/2611.36142",
+  "summary": "Skill optimization enhances agent capabilities by iteratively refining reusable skill instructions from execution feedback. Guided by distinct strategies and priorities, different optimization methods yield specialized skills that each excel at specific behaviors. Skill composition has therefore been explored to consolidate these skills into a unified one. However, existing composition approaches ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+  "link": "https://arxiv.org/abs/2611.36322",
+  "summary": "LLM agents solve a wide range of digital tasks, and benchmarks now report high success on requests that span several applications and many steps. However, much of that work is repetitive: a user asks for the same kind of change again and again, such as moving an alarm or rescheduling a meeting, with different data but a familiar procedure. Running the full agent for every instance is therefore exp",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
+  "link": "https://arxiv.org/abs/2611.36351",
+  "summary": "Games are a compelling showcase for frontier coding agents. The result is immediately visible and playable, while building a complete game demands long-horizon visual coding and spatial reasoning. Existing game-generation benchmarks often focus on end-to-end performance. In a finished game, the effects of many interdependent decisions are difficult to disentangle, making it hard to measure individ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "OASIS: Static and Dynamic OpenAPI Specification Inference",
+  "link": "https://arxiv.org/abs/2611.36386",
+  "summary": "OpenAPI specifications are crucial in black-box testing. Yet, many services have no specifications, or the specifications are incorrect. Existing tools for specification generation read the source code or the documentation, but do not utilize the dynamic view of the system. We present OASIS, an OpenAPI specification generation tool that drafts a specification from the static source code and then v",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+  "link": "https://arxiv.org/abs/2611.35031",
+  "summary": "Defenses that rewrite a language model's prompt or check its response are cheap and usually evaluated against a fixed set of attack prompts. That leaves out the attacker who tries again. We compare training-free defenses on two open-weight models under a fixed benchmark and under an attacker allowed ten attempts. Attack success rises by 8 to 40 percentage points once the attacker may try again, so",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees",
+  "link": "https://arxiv.org/abs/2611.35088",
+  "summary": "As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital. Current methods treat abstention mostly as a single-turn problem, rather than a conversational one. This issue is of particular importance for securing LLMs against adversarial threats, which have recently shifted from single-turn attacks to sophisticated conver",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+  "link": "https://arxiv.org/abs/2611.35150",
+  "summary": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-fl",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking",
+  "link": "https://arxiv.org/abs/2611.35163",
+  "summary": "AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier. Here, we study clustering-based stateful classifiers, which judge groups of similar queries. We show that stateful classifiers are more robust to lead",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ReSAT: Training LLMs Resistant against Refusal Ablation Attacks",
+  "link": "https://arxiv.org/abs/2611.35313",
+  "summary": "Open-weight language models allow downstream users to modify internal computations as well as prompts, creating a distinct challenge for preserving learned safeguards. We investigate whether safety training protects refusal and safety against the removal of multiple activation directions, rather than just one. We introduce Refusal Subspace Ablation, an attack that selects complementary directions ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models",
+  "link": "https://arxiv.org/abs/2611.36390",
+  "summary": "Fine-tuning enables general-purpose language models to adapt to specific tasks and align with human preferences such as safety and truthfulness. Existing work has examined the representational changes induced by this process, yet it remains unclear how earlier representations remain functionally usable after training. We find that fine-tuned models retain backward compatibility with their precurso",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection",
+  "link": "https://arxiv.org/abs/2611.36530",
+  "summary": "Large language model (LLM) agents are increasingly deployed to orchestrate complex workflows, autonomously invoking tools that interact with filesystems, network services, and execution environments. This autonomy exposes agents to indirect prompt injection (IPI): adversaries embed malicious instructions in retrieved content, requiring no access to the user or the model. Existing defenses operate ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security",
+  "link": "https://arxiv.org/abs/2611.36622",
+  "summary": "Prompt injection attacks attempt to override application-provided instructions and redirect Large Language Models (LLMs) towards attacker-specified behaviour, posing an Artificial Intelligence (AI) security threat. Defending against these attacks commonly involves classifiers that distinguish malicious from benign prompts. However, existing classifiers often achieve high accuracy on datasets whose",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills",
+  "link": "https://arxiv.org/abs/2611.36904",
+  "summary": "We introduce Paper2Skill, a framework for converting jailbreak research into reusable evaluation Skills through evidence-grounded compilation. Integrating published methods into automated evaluation requires substantial manual effort to recover attack mechanisms, applicability conditions, and interaction strategies from heterogeneous descriptions. Paper2Skill extracts an attack-chain IR, determini",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "An Account of Guardrail Validation via Conformal Prediction: What Works, What Does Not",
+  "link": "https://arxiv.org/abs/2611.37059",
+  "summary": "A guardrail classifier can be certified against a threat model measured from an attacker one can run, using a split-conformal radius, and scored by certified harmful coverage (CHC): of the harmful prompts the guard already fires on, the fraction it also certifies, at a fixed $5\\%$ benign false-positive rate. On a public toxicity guard this reaches $0.374$, and we ask what the missing $0.626$ consi",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection",
+  "link": "https://arxiv.org/abs/2611.37071",
+  "summary": "Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI). These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs. However, existing defenses are predominantly designed and evaluated in isolation, leaving their behavior under composition poorly understood. In a defense stack, upstream defen",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Capturing Design Intent Before The Code",
+  "link": "https://arxiv.org/abs/2611.35056",
+  "summary": "Generative AI is transforming software development, but its impact on early stage engineering practices remains limited. This contributes to a growing disconnect between architectural intent and implementation. To this end, this research introduces Sdlicit as a knowledge-grounded multi-agent framework designed to enforce traceability across software engineering artifacts throughout the design phas",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Finding the Parallels: A Path to Evaluating Summarization from Low-Resource Languages",
+  "link": "https://arxiv.org/abs/2611.35264",
+  "summary": "Across benchmarks, large language models have demonstrated impressive summarization capabilities for high-resource languages. In contrast, summarization benchmarks are largely unavailable for low-resource languages. This scarcity poses a challenge for both evaluating LLM summarization capabilities and measuring the effectiveness of LLM-as-a-Judge approaches in these languages. However, previous wo",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "UniCoRn: A Benchmark for Unified Compression and Reranking",
+  "link": "https://arxiv.org/abs/2611.35302",
+  "summary": "Reranking and context compression are complementary strategies for identifying relevant document context in retrieval-augmented generation. Despite recent methods that combine both, their joint evaluation remains limited. Existing benchmarks measure end-task accuracy in clean retrieval settings, revealing little about why methods fail or how compression interacts with reranking. We introduce UniCo",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports and Its Protocol-Sensitive Evaluation",
+  "link": "https://arxiv.org/abs/2611.35619",
+  "summary": "Policy researchers need answers from long Korean reports that point to the passages behind them. We present MARO, a multi-agent retrieval-augmented generation (RAG) system that answers Korean policy questions from 245 regional policy-research reports. Five language-model agents plan the question, retrieve passages through dense search and an ontology-guided knowledge graph, select among candidate ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Federated Agentic RAG for Service Policy Consultation",
+  "link": "https://arxiv.org/abs/2611.35738",
+  "summary": "Policy consultation is conditional generation over a dialogue state, retrieved policy evidence, and user attributes. In centralized agentic Retrieval-Augmented Generation (RAG), the same inference context is often used for domain routing, evidence extraction, query-history use, user-attribute release, and answer synthesis. This couples inputs with different roles and risks. It also makes each turn",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts",
+  "link": "https://arxiv.org/abs/2611.35803",
+  "summary": "In retrieval-augmented generation (RAG), knowledge conflicts arise when retrieved contexts disagree with each other or with the model's parametric memory. Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a standard approach to address such conflicts. However, existing RLVR-based methods are typically formulated under a single-conflict assumption. In realistic mixed-conflict set",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Machine Learning-Driven RAG System Design",
+  "link": "https://arxiv.org/abs/2611.36150",
+  "summary": "Retrieval-Augmented Generation (RAG) has become a standard approach for grounding large language models in external knowledge, yet its performance depends critically on a large number of interacting design choices. Systematic optimization of these choices remains costly, as each configuration must be evaluated through full pipeline execution. In this work, we propose to treat RAG optimization as a",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG",
+  "link": "https://arxiv.org/abs/2611.36349",
+  "summary": "In retrieval-augmented generation (RAG) scenarios, the prefill delay of long inputs to large language models (LLMs) is the dominant component of the time-to-first-token (TTFT). Reusing KV caches across different LLM inputs reduces this cost, but the resulting cross-context mismatch on reused chunks significantly degrades answer quality as it propagates through prefill attention into decode-time lo",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Search-Tree-Grounded Explanations for Chess",
+  "link": "https://arxiv.org/abs/2611.36459",
+  "summary": "Chess engines reliably identify strong moves but provide limited natural-language justification, whereas large language models (LLMs) communicate fluently but remain unreliable at chess search. We present TRACE-Chess, a training-free framework that separates search-based evidence discovery from explanation generation. Given a chess position, a chess engine constructs a search tree, which is augmen",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Scrutinizing the Scrutinizer: Reward-Aligned RAG Generators Learn to Game Reference-Free Judges",
+  "link": "https://arxiv.org/abs/2611.36485",
+  "summary": "Reference-free judges are increasingly used not only to evaluate retrieval-augmented generation (RAG) systems but to guide their training. We align RAG generators with GRPO and GDPO on inexpensive lexical proxies of the criteria these judges score, and show that this does not reliably improve answer quality and instead produces outputs that game the judges. We report three findings. First, lower s",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ShieldRAG: A Robust RAG Defense Framework Against Complex Corpus-Poisoning Attacks",
+  "link": "https://arxiv.org/abs/2611.36773",
+  "summary": "Retrieval-augmented generation (RAG) improves the factuality of language models by grounding their responses in external knowledge, but it also exposes them to corpus poisoning attacks. Existing defenses are mainly designed for individual poisoning methods. Because these defenses rely heavily on the initially retrieved documents, they remain vulnerable to complex poisoning that combines multiple a",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+  "link": "https://arxiv.org/abs/2611.36826",
+  "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Auditable Machine: AI Auditing for Pre-teens",
+  "link": "https://arxiv.org/abs/2611.36017",
+  "summary": "Over the past five years, several efforts have been made to engage young people in AI auditing learning activities. These efforts show that auditing can support teenage learners to systematically evaluate AI systems they engage with in their everyday lives. However, making auditing age appropriate for pre-teens remains a challenge. In addition, school restrictions, privacy issues, and the non-dete",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference",
+  "link": "https://arxiv.org/abs/2611.34954",
+  "summary": "Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how much of the schema cache a turn actually needs to preserve task success remains unknown. On the Berkeley Function Calling bench",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents",
+  "link": "https://arxiv.org/abs/2611.35172",
+  "summary": "Agents built on LLMs are becoming a major workload for inference-serving systems. Because a single attempt often fails, operators run many replicas of the same agent on each task. Each replica, however, is a stateful stream whose context grows over time. When many such streams share an engine, they can exhaust its fixed KV-cache memory and hit the memory wall: the entire batch slows down. We argue",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers",
+  "link": "https://arxiv.org/abs/2611.35270",
+  "summary": "Low-rank adapters turn one base model into thousands of cheap task- or user-specific variants, and serving those variants concurrently on shared accelerators (multi-LoRA serving) has become its own systems problem. This paper is an empirical study of how the systems proposed for it since 2022 are evaluated. We code 62 systems against a fixed 25-field schema in two passes, audit their repositories,",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches",
+  "link": "https://arxiv.org/abs/2611.35534",
+  "summary": "Recent speculative-decoding drafters such as EAGLE-3 and DFlash learn from the hidden states of the target model. Offline training computes and caches these hidden states once, and therefore needs 2-3x less GPU time than online training, which recomputes the hidden states at every step. For a standard training corpus, however, the BF16 cache takes 34-55 TB and does not fit on the local disk of an ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+  "link": "https://arxiv.org/abs/2611.35587",
+  "summary": "Tree speculative decoding verifies many draft branches in one target call, but common implementations assume dynamic query shapes and direct control over the KV cache. Static-graph NPUs offer neither: each compiled graph fixes its query length, and the runtime owns the physical KV layout. We propose a tree verifier for this setting that packs repair rows and tree rows into one fixed 32-row call. P",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "AsterMind V1: Exploring Space Intelligence",
+  "link": "https://arxiv.org/abs/2611.35599",
+  "summary": "Rapidly growing demand for large language model (LLM) inference is increasing the power and infrastructure required to scale serving capacity. Orbital computing offers a new deployment environment in low Earth orbit (LEO), where onboard solar generation can reduce dependence on terrestrial power and datacenter infrastructure. However, provisioning compute and power in orbit does not guarantee usab",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design",
+  "link": "https://arxiv.org/abs/2611.35704",
+  "summary": "Evaluating large language model (LLM) serving policies and emerging hardware architectures directly on physical multi-node clusters is slow and prohibitively expensive. Simulation provides a fast alternative, yet existing simulators largely target single-node execution with flat memory and independent requests, offering little help in real deployments governed by distributed communication, multi-t",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal",
+  "link": "https://arxiv.org/abs/2611.36044",
+  "summary": "Causal attention must prevent future tokens from influencing earlier predictions, including during parallel training and prompt prefill. Its cost grows quadratically with sequence length, making lower-precision arithmetic an attractive way to accelerate these computations. MXFP8 enables fast eight-bit matrix products on NVIDIA Blackwell GPUs, but sharing quantization scales across tokens can break",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving",
+  "link": "https://arxiv.org/abs/2611.36233",
+  "summary": "In tool-interleaved large language model (LLM) serving, workflows alternate inference with external tool execution. Delays across dependent calls accumulate in end-to-end job completion time (JCT). Retaining key-value (KV) state during tool waits can avoid recomputing earlier context, but occupies GPU memory that other workflows need to proceed. Under contention, serving one request may therefore ",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+  "link": "https://arxiv.org/abs/2611.36290",
+  "summary": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI, a training-free, plug-and-play framework that co-designs speculative decoding a",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+  "link": "https://arxiv.org/abs/2611.36517",
+  "summary": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains ch",
+  "date": "2026-11-30T00:00:00-05:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent abandoned-rc.2-v0.23.6",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/abandoned-rc.2-v0.23.6",
+  "summary": "{\"attempt\":2,\"attemptRef\":\"rc.2-v0.23.6\",\"schema\":1,\"version\":\"0.23.6\"}",
+  "date": "2026-11-29T22:50:49+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261127-6",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261127-6",
-  "summary": "fix(title-chunker): reject zero chunk token cap ( #22915 )",
-  "date": "2026-11-27T11:24:27+00:00"
+  "title": "ragflow nightly",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
+  "summary": "Release nightly created from 70ed4c9 at 2026-11-29 13:10:26+00:00",
+  "date": "2026-11-29T13:10:31+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261127-7: refactor login command (#22927)",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261127-7",
+  "summary": "Signed-off-by: Jin Hai haijin.chn@gmail.com",
+  "date": "2026-11-27T12:45:18+00:00"
  },
  {
   "source": "release: NousResearch/hermes-agent",
@@ -812,38 +1281,10 @@
   "date": "2026-11-27T14:03:16+00:00"
  },
  {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent canary.20261127T064803Z-v0.23.4",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261127T064803Z-v0.23.4",
-  "summary": "{\"commit\":\"ab7e19a761e0ef52ef0d1c5f0417c5784c653446\",\"kind\":\"canary\",\u2026",
-  "date": "2026-11-27T06:48:05+00:00"
- },
- {
   "source": "release: ComposioHQ/composio",
   "title": "composio CLI Beta @composio/cli@0.6.5-beta.586",
   "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.5-beta.586",
   "summary": "What's Changed fix(cli): close stdin for agent host setup commands by Alberto Schiabel (@jkomyno) in #5579 Full Changelog : https://github.com/ComposioHQ/composio/compare/@composio/cli@0.6.5-beta.585...@composio/cli@0.6.5-beta.586",
   "date": "2026-11-27T12:14:40+00:00"
- },
- {
-  "source": "release: ComposioHQ/composio",
-  "title": "composio CLI Beta @composio/cli@0.6.5-beta.585",
-  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.5-beta.585",
-  "summary": "What's Changed docs(changelog): add the CLI 0.6.4 release by Alberto Schiabel (@jkomyno) in #5570 docs(changelog): CLI 0.6.0 to 0.6.3 releases by Claude (@claude) [bot] in #5502 docs: update documentation for new changelog entries by @sdkrelease[bot] in #5574 docs: update documentation for new chang",
-  "date": "2026-11-27T11:37:45+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261127-5",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261127-5",
-  "summary": "fix(dao): preserve stored MySQL datetime precision during auto-migrat\u2026",
-  "date": "2026-11-27T08:46:33+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261127-4",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261127-4",
-  "summary": "fix(ingestion): keep every operator in dataflow debug logs ( #22904 )",
-  "date": "2026-11-27T07:59:26+00:00"
  }
 ]
