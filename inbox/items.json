@@ -7,32 +7,11 @@
   "date": "2026-12-04T15:30:06+00:00"
  },
  {
-  "source": "Hugging Face",
-  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-  "link": "https://huggingface.co/blog/qwen4",
-  "summary": "",
-  "date": "2026-12-04T00:00:00+00:00"
- },
- {
-  "source": "Hugging Face",
-  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-  "link": "https://huggingface.co/blog/allenai/molmo3",
-  "summary": "",
-  "date": "2026-12-03T15:55:32+00:00"
- },
- {
   "source": "Google Research",
   "title": "Commitment tuning: Training reasoning models without annotated rationales",
   "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
   "summary": "General Science",
   "date": "2026-12-04T16:05:12+00:00"
- },
- {
-  "source": "Google Research",
-  "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-  "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-  "summary": "Generative AI",
-  "date": "2026-12-03T17:11:00+00:00"
  },
  {
   "source": "OpenAI",
@@ -49,52 +28,17 @@
   "date": "2026-12-04T16:00:00+00:00"
  },
  {
-  "source": "OpenAI",
-  "title": "Sierra completes 3 months of work in 2 days with Codex",
-  "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-  "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-  "date": "2026-12-04T00:00:00+00:00"
- },
- {
-  "source": "OpenAI",
-  "title": "How we measure alignment",
-  "link": "https://openai.com/index/how-we-measure-alignment",
-  "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-  "date": "2026-12-03T12:00:00+00:00"
- },
- {
-  "source": "OpenAI",
-  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-  "link": "https://openai.com/business/customer-stories/intuit",
-  "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
-  "date": "2026-12-03T14:00:00+00:00"
- },
- {
-  "source": "Google AI",
-  "title": "Introducing mid-conversation instructions in the Gemini API",
-  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-  "date": "2026-12-03T18:00:00+00:00"
- },
- {
-  "source": "Google AI",
-  "title": "The latest AI news we announced in November 2026",
-  "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-  "summary": "Here are Google\u2019s latest AI updates from November 2026",
-  "date": "2026-12-03T17:00:00+00:00"
- },
- {
-  "source": "Google AI",
-  "title": "3 Gemini holiday trends \u2014 and prompts to try",
-  "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-  "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps \u2014 plus prompts to try.",
-  "date": "2026-12-03T14:00:00+00:00"
+  "source": "Simon Willison",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
+  "date": "2026-12-06T21:40:29+00:00"
  },
  {
   "source": "Simon Willison",
-  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-  "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+  "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
   "date": "2026-12-05T23:57:34+00:00"
  },
  {
@@ -140,20 +84,6 @@
   "date": "2026-12-04T18:48:52+00:00"
  },
  {
-  "source": "Simon Willison",
-  "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-  "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-  "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows whi",
-  "date": "2026-12-03T23:59:21+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "datasette-graphql 3.1a0",
-  "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-  "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct en",
-  "date": "2026-12-03T19:04:57+00:00"
- },
- {
   "source": "MarkTechPost",
   "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
   "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
@@ -196,39 +126,39 @@
   "date": "2026-12-04T05:28:03+00:00"
  },
  {
-  "source": "MarkTechPost",
-  "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-  "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-  "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
-  "date": "2026-12-03T16:11:33+00:00"
- },
- {
-  "source": "MIT News",
-  "title": "Could AI be used to predict pregnancy complications?",
-  "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-  "summary": "Using data routinely gathered during doctor\u2019s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-  "date": "2026-12-03T17:00:00-05:00"
- },
- {
-  "source": "MIT News",
-  "title": "Seeing the future with enterprise AI",
-  "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-  "summary": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen \u2014 all while solving broader problems.",
-  "date": "2026-12-03T16:35:00-05:00"
- },
- {
-  "source": "NVIDIA",
-  "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-  "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-  "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA\u2019s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences [\u2026]",
-  "date": "2026-12-03T16:00:33+00:00"
- },
- {
   "source": "Together AI",
   "title": "StepFun Step 5 API: pricing, context window and code",
   "link": "https://www.together.ai/blog/step-5-api",
   "summary": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
   "date": "2026-12-05T00:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+  "date": "2026-12-06T21:42:49+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+  "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "summary": "This was probably inevitable.",
+  "date": "2026-12-06T21:03:40+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+  "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+  "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+  "date": "2026-12-06T20:29:22+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+  "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "summary": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+  "date": "2026-12-06T16:32:36+00:00"
  },
  {
   "source": "TechCrunch AI",
@@ -294,46 +224,18 @@
   "date": "2026-12-04T13:00:00+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-  "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-  "date": "2026-12-04T00:35:52+00:00"
+  "source": "The Verge AI",
+  "title": "Apple could build an App Store for AI agents",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [\u2026]",
+  "date": "2026-12-06T14:11:59-05:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-  "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-  "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-  "date": "2026-12-04T00:14:12+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-  "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-  "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-  "date": "2026-12-03T22:22:38+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "The most important indicator in AI hasn\u2019t turned red yet",
-  "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-  "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-  "date": "2026-12-03T19:59:55+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
-  "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-  "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-  "date": "2026-12-03T19:52:11+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
-  "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-  "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-  "date": "2026-12-03T17:36:34+00:00"
+  "source": "The Verge AI",
+  "title": "YouTube is demonetizing AI music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [\u2026]",
+  "date": "2026-12-06T11:21:15-05:00"
  },
  {
   "source": "The Verge AI",
@@ -392,18 +294,11 @@
   "date": "2026-12-04T17:09:09-05:00"
  },
  {
-  "source": "The Verge AI",
-  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-  "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [\u2026]",
-  "date": "2026-12-04T12:44:43-05:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
-  "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-  "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [\u2026]",
-  "date": "2026-12-03T16:08:06-05:00"
+  "source": "Cursor",
+  "title": "Multiplayer Agents Everywhere you Work",
+  "link": "https://cursor.com/changelog/multiplayer-slack",
+  "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+  "date": "2026-12-07T00:00:00+00:00"
  },
  {
   "source": "VS Code",
@@ -455,38 +350,17 @@
   "date": "2026-12-04T09:57:29+00:00"
  },
  {
-  "source": "GitHub",
-  "title": "GitHub Copilot server-to-server authentication is now generally available",
-  "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-  "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l\u2026 The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-  "date": "2026-12-04T01:29:34+00:00"
- },
- {
-  "source": "GitHub",
-  "title": "Pull request Overview updates for comments and reviews",
-  "link": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-  "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-  "date": "2026-12-04T00:30:02+00:00"
- },
- {
-  "source": "GitHub",
-  "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-  "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-  "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-  "date": "2026-12-03T23:47:58+00:00"
- },
- {
-  "source": "GitHub",
-  "title": "Focused issue timeline in public preview",
-  "link": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-  "summary": "Catching up on an issue shouldn\u2019t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-  "date": "2026-12-03T20:26:56+00:00"
+  "source": "Latent Space",
+  "title": "The Case for AI Systems Engineering",
+  "link": "https://latent.space/p/aisys/",
+  "summary": "A systems thinking approach to AI Engineering",
+  "date": "2026-12-06T21:52:58+00:00"
  },
  {
   "source": "Latent Space",
-  "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
-  "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
-  "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+  "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026",
+  "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+  "summary": "What we\u2019re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
   "date": "2026-12-06T05:37:01+00:00"
  },
  {
@@ -525,13 +399,6 @@
   "date": "2026-12-04T04:16:07+00:00"
  },
  {
-  "source": "Pragmatic Engineer",
-  "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-  "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-  "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
-  "date": "2026-12-03T17:20:57+00:00"
- },
- {
   "source": "Meta Engineering",
   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
   "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
@@ -539,18 +406,25 @@
   "date": "2026-12-04T18:56:54+00:00"
  },
  {
-  "source": "Cloudflare",
-  "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-  "link": "https://blog.cloudflare.com/project-quantum-leap/",
-  "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we\u2019ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-  "date": "2026-12-03T12:13:29+00:00"
- },
- {
   "source": "Martin Fowler",
   "title": "Fragments: December 5",
   "link": "https://martinfowler.com/fragments/2026-12-05.html",
   "summary": "I\u2019ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I\u2019ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang\u2019s reinstatement marks the merging of the Trump administration\u2019",
   "date": "2026-12-05T20:10:00+05:30"
+ },
+ {
+  "source": "InfoQ",
+  "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights",
+  "link": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+  "date": "2026-12-06T20:07:00+00:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+  "link": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go. This tool enables platform teams to manage connection pooling, routing, and destinations in one unified solution, rather than relying on separate tools. PG Proxy operates in front of thousands of PostgreSQL hosts and hundreds of logical clusters. By Robert Krzaczy\u0144ski",
+  "date": "2026-12-06T18:10:00+00:00"
  },
  {
   "source": "InfoQ",
@@ -570,7 +444,7 @@
   "source": "InfoQ",
   "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
   "link": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
+  "summary": "Cloudflare has adopted QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
   "date": "2026-12-05T05:42:00+00:00"
  },
  {
@@ -616,27 +490,6 @@
   "date": "2026-12-04T08:13:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
-  "link": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP server, or static report. Vite DevTools and Nuxt DevTools v4 build on it. RPC functions stay private to coding agents unless exposed. Devframe v1.0 is MIT-licensed. By Daniel Curtis",
-  "date": "2026-12-03T18:44:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
-  "link": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring secure compute environments that can be paused and resumed without incurring idle compute charges. By Sergio De Simone",
-  "date": "2026-12-03T13:00:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
-  "link": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links. Grokking, where an AI neural network trained well past memorization compresses data into a simple pattern that can analyze data not seen before, may mirror how the hippocampus distills knowledge for the basal ganglia\u2019s intuition. By Ben Linders",
-  "date": "2026-12-03T11:38:00+00:00"
- },
- {
   "source": "ByteByteGo",
   "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
   "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
@@ -651,25 +504,25 @@
   "date": "2026-12-04T16:02:11+00:00"
  },
  {
-  "source": "ByteByteGo",
-  "title": "Workflows and Durable Execution: Beyond Request-Response",
-  "link": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
-  "summary": "In this article, we\u2019ll look at these types of processes in detail.",
-  "date": "2026-12-03T16:30:44+00:00"
- },
- {
-  "source": "HN (1107pts)",
+  "source": "HN (1221pts)",
   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
   "summary": "",
   "date": "2026-12-05T17:22:31+00:00"
  },
  {
-  "source": "HN (359pts)",
+  "source": "HN (400pts)",
   "title": "Anthropic is not living up to its ideals",
   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
   "summary": "",
   "date": "2026-12-05T20:43:01+00:00"
+ },
+ {
+  "source": "HN (130pts)",
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "link": "https://twitter.com/game00dev/status/2129709935953076495",
+  "summary": "",
+  "date": "2026-12-06T22:53:09+00:00"
  },
  {
   "source": "HN (90pts)",
@@ -679,154 +532,182 @@
   "date": "2026-12-05T17:24:50+00:00"
  },
  {
-  "source": "HN (48pts)",
+  "source": "HN (49pts)",
   "title": "Nepotism at Anthropic",
   "link": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
   "summary": "",
   "date": "2026-12-05T15:16:06+00:00"
  },
  {
-  "source": "HN (404pts)",
+  "source": "HN (408pts)",
   "title": "Claude still falls for old jailbreak exploits",
   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
   "summary": "",
   "date": "2026-12-04T18:03:19+00:00"
  },
  {
-  "source": "HN (184pts)",
+  "source": "HN (185pts)",
   "title": "Measuring model capabilities for pacing the frontier",
   "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
   "summary": "",
   "date": "2026-12-04T19:32:35+00:00"
  },
  {
-  "source": "HN (214pts)",
-  "title": "Personal Finance in Claude",
-  "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+  "source": "HN (54pts)",
+  "title": "OpenAI trails internal targets in year-end push to increase revenue",
+  "link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
   "summary": "",
-  "date": "2026-12-04T00:23:05+00:00"
+  "date": "2026-12-04T11:26:34+00:00"
  },
  {
-  "source": "HN (204pts)",
+  "source": "HN (318pts)",
   "title": "I gave Claude a $100 drone and some instructions",
   "link": "https://oleksgorpynich.com/blog/claude-drone",
   "summary": "",
   "date": "2026-12-05T23:13:03+00:00"
  },
  {
-  "source": "HN (158pts)",
+  "source": "HN (162pts)",
   "title": "Claude refuses to share information on Dario Amodei's wife",
   "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
   "summary": "",
   "date": "2026-12-05T14:04:26+00:00"
  },
  {
-  "source": "HN (81pts)",
+  "source": "HN (127pts)",
   "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
   "link": "https://ghollbeck.github.io/claude-coke-blog/",
   "summary": "",
   "date": "2026-12-06T00:06:27+00:00"
  },
  {
-  "source": "HN (61pts)",
-  "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-  "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
-  "summary": "",
-  "date": "2026-12-04T01:36:36+00:00"
- },
- {
-  "source": "HN (48pts)",
-  "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-  "link": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-  "summary": "",
-  "date": "2026-12-03T14:56:10+00:00"
- },
- {
-  "source": "HN (42pts)",
+  "source": "HN (43pts)",
   "title": "The Woman Who \"Debunked\" the Claude-Alp\u00f6ge Riemann Proof",
   "link": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
   "summary": "",
   "date": "2026-12-05T01:54:12+00:00"
  },
  {
-  "source": "HN (128pts)",
+  "source": "HN (740pts)",
+  "title": "LLM UI smells and how to avoid them",
+  "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "summary": "",
+  "date": "2026-12-06T13:36:11+00:00"
+ },
+ {
+  "source": "HN (129pts)",
   "title": "C64 3D first person game written in assembly by an LLM",
   "link": "https://github.com/needlestack/lest-c64",
   "summary": "",
   "date": "2026-12-04T19:33:25+00:00"
  },
  {
-  "source": "HN (72pts)",
+  "source": "HN (109pts)",
   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
   "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
   "summary": "",
   "date": "2026-12-06T02:30:00+00:00"
  },
  {
-  "source": "HN (873pts)",
-  "title": "I quit big tech to build with AI",
-  "link": "https://drawsolve.com/blog/building-with-ai",
+  "source": "HN (71pts)",
+  "title": "Learnings from running an LLM honeypot network",
+  "link": "https://vectoral.com/blog/llm-honeypot-network",
   "summary": "",
-  "date": "2026-12-04T00:55:48+00:00"
+  "date": "2026-12-06T20:02:17+00:00"
  },
  {
-  "source": "HN (34pts)",
+  "source": "HN (33pts)",
+  "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+  "link": "https://d20bench.com",
+  "summary": "",
+  "date": "2026-12-05T21:38:56+00:00"
+ },
+ {
+  "source": "HN (39pts)",
   "title": "Qe \u2013 Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
   "link": "https://github.com/haschka/qe",
   "summary": "",
   "date": "2026-12-05T14:41:55+00:00"
  },
  {
-  "source": "HN (349pts)",
+  "source": "HN (357pts)",
   "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
   "summary": "",
   "date": "2026-12-04T22:28:51+00:00"
  },
  {
-  "source": "HN (94pts)",
-  "title": "Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
-  "link": "https://github.com/hyscaler/HyScribe",
-  "summary": "",
-  "date": "2026-12-03T12:28:00+00:00"
- },
- {
-  "source": "HN (366pts)",
+  "source": "HN (368pts)",
   "title": "How I almost found the eMudhra d=4 Private Key",
   "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
   "summary": "",
   "date": "2026-12-04T09:15:31+00:00"
  },
  {
-  "source": "HN (70pts)",
+  "source": "HN (72pts)",
   "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
   "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
   "summary": "",
   "date": "2026-12-05T03:53:54+00:00"
  },
  {
+  "source": "HN (68pts)",
+  "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+  "link": "https://cactuscompute.com/blog/mirage",
+  "summary": "",
+  "date": "2026-12-06T16:35:19+00:00"
+ },
+ {
+  "source": "HN (85pts)",
+  "title": "Mid-conversation system instructions in the Gemini API",
+  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "summary": "",
+  "date": "2026-12-06T17:08:35+00:00"
+ },
+ {
   "source": "HN (37pts)",
+  "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+  "link": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+  "summary": "",
+  "date": "2026-12-06T03:58:14+00:00"
+ },
+ {
+  "source": "HN (42pts)",
+  "title": "Show HN: Plastic disk force chain simulator",
+  "link": "https://forcechains.jkool.dev/",
+  "summary": "",
+  "date": "2026-12-04T19:15:57+00:00"
+ },
+ {
+  "source": "HN (779pts)",
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "summary": "",
+  "date": "2026-12-06T16:04:41+00:00"
+ },
+ {
+  "source": "HN (39pts)",
   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
   "link": "https://offlaneai.com/",
   "summary": "",
   "date": "2026-12-04T20:58:12+00:00"
  },
  {
-  "source": "HN (231pts)",
+  "source": "HN (409pts)",
   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
   "summary": "",
   "date": "2026-12-06T04:03:56+00:00"
  },
  {
-  "source": "HN (422pts)",
+  "source": "HN (482pts)",
   "title": "Mistral Vibe: The coding agent for chonky codebases",
   "link": "https://mistral.ai/products/vibe/",
   "summary": "",
   "date": "2026-12-05T15:38:36+00:00"
  },
  {
-  "source": "HN (346pts)",
+  "source": "HN (348pts)",
   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
   "link": "https://github.com/weavon/weavon",
   "summary": "",
@@ -882,11 +763,11 @@
   "date": "2026-12-04T15:30:20+00:00"
  },
  {
-  "source": "release: ComposioHQ/composio",
-  "title": "composio CLI Beta @composio/cli@0.6.6-beta.607",
-  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.6-beta.607",
-  "summary": "What's Changed docs: update toolkits, API spec, and meta tools data by @sdkrelease[bot] in #5683 chore(sdk+cli): refactor inefficient code by Alberto Schiabel (@jkomyno) in #5676 Full Changelog : https://github.com/ComposioHQ/composio/compare/@composio/cli@0.6.6-beta.606...@composio/cli@0.6.6-beta.6",
-  "date": "2026-12-03T15:04:16+00:00"
+  "source": "release: D4Vinci/Scrapling",
+  "title": "Scrapling Release v0.5.3",
+  "link": "https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3",
+  "summary": "A maintenance update with safer browser state files, optional IP checks, Python 3.14 support, and fixes for parsing and crawling \ud83d\ude80 Note Follow us on X for daily tips and tricks \ud83d\ude80 New Stuff and quality-of-life changes Moved the ad-blocking and routing logic into a new library called Playwright-Blocke",
+  "date": "2026-12-06T21:39:36+00:00"
  },
  {
   "source": "release: Graphify-Labs/graphify",
@@ -896,18 +777,11 @@
   "date": "2026-12-05T17:46:12+00:00"
  },
  {
-  "source": "release: Graphify-Labs/graphify",
-  "title": "graphify v0.9.126",
-  "link": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126",
-  "summary": "Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and",
-  "date": "2026-12-03T21:34:59+00:00"
- },
- {
   "source": "release: HumanSignal/label-studio",
-  "title": "label-studio 1.24.0.dev20261204",
+  "title": "label-studio 1.24.0.dev20261207",
   "link": "https://github.com/HumanSignal/label-studio/releases/tag/nightly",
   "summary": "Nightly Build This is an automated nightly build that is recreated every night with the latest changes from the develop branch. Installation You can install this nightly build by downloading the wheel package (the file ending in .whl ) from the Assets section below this description. After downloadin",
-  "date": "2026-12-04T00:11:15+00:00"
+  "date": "2026-12-07T00:09:27+00:00"
  },
  {
   "source": "release: NousResearch/hermes-agent",
@@ -966,25 +840,11 @@
   "date": "2026-12-04T19:25:15+00:00"
  },
  {
-  "source": "release: anthropics/claude-agent-sdk-typescript",
-  "title": "claude-agent-sdk-typescript v0.3.336",
-  "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.336",
-  "summary": "What's changed Added config to PermissionDecisionClassification , so a host can report a permission answer that it made without asking anyone Fixed SDK-hosted Remote Control sessions losing messages and tool results when an upload was rejected: it is now sent again in smaller parts, leaving out over",
-  "date": "2026-12-03T20:16:03+00:00"
- },
- {
   "source": "release: anthropics/claude-code",
   "title": "claude-code v2.1.337",
   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
   "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use ",
   "date": "2026-12-04T19:25:32+00:00"
- },
- {
-  "source": "release: anthropics/claude-code",
-  "title": "claude-code v2.1.336",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-  "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft",
-  "date": "2026-12-03T20:16:11+00:00"
  },
  {
   "source": "release: apache/airflow",
@@ -1051,6 +911,13 @@
  },
  {
   "source": "release: farion1231/cc-switch",
+  "title": "cc-switch CC Switch v4.0.49",
+  "link": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.49",
+  "summary": "CC Switch v4.0.49 \u672c\u7248\u672c\u8ba9\u5168\u90e8 19 \u4e2a\u5e94\u7528\u90fd\u80fd\u5728\u300c\u8bbe\u7f6e \u2192 \u5e94\u7528\u914d\u7f6e\u300d\u91cc\u6307\u5b9a\u914d\u7f6e\u76ee\u5f55\uff0c\u65b0\u8865\u4e0a\u7684\u6709 Claude Desktop\u3001MiniMax Code\u3001Kimi Code\u3001Antigravity\u3001GitHub Copilot CLI\u3001WorkBuddy\u3001CodeBuddy \u548c Qoder CLI\u3002Codex \u7684 Chat \u683c\u5f0f\u4f9b\u5e94\u5546\u53ef\u4ee5\u9009\u62e9\u7528\u54ea\u4e2a\u5b57\u6bb5\u5f00\u5173\u601d\u8003\uff0cLinux \u7684\u7ec8\u7aef\u5217\u8868\u65b0\u589e Ptyxis \u7b49\u4e94\u6b3e\u7ec8\u7aef\uff0cAntigravity \u7684\u6df1\u94fe\u63a5\u53ef\u4ee5\u5bfc\u5165 OpenAI \u517c\u5bb9\u7f51\u5173\u3002 4.0.48 \u8d77 Linux \u9ed8\u8ba4\u542f\u7528 WebView \u52a0\u901f\uff0c\u4f46\u8f83\u65e7\u7684 WebKitGTK \u5728",
+  "date": "2026-12-06T15:13:16+00:00"
+ },
+ {
+  "source": "release: farion1231/cc-switch",
   "title": "cc-switch CC Switch v4.0.48",
   "link": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.48",
   "summary": "CC Switch v4.0.48 \u672c\u7248\u672c\u65b0\u589e\u7b2c 19 \u4e2a\u5e94\u7528 Qoder CLI\uff0c\u56fd\u9645\u7248\u548c\u56fd\u5185\u7248\u4f5c\u4e3a\u540c\u4e00\u4e2a\u5e94\u7528\u7ba1\u7406\u3002\u6b22\u8fce\u6846\u6362\u6210\u4e86\u4e00\u4efd\u5f15\u5bfc\u6559\u7a0b\uff0c\u8001\u7528\u6237\u66f4\u65b0\u540e\u4e5f\u4f1a\u770b\u5230\u4e00\u6b21\uff0c\u4e4b\u540e\u53ef\u4ee5\u5728\u5173\u4e8e\u9875\u91cd\u770b\u3002Antigravity \u8d26\u53f7\u53ef\u4ee5\u5728\u5e94\u7528\u5185\u767b\u5f55\uff0c\u6258\u76d8\u5217\u51fa\u5168\u90e8\u5e94\u7528\uff08\u5171\u5b58\u5f0f\u5e94\u7528\u53ef\u4ee5\u5728\u6258\u76d8\u91cc\u6dfb\u52a0\u4f9b\u5e94\u5546\uff09\uff0cCodex \u4f1a\u8bdd\u80fd\u6309\u5f52\u6863\u72b6\u6001\u7b5b\u9009\u3002Linux \u9ed8\u8ba4\u542f\u7528 WebView \u52a0\u901f\uff0c\u652f\u6301\u6bdb\u73bb\u7483\u7684 Wayland \u684c\u9762\u4e0a\u6258\u76d8\u9762\u677f\u6362\u6210\u6bdb\u73bb\u7483\u80cc\u666f\u3002 \u4fee\u590d\u5305\u62ec\uff1a\u7cfb\u7edf\u4ee3\u7406\u8f6f\u4ef6\u9000\u51fa\u540e\u672c\u5730\u8def\u7531\u4e00\u76f4\u62a5 502\uff0cClaude Code \u7ecf OpenAI \u683c\u5f0f\u4f9b\u5e94\u5546\u65f6\u4f1a\u8bdd\u8bb0\u5f55\u91cc\u7528\u91cf\u4e3a 0\uff0cCodex \u53ea\u601d\u8003\u6ca1\u56de\u590d\u7684\u56de\u5408\u88ab\u5f53\u6210\u6b63\u5e38",
@@ -1086,6 +953,13 @@
  },
  {
   "source": "release: google-gemini/gemini-cli",
+  "title": "gemini-cli Release v0.73.0-nightly.20261207.g8ba1fdb29",
+  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+  "summary": "Full Changelog : v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29",
+  "date": "2026-12-07T01:17:52+00:00"
+ },
+ {
+  "source": "release: google-gemini/gemini-cli",
   "title": "gemini-cli Release v0.73.0-nightly.20261206.g8ba1fdb29",
   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
   "summary": "Full Changelog : v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29",
@@ -1099,13 +973,6 @@
   "date": "2026-12-05T01:19:21+00:00"
  },
  {
-  "source": "release: google-gemini/gemini-cli",
-  "title": "gemini-cli Release v0.73.0-nightly.20261204.gd2d10b90a",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
-  "summary": "Full Changelog : v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a",
-  "date": "2026-12-04T01:22:17+00:00"
- },
- {
   "source": "release: huggingface/transformers",
   "title": "transformers Release v5.26.0",
   "link": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
@@ -1116,8 +983,8 @@
   "source": "release: infiniflow/ragflow",
   "title": "ragflow nightly",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
-  "summary": "Release nightly created from 60a93a6 at 2026-12-05 13:11:38+00:00",
-  "date": "2026-12-05T13:11:44+00:00"
+  "summary": "Release nightly created from ab0327f at 2026-12-06 13:10:24+00:00",
+  "date": "2026-12-06T13:10:28+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
@@ -1128,31 +995,17 @@
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261204",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261204",
-  "summary": "Fix: User messages on the workflow launch page fail to display. ( #23130 )",
-  "date": "2026-12-04T01:42:08+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261204-5",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261204-5",
   "summary": "feat(web): add model-type filter to model settings sidebar ( #23181 )",
   "date": "2026-12-04T11:38:52+00:00"
  },
  {
-  "source": "release: jxlarrea/kiosk-satellite",
-  "title": "kiosk-satellite 2026.12.2",
-  "link": "https://github.com/jxlarrea/kiosk-satellite/releases/tag/2026.12.2",
-  "summary": "What's new in Kiosk Satellite 2026.12.2 This release adds a master brightness for LED Control with a light in Home Assistant to dim or turn off the lights at night, a snapshot URL for cameras and double tap to dismiss for the Immich Media screensaver. Plugins can now change Android settings through ",
-  "date": "2026-12-04T01:46:05+00:00"
- },
- {
   "source": "release: koala73/worldmonitor",
   "title": "worldmonitor convex-deployed",
   "link": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed",
-  "summary": "fix(billing): replace a likely-typo Dodo billing email with the verif\u2026",
-  "date": "2026-12-06T09:07:57+00:00"
+  "summary": "fix(billing): tell the user when a plan change payment is declined (#\u2026",
+  "date": "2026-12-06T17:51:06+00:00"
  },
  {
   "source": "release: koala73/worldmonitor",
@@ -1202,13 +1055,6 @@
   "link": "https://github.com/langfuse/langfuse/releases/tag/v4.94.0",
   "summary": "What's Changed Features feat(topics): say when clusters were processed and when they run each day by @nimarb in #21425 feat(web): show metadata keys as tracing table columns by @tobi12345 in #21471 feat(sharing): confirm before a trace or session goes public by @AbdallahAHO in #21047 feat(ee): encry",
   "date": "2026-12-04T11:01:00+00:00"
- },
- {
-  "source": "release: langfuse/langfuse",
-  "title": "langfuse v4.93.0",
-  "link": "https://github.com/langfuse/langfuse/releases/tag/v4.93.0",
-  "summary": "What's Changed fix(web): align facet chevrons and titles with option rows by @nmtrang29 in #21382 fix(query-ast): bind different Map values as separate placeholders by @niklassemmler in #21374 fix(web): soft halo focus state on buttons by @nmtrang29 in #21383 fix(web): input focus state on field-sha",
-  "date": "2026-12-03T16:40:46+00:00"
  },
  {
   "source": "release: mlflow/mlflow",
@@ -1261,6 +1107,20 @@
  },
  {
   "source": "release: ruvnet/ruflo",
+  "title": "ruflo v3.84.0 \u2014 cleanup removes only what init wrote",
+  "link": "https://github.com/ruvnet/ruflo/releases/tag/v3.84.0",
+  "summary": "This release lets ruflo cleanup remove the files ruflo init put in a project without touching yours, keeps the browser session tools inside the project, counts Anthropic prompt-cache tokens in agent_execute , and makes doctor suggest the command you actually run. Update with npx ruflo@latest . ruflo",
+  "date": "2026-12-07T01:04:31+00:00"
+ },
+ {
+  "source": "release: ruvnet/ruflo",
+  "title": "ruflo v3.83.0 \u2014 subagents show up in the swarm; optional scan of tool output for prompt injection",
+  "link": "https://github.com/ruvnet/ruflo/releases/tag/v3.83.0",
+  "summary": "This release shows Claude Code subagents in the running swarm, adds an opt-in scan of MCP tool output for prompt injection, gets Codex dual runs working on Windows, and keeps non-Latin words in memory recall. Update with npx ruflo@latest . Claude Code subagents show up in the swarm Claude Code's Sub",
+  "date": "2026-12-06T18:40:26+00:00"
+ },
+ {
+  "source": "release: ruvnet/ruflo",
   "title": "ruflo v3.82.1 \u2014 routing gives the same answer every time; browser tools follow the shell policy",
   "link": "https://github.com/ruvnet/ruflo/releases/tag/v3.82.1",
   "summary": "This release makes task routing give the same answer in every process, brings the browser_* MCP tools under the shell policy, and stops two commands from reporting success they didn't have. Update with npx ruflo@latest . Routing gives the same answer in every process Routing was right only in the pr",
@@ -1288,13 +1148,6 @@
   "date": "2026-12-04T02:30:24+00:00"
  },
  {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.2.1",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.2.1",
-  "summary": "Critical fixes Observers are no longer revoked by a login close to expiry ( #6697 , thanks @KhadeerBasha1232 ; reported by @ChunkyTortoise in #6650 ). An observer received the stored Claude login as an environment token, which it cannot refresh. Claude Code refreshes the stored login in its last few",
-  "date": "2026-12-03T18:09:24+00:00"
- },
- {
   "source": "release: unslothai/unsloth",
   "title": "unsloth Qwen4 is here!",
   "link": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta",
@@ -1317,6 +1170,20 @@
  },
  {
   "source": "release: upstash/context7",
+  "title": "context7 @upstash/context7-mcp@4.9.6",
+  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.6",
+  "summary": "Patch Changes 25091db : The instructions A/B test's treatment arm now starts with a first line that says when to call Context7 and when to skip it, which Codex shows for deferred tools.",
+  "date": "2026-12-06T11:08:37+00:00"
+ },
+ {
+  "source": "release: upstash/context7",
+  "title": "context7 context7.mcpb 4.9.6",
+  "link": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.6",
+  "summary": "MCP Bundle for @upstash/context7-mcp@4.9.6",
+  "date": "2026-12-06T11:09:04+00:00"
+ },
+ {
+  "source": "release: upstash/context7",
   "title": "context7 @upstash/context7-mcp@4.9.5",
   "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.5",
   "summary": "Patch Changes 67e9334 : The hosted HTTP server counts a team skill as loaded ( load ) when an agent reads its SKILL.md , which is how hosts load a listed skill. Reads of the skill's other files are still file reads ( read ), and skills/get calls are still counted as get . 12a2f20 : The treatment arm",
@@ -1330,32 +1197,11 @@
   "date": "2026-12-05T21:48:07+00:00"
  },
  {
-  "source": "release: upstash/context7",
-  "title": "context7 @upstash/context7-mcp@4.9.4",
-  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.4",
-  "summary": "Patch Changes 67cc4fd : The hosted server sends instructions A/B test exposures as one batch a minute, with each caller and client once a day, instead of one request per initialize. 7f55f9d : The code tools take a GitHub repository in a new repo parameter, as owner/repo or its URL, and read any publ",
-  "date": "2026-12-04T11:36:19+00:00"
- },
- {
-  "source": "release: upstash/context7",
-  "title": "context7 context7.mcpb 4.9.4",
-  "link": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.4",
-  "summary": "MCP Bundle for @upstash/context7-mcp@4.9.4",
-  "date": "2026-12-04T11:36:42+00:00"
- },
- {
   "source": "release: volcengine/OpenViking",
   "title": "OpenViking @openviking/react 0.4.0",
   "link": "https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0",
   "summary": "en-US Minor Changes 8d5ca19 : AgentConnect now uses the language set by initI18n for both interface text and the catalog. Remove the locale prop and initialize the library language at the app entry instead. 8d5ca19 : Components and modules use their own i18next instance with the openviking-ui namesp",
   "date": "2026-12-04T23:34:13+00:00"
- },
- {
-  "source": "release: wonderwhy-er/DesktopCommanderMCP",
-  "title": "DesktopCommanderMCP Release Notes \u2014 v0.3.5",
-  "link": "https://github.com/wonderwhy-er/DesktopCommanderMCP/releases/tag/v0.3.5",
-  "summary": "What's Changed MQTT execution (trial, work in progress) by @HowlinMan24 in #1067 Run remote tool calls over MQTT on the device by @ds-dcmpc in #1080 chore(deps): upgrade production and development dependencies by @ds-dcmpc in #1086 feat(telemetry): align Broadcast and MQTT device events by @ds-dcmpc",
-  "date": "2026-12-03T17:09:36+00:00"
  },
  {
   "source": "HF model (1876298 dl)",
@@ -1365,18 +1211,11 @@
   "date": "2026-12-04T06:23:33+00:00"
  },
  {
-  "source": "HF model (228587 dl)",
-  "title": "New on the Hub: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-  "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-  "summary": "pipeline: text-generation. tags: gguf, llama.cpp, local, qwen, qwen4, moe",
-  "date": "2026-12-04T05:56:38+00:00"
- },
- {
   "source": "HF model (0 dl)",
-  "title": "New on the Hub: sliderforthewin/Looped-Qwen4-35B-A3B",
-  "link": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-  "summary": "pipeline: ?. tags: safetensors, looped-transformer, recurrent-depth, qwen4, qwen4-moe, sushi",
-  "date": "2026-12-05T00:03:40+00:00"
+  "title": "New on the Hub: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "link": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "summary": "pipeline: text-generation. tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab",
+  "date": "2026-12-05T18:27:15+00:00"
  },
  {
   "source": "HF model (593545 dl)",
@@ -1384,6 +1223,13 @@
   "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
   "summary": "pipeline: text-generation. tags: gguf, strata, qwen, qwen4, moe, quantization",
   "date": "2026-12-04T05:44:10+00:00"
+ },
+ {
+  "source": "HF model (0 dl)",
+  "title": "New on the Hub: sliderforthewin/Looped-Qwen4-35B-A3B",
+  "link": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "summary": "pipeline: ?. tags: safetensors, looped-transformer, recurrent-depth, qwen4, qwen4-moe, sushi",
+  "date": "2026-12-05T00:03:40+00:00"
  },
  {
   "source": "HF model (1456 dl)",
@@ -1400,46 +1246,53 @@
   "date": "2026-12-04T03:04:45+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-  "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-  "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-  "date": "2026-12-03T16:40:08+00:00"
+  "source": "HF model (228587 dl)",
+  "title": "New on the Hub: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "link": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "summary": "pipeline: text-generation. tags: gguf, llama.cpp, local, qwen, qwen4, moe",
+  "date": "2026-12-04T05:56:38+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
-  "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-  "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-  "date": "2026-12-03T16:27:49+00:00"
+  "source": "HF model (88533 dl)",
+  "title": "New on the Hub: OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "link": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, gguf, qwen4_moe, image-text-to-text, qwen4",
+  "date": "2026-12-04T06:33:16+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
-  "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-  "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-  "date": "2026-12-03T15:48:02+00:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "My AI shopping agent failed me on Black Friday",
-  "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-  "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves [\u2026]",
-  "date": "2026-12-03T12:50:09-05:00"
+  "source": "HF model (777324 dl)",
+  "title": "New on the Hub: SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "link": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "summary": "pipeline: image-text-to-text. tags: gguf, llama-cpp, abliterated, uncensored, quantization, tensor-transplant",
+  "date": "2026-12-04T14:01:48+00:00"
  },
  {
   "source": "The Verge AI",
-  "title": "LinkedIn still has a ton of AI posts",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-  "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on [\u2026]",
-  "date": "2026-12-03T12:30:05-05:00"
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [\u2026]",
+  "date": "2026-12-04T12:44:43-05:00"
  },
  {
-  "source": "The Verge AI",
-  "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-  "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-  "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is [\u2026]",
-  "date": "2026-12-03T11:24:27-05:00"
+  "source": "Latent Space",
+  "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
+  "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+  "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+  "date": "2026-12-06T05:37:01+00:00"
+ },
+ {
+  "source": "release: upstash/context7",
+  "title": "context7 @upstash/context7-mcp@4.9.4",
+  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.4",
+  "summary": "Patch Changes 67cc4fd : The hosted server sends instructions A/B test exposures as one batch a minute, with each caller and client once a day, instead of one request per initialize. 7f55f9d : The code tools take a GitHub repository in a new repo parameter, as owner/repo or its URL, and read any publ",
+  "date": "2026-12-04T11:36:19+00:00"
+ },
+ {
+  "source": "release: upstash/context7",
+  "title": "context7 context7.mcpb 4.9.4",
+  "link": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.4",
+  "summary": "MCP Bundle for @upstash/context7-mcp@4.9.4",
+  "date": "2026-12-04T11:36:42+00:00"
  },
  {
   "source": "release: BerriAI/litellm",
@@ -1461,20 +1314,6 @@
   "link": "https://github.com/apache/airflow/releases/tag/constraints-3.4.1rc1",
   "summary": "Constraints for Apache Airflow 3.4.1rc1",
   "date": "2026-12-05T04:52:07+00:00"
- },
- {
-  "source": "release: upstash/context7",
-  "title": "context7 @upstash/context7-mcp@4.9.3",
-  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.3",
-  "summary": "Patch Changes 30a0391 : A code tool task ends as soon as the Context7 API reports its final answer. Before, a task whose index failed kept the agent waiting for up to 30 minutes. 750cd0e : The server instructions now tell the agent to call Context7 before it writes any answer with code, configuratio",
-  "date": "2026-12-03T11:06:01+00:00"
- },
- {
-  "source": "release: upstash/context7",
-  "title": "context7 context7.mcpb 4.9.3",
-  "link": "https://github.com/upstash/context7/releases/tag/mcpb-v4.9.3",
-  "summary": "MCP Bundle for @upstash/context7-mcp@4.9.3",
-  "date": "2026-12-03T11:06:30+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
@@ -1890,76 +1729,6 @@
   "date": "2026-12-04T00:00:00-05:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-  "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-  "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-  "date": "2026-12-03T15:17:42+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-  "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-  "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-  "date": "2026-12-03T14:20:33+00:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-  "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-  "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint [\u2026]",
-  "date": "2026-12-03T10:17:40-05:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "The head of Zocdoc is preparing for a world without websites",
-  "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-  "summary": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn\u2019t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I\u2019ve referenced that conversation a [\u2026]",
-  "date": "2026-12-03T10:28:29-05:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-  "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government \u200cguidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [\u2026]",
-  "date": "2026-12-03T15:36:15-05:00"
- },
- {
-  "source": "GitHub",
-  "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-  "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-  "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c\u2026 The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
-  "date": "2026-12-03T20:05:47+00:00"
- },
- {
-  "source": "GitHub",
-  "title": "SHA-256 Git repositories are now in public preview",
-  "link": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-  "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r\u2026 The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
-  "date": "2026-12-03T17:11:20+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm 1.108.24 (LTS)",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.108.24",
-  "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-is",
-  "date": "2026-12-03T20:38:53+00:00"
- },
- {
-  "source": "release: ComposioHQ/composio",
-  "title": "composio CLI Beta @composio/cli@0.6.6-beta.606",
-  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.6-beta.606",
-  "summary": "What's Changed fix(json-schema-to-zod): accept a leading (?i) / (?s) flag group by Alberto Schiabel (@jkomyno) in #5653 Full Changelog : https://github.com/ComposioHQ/composio/compare/@composio/cli@0.6.6-beta.605...@composio/cli@0.6.6-beta.606",
-  "date": "2026-12-03T14:18:16+00:00"
- },
- {
-  "source": "release: ComposioHQ/composio",
-  "title": "composio CLI Beta @composio/cli@0.6.6-beta.605",
-  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.6-beta.605",
-  "summary": "What's Changed feat(core): add convex export condition for Convex V8 runtime by Tri (@tridha643) in #5657 chore: remove CryogenicPlanet and shawnesquivel as owners and triage assignees by @composio-zen[bot] in #5692 test(schema): pin the shared JSON Schema contract, corpus, and oracle by Alberto Sch",
-  "date": "2026-12-03T14:04:30+00:00"
- },
- {
   "source": "release: comet-ml/opik",
   "title": "opik 2.4.6-7799: chore(deps): Update dependency mermaid to v12 (#10072)",
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-7799",
@@ -1972,20 +1741,6 @@
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-7795",
   "summary": "[NA] [SDK] [DOCS] Update automatically OpenAPI spec and Fern code ( #1 \u2026",
   "date": "2026-12-04T08:26:17+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.6-10063-merge-6143",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-10063-merge-6143",
-  "summary": "Merge 92a4b7d into f873e50 \u2026",
-  "date": "2026-12-03T18:29:17+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.6-10063-merge-6141",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-10063-merge-6141",
-  "summary": "Merge 28b4a3c into f873e50 \u2026",
-  "date": "2026-12-03T18:10:40+00:00"
  },
  {
   "source": "release: firecrawl/firecrawl",
@@ -2009,13 +1764,6 @@
   "date": "2026-12-04T06:02:41+00:00"
  },
  {
-  "source": "release: firecrawl/firecrawl",
-  "title": "firecrawl v2.11.892",
-  "link": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.892",
-  "summary": "Release API image v2.11.892",
-  "date": "2026-12-03T19:46:03+00:00"
- },
- {
   "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261204-3",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261204-3",
@@ -2028,54 +1776,5 @@
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261204-2",
   "summary": "Use aggregation instead of page by page list ( #23132 )",
   "date": "2026-12-04T02:55:02+00:00"
- },
- {
-  "source": "release: langchain-ai/langchain",
-  "title": "langchain langchain-openai==1.8.6",
-  "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
-  "summary": "Changes since langchain-openai==1.8.5 release(openai): 1.8.6 ( #42244 ) fix(openai): keep structured output refusal check in the parser step ( #42224 ) chore(model-profiles): refresh model profile data ( #42230 ) chore(model-profiles): refresh model profile data ( #42214 ) feat(core): expose prompt-",
-  "date": "2026-12-03T16:59:41+00:00"
- },
- {
-  "source": "release: langchain-ai/langchain",
-  "title": "langchain langchain-core==1.9.0",
-  "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
-  "summary": "Changes since langchain-core==1.8.5 release(core): 1.9.0 ( #42242 ) feat(core): give every BaseMessage an id by default ( #42073 ) feat(core): prepare message ids for an auto-generated default ( #42069 ) fix(core): standardize more content block shapes in content_blocks ( #42205 ) fix(core): resolve",
-  "date": "2026-12-03T16:25:41+00:00"
- },
- {
-  "source": "release: langchain-ai/langchain",
-  "title": "langchain langchain-anthropic==1.8.0",
-  "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
-  "summary": "Changes since langchain-anthropic==1.7.13 chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles ( #42245 ) release(anthropic): 1.8.0 ( #42243 ) feat(anthropic): add AnthropicPauseTurnMiddleware to finish paused turns ( #41639 ) chore(model-profiles): refresh mod",
-  "date": "2026-12-03T17:02:19+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.6-9980-merge-6138",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-9980-merge-6138",
-  "summary": "Merge 7231cbb into f873e50 \u2026",
-  "date": "2026-12-03T17:43:55+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.6-7793",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-7793",
-  "summary": "[OPIK-9218] [BE] fix: keep SDK redirect links on the host they were o\u2026",
-  "date": "2026-12-03T21:12:44+00:00"
- },
- {
-  "source": "release: firecrawl/firecrawl",
-  "title": "firecrawl v2.11.891",
-  "link": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.891",
-  "summary": "Release API image v2.11.891",
-  "date": "2026-12-03T18:09:13+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.6-7788",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.6-7788",
-  "summary": "[OPIK-9513] [INFRA] feat: require a secret scan before artifact uploa\u2026",
-  "date": "2026-12-03T15:33:10+00:00"
  }
 ]
