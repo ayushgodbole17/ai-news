@@ -70,13 +70,6 @@
   "date": "2026-12-11T21:16:05+00:00"
  },
  {
-  "source": "Simon Willison",
-  "title": "Unpatched critical vulnerabilities in orjson",
-  "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-  "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. ",
-  "date": "2026-12-11T08:30:19+00:00"
- },
- {
   "source": "MarkTechPost",
   "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
   "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
@@ -210,13 +203,6 @@
   "date": "2026-12-11T15:59:27+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-  "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-  "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-  "date": "2026-12-11T07:41:20+00:00"
- },
- {
   "source": "The Verge AI",
   "title": "Researchers derailed AI cyberattacks with video games",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -344,6 +330,13 @@
  },
  {
   "source": "InfoQ",
+  "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+  "link": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a separate repair VM. Fixes come from Quick Machine Recovery through Windows Update or from custom scripts in Azure Compute Gallery. By Steef-Jan Wiggers",
+  "date": "2026-12-14T08:38:00+00:00"
+ },
+ {
+  "source": "InfoQ",
   "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
   "link": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB\u2019s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027. By Robert Krzaczy\u0144ski",
@@ -406,13 +399,6 @@
   "date": "2026-12-11T11:00:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-  "link": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "FINOS CALM treats software architecture as versioned JSON validated by JSON Schema and Spectral rules, instead of hand-drawn diagrams that go stale. This lets AI coding agents check changes against organizational patterns and controls. Current limitations include schema authoring effort, experimental tooling, and unresolved cross-repository reference conventions. By Akshar Prabhu Desai",
-  "date": "2026-12-11T09:00:00+00:00"
- },
- {
   "source": "ByteByteGo",
   "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
   "link": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
@@ -434,7 +420,7 @@
   "date": "2026-12-11T16:31:06+00:00"
  },
  {
-  "source": "HN (104pts)",
+  "source": "HN (106pts)",
   "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
   "link": "https://news.ycombinator.com/item?id=50859956",
   "summary": "",
@@ -448,46 +434,53 @@
   "date": "2026-12-12T18:43:23+00:00"
  },
  {
-  "source": "HN (2093pts)",
+  "source": "HN (2095pts)",
   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
   "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "summary": "",
   "date": "2026-12-11T12:28:05+00:00"
  },
  {
-  "source": "HN (126pts)",
+  "source": "HN (127pts)",
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
   "link": "https://www.anthropic.com/news/risk-report-updates",
   "summary": "",
   "date": "2026-12-11T09:13:04+00:00"
  },
  {
-  "source": "HN (524pts)",
+  "source": "HN (525pts)",
   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
   "link": "https://twitter.com/jcenters/status/2131159012800626885",
   "summary": "",
   "date": "2026-12-11T16:36:22+00:00"
  },
  {
-  "source": "HN (522pts)",
+  "source": "HN (525pts)",
   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
   "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
   "summary": "",
   "date": "2026-12-11T21:12:51+00:00"
  },
  {
-  "source": "HN (68pts)",
+  "source": "HN (69pts)",
   "title": "Claude Ultra Plan now only 10x Pro",
   "link": "https://claude.com/pricing",
   "summary": "",
   "date": "2026-12-12T21:12:15+00:00"
  },
  {
-  "source": "HN (39pts)",
+  "source": "HN (43pts)",
   "title": "Ask HN: Has anyone written a complex software system with Claude?",
   "link": "https://news.ycombinator.com/item?id=50876719",
   "summary": "",
   "date": "2026-12-13T14:22:07+00:00"
+ },
+ {
+  "source": "HN (72pts)",
+  "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+  "link": "https://lasergrid.app/?from=rd-hn2",
+  "summary": "",
+  "date": "2026-12-11T15:41:03+00:00"
  },
  {
   "source": "HN (225pts)",
@@ -497,14 +490,14 @@
   "date": "2026-12-11T17:12:56+00:00"
  },
  {
-  "source": "HN (373pts)",
+  "source": "HN (407pts)",
   "title": "AI is writing the equivalent of the public internet every 15 days",
   "link": "https://www.sid.ai/research/llm-output-vs-human-text",
   "summary": "",
   "date": "2026-12-13T19:06:06+00:00"
  },
  {
-  "source": "HN (214pts)",
+  "source": "HN (375pts)",
   "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
   "link": "https://vurt.org/articles/leaving-canonical/",
   "summary": "",
@@ -518,28 +511,21 @@
   "date": "2026-12-11T19:42:24+00:00"
  },
  {
-  "source": "HN (1000pts)",
-  "title": "OpenFace \u2013 A permanent archive for open-source AI models",
-  "link": "https://openface.co/",
-  "summary": "",
-  "date": "2026-12-11T08:57:01+00:00"
- },
- {
-  "source": "HN (480pts)",
+  "source": "HN (584pts)",
   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
   "summary": "",
   "date": "2026-12-12T21:18:38+00:00"
  },
  {
-  "source": "HN (92pts)",
+  "source": "HN (98pts)",
   "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
   "link": "https://www.air.security/blog-posts/ai-hulud",
   "summary": "",
   "date": "2026-12-13T18:47:49+00:00"
  },
  {
-  "source": "HN (199pts)",
+  "source": "HN (203pts)",
   "title": "Show HN: No Slop UI",
   "link": "https://no-slop-ui.dev/",
   "summary": "",
@@ -631,6 +617,13 @@
  },
  {
   "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent canary canary.20261214T070524Z-v1.0.3",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3",
+  "summary": "Hermes Agent v1.0.3+canary.20261214T070524Z (canary.20261214T070524Z-v1.0.3) Release Date: December 14, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (man",
+  "date": "2026-12-14T07:49:56+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
   "title": "hermes-agent rc.4-v1.0.4",
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.4-v1.0.4",
   "summary": "{\"attempt\":4,\"autopublish\":false,\"claimEpoch\":1797195808,\"commit\":\"0b\u2026",
@@ -649,13 +642,6 @@
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.2-v1.0.4",
   "summary": "{\"attempt\":2,\"autopublish\":false,\"claimEpoch\":1797172811,\"commit\":\"4f\u2026",
   "date": "2026-12-13T14:40:11+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent rc.1-v1.0.4",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.4",
-  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797167208,\"commit\":\"8d\u2026",
-  "date": "2026-12-13T13:06:48+00:00"
  },
  {
   "source": "release: PrefectHQ/fastmcp",
@@ -682,8 +668,8 @@
   "source": "release: Significant-Gravitas/AutoGPT",
   "title": "AutoGPT Preview seed fixture (rolling)",
   "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
-  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@b0b7d66505d3 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, s",
-  "date": "2026-12-13T04:47:49+00:00"
+  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@327c5808c106 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, s",
+  "date": "2026-12-14T06:22:44+00:00"
  },
  {
   "source": "release: anthropics/claude-agent-sdk-python",
@@ -736,6 +722,20 @@
  },
  {
   "source": "release: comet-ml/opik",
+  "title": "opik 2.4.20-8017",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.20-8017",
+  "summary": "Update versions to 2.4.19 and bump base version to 2.4.20",
+  "date": "2026-12-14T08:20:28+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.4.19",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19",
+  "summary": "What's Changed [NA] [SDK] [DOCS] feat: custom classifier rules in the Python SDK, and a guardrails docs refresh by @alexkuzmik in #10327 [OPIK-9415] [INFRA] chore: send an OIDC token with the release-n-deploy completion call by @ferc in #10255 [NA] [FE] feat: framed stats chips and a redesigned cost",
+  "date": "2026-12-14T08:19:57+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
   "title": "opik 2.4.19-8014",
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-8014",
   "summary": "[NA] [BE] feat: price custom unit rates and carve-outs in the cost en\u2026",
@@ -747,20 +747,6 @@
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-10332-merge-6686",
   "summary": "Merge 70d7082 into 25d8c05 \u2026",
   "date": "2026-12-11T21:13:56+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.19-10332-merge-6675",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-10332-merge-6675",
-  "summary": "Merge 70d7082 into 25d8c05 \u2026",
-  "date": "2026-12-11T21:13:56+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.19-10332-merge-6674",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-10332-merge-6674",
-  "summary": "Merge 29e770c into 25d8c05 \u2026",
-  "date": "2026-12-11T21:02:39+00:00"
  },
  {
   "source": "release: debpalash/VoiceStudio",
@@ -775,6 +761,13 @@
   "link": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1-beta.1",
   "summary": "Download Platform Download Signing Windows x64 Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway Windows ARM64 (experimental) Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway macOS Apple Silicon DMG ",
   "date": "2026-12-12T06:35:55+00:00"
+ },
+ {
+  "source": "release: deepseek-ai/deepseek-harness",
+  "title": "deepseek-harness v0.3.0-rc.2",
+  "link": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+  "summary": "\u4e2d\u6587 | English \u65b0\u589e\u529f\u80fd \u81ea\u52a8\u7535\u8111\u64cd\u4f5c\uff08Computer Use\uff09\u529f\u80fd\u53ef\u5728\u63d2\u4ef6\u9875\u7684\u300c\u5185\u7f6e\u63d2\u4ef6\u914d\u7f6e\u300d\u4e2d\u5f00\u542f\u3002 @CreatixChu , @Tuyixiang , @Dudu-0223 , @he-yufeng \u95ee\u9898\u4fee\u590d \u9488\u5bf9\u7ecf NPM \u53d1\u5e03\u7684 Computer Use \u8f85\u52a9\u7a0b\u5e8f\u8fdb\u884c\u7b7e\u540d\u3002 @yudshj \u517c\u5bb9\u65e7\u7248 profile \u4e2d\u5f03\u7528\u7684 agents \u914d\u7f6e\u5bfc\u542f\u52a8\u5931\u8d25\u7684\u95ee\u9898\u3002 @Dudu-0223 \u4fee\u590d\u4f1a\u8bdd\u9762\u677f\u4e2d\u5c55\u5f00\u884c\u4e3a\u53ef\u80fd\u975e\u9884\u671f\u7684\u95ee\u9898\u3002 @Tuyixiang \u5176\u4ed6\u53d8\u66f4 \u63d0\u4f9b cua-mcp \u5b98\u65b9\u6a21\u677f\uff0c\u53ef\u901a\u8fc7 dsh --profile cua-mcp \u65b9\u5f0f\u76f4\u63a5\u542f\u52a8\u3002 @LegGas",
+  "date": "2026-12-14T08:56:12+00:00"
  },
  {
   "source": "release: deepseek-ai/deepseek-harness",
@@ -833,20 +826,6 @@
   "date": "2026-12-12T01:16:46+00:00"
  },
  {
-  "source": "release: huangjunsen0406/py-xiaozhi",
-  "title": "py-xiaozhi v2.2.4",
-  "link": "https://github.com/huangjunsen0406/py-xiaozhi/releases/tag/v2.2.4",
-  "summary": "What's Changed perf(build): \u5b89\u88c5\u5305\u7626\u8eab ~350MB\uff08PySide6-Essentials + \u7701\u7565 ffprobe\uff09\u5e76\u4fee\u590d macOS \u6253\u5305\u7248\u97f3\u91cf\u63a7\u5236 ( #346 ) @huangjunsen0406 Full Changelog : v2.2.3...v2.2.4 Documentation \u5728\u7ebf\u6587\u6863",
-  "date": "2026-12-11T06:50:38+00:00"
- },
- {
-  "source": "release: huangjunsen0406/py-xiaozhi",
-  "title": "py-xiaozhi v2.2.3",
-  "link": "https://github.com/huangjunsen0406/py-xiaozhi/releases/tag/v2.2.3",
-  "summary": "What's Changed fix(build): macOS \u6253\u5305\u4ea7\u7269\u56e0\u7b7e\u540d\u6743\u5229\u7f3a\u5931\u65e0\u6cd5\u542f\u52a8 ( #345 ) @0x0021 Full Changelog : v2.2.2...v2.2.3 Documentation \u5728\u7ebf\u6587\u6863",
-  "date": "2026-12-11T04:47:09+00:00"
- },
- {
   "source": "release: huggingface/transformers",
   "title": "transformers Patch release v5.27.1",
   "link": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
@@ -862,24 +841,31 @@
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow nightly",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
-  "summary": "Release nightly created from c33cf3d at 2026-12-13 13:11:50+00:00",
-  "date": "2026-12-13T13:11:54+00:00"
+  "title": "ragflow dev-20261214-4",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261214-4",
+  "summary": "fix: add missing description to timeline template ( #23589 )",
+  "date": "2026-12-14T08:02:24+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261212",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261212",
-  "summary": "build: update Infinity to v0.7.6-dev4 ( #23530 )",
-  "date": "2026-12-12T04:29:50+00:00"
+  "title": "ragflow dev-20261214-3",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261214-3",
+  "summary": "Resolve built-in DeepDoc engine as the default OCR model ( #23577 )",
+  "date": "2026-12-14T06:46:41+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261214-2: fix(syncer): quote MySQL table names returned by SHOW TABLES (#23540)",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261214-2",
+  "summary": "Closes #23539 .",
+  "date": "2026-12-14T05:37:17+00:00"
  },
  {
   "source": "release: koala73/worldmonitor",
-  "title": "worldmonitor convex-deployed: fix(readouts): mark historical Analyst adoption inconclusive (#12507)",
+  "title": "worldmonitor convex-deployed",
   "link": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed",
-  "summary": "Keep aggregate counts while dropping a comparison that mixed gate events with all dashboard visits. Distinguish entry attempts from successful opens and exclude incomplete source totals.",
-  "date": "2026-12-14T04:05:32+00:00"
+  "summary": "fix(growth): defer cardless digest trial off Day-0 surfaces and split\u2026",
+  "date": "2026-12-14T07:23:14+00:00"
  },
  {
   "source": "release: langchain-ai/langchain",
@@ -924,11 +910,32 @@
   "date": "2026-12-13T01:23:03+00:00"
  },
  {
-  "source": "release: modelcontextprotocol/servers",
-  "title": "servers v2.8.0",
-  "link": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0",
-  "summary": "Packages Package Version Registry In this release @modelcontextprotocol/server-everything 2.4.1 npm unchanged @modelcontextprotocol/server-filesystem 2.4.3 npm published @modelcontextprotocol/server-memory 2.2.3 npm unchanged @modelcontextprotocol/server-sequential-thinking 2.2.1 npm unchanged mcp-s",
-  "date": "2026-12-11T08:00:33+00:00"
+  "source": "release: n8n-io/n8n",
+  "title": "n8n v2",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/v2",
+  "summary": "2.50.11 (2026-12-14) Bug Fixes core: Always pass explicit HTTP and HTTPS agents in OAuth2 token ( #47207 ) ( 6338066 ) core: Hide headers used by built-in authentication in resume output of the Wait node ( #47250 ) ( 92f233c ) editor: Add vertical spacing above credential help banner ( #47221 ) ( 6d",
+  "date": "2026-12-14T08:26:08+00:00"
+ },
+ {
+  "source": "release: n8n-io/n8n",
+  "title": "n8n v1: :rocket: Release 1.123.108 (#47431)",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/v1",
+  "summary": "Co-authored-by: Matsuuu 16068444+Matsuuu@users.noreply.github.com Co-authored-by: Matsuuu matias.huhta@n8n.io",
+  "date": "2026-12-14T07:24:39+00:00"
+ },
+ {
+  "source": "release: n8n-io/n8n",
+  "title": "n8n stable",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/stable",
+  "summary": "3.5.8 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47197 ) ( 52e01e4 ) core: Let the verified Brave Search package install again ( #47296 ) ( 3102bfe )",
+  "date": "2026-12-14T08:21:15+00:00"
+ },
+ {
+  "source": "release: n8n-io/n8n",
+  "title": "n8n n8n@3.6.3",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.3",
+  "summary": "3.6.3 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47196 ) ( d9a97c9 ) core: Let the verified Brave Search package install again ( #47297 ) ( 3b4b535 ) Custom Model Endpoint Node: Show the node in search and evaluations, and name conn",
+  "date": "2026-12-14T08:21:51+00:00"
  },
  {
   "source": "release: ruvnet/ruflo",
@@ -960,24 +967,24 @@
  },
  {
   "source": "release: simplexai-labs/linger",
-  "title": "linger Linger Mobile 0.2.0 (Beta)",
-  "link": "https://github.com/simplexai-labs/linger/releases/tag/mobile-v0.2.0",
-  "summary": "Linger Mobile 0.2.0 (Beta) Compatibility : Requires Linger Desktop >= 0.2.4 Downloads iOS (TestFlight) : https://testflight.apple.com/join/vgz851MA ( 0.1.0 , iOS build 32 ) Android (APK) : Download Linger-Mobile-0.2.0-android.apk (or the rolling Linger-android-latest.apk from mobile-latest ) ( 0.1.0",
-  "date": "2026-12-11T14:50:15+00:00"
- },
- {
-  "source": "release: simplexai-labs/linger",
-  "title": "linger Linger Mobile Latest (Beta)",
-  "link": "https://github.com/simplexai-labs/linger/releases/tag/mobile-latest",
-  "summary": "Linger Mobile Latest (Beta) Compatibility : Requires Linger Desktop >= 0.2.4 Downloads iOS (TestFlight) : https://testflight.apple.com/join/vgz851MA ( 0.1.0 , iOS build 32 + OTA music avatars) Android (APK) : Download Linger-android-latest.apk ( 0.1.0 , Android build 14 , commit 5dff9a25 ) What's Ne",
-  "date": "2026-12-14T03:52:03+00:00"
- },
- {
-  "source": "release: simplexai-labs/linger",
   "title": "linger Linger Desktop 0.2.4 (Beta)",
   "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-v0.2.4",
   "summary": "Linger Desktop 0.2.4 (Beta) for macOS (Apple silicon), Windows x64 and Linux x64. Note The Linger desktop app is currently in Beta and under active development. You may run into rough edges during installation or updates (for example, Windows SmartScreen warnings while the Windows installer is unsig",
-  "date": "2026-12-11T14:59:56+00:00"
+  "date": "2026-12-14T08:52:24+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
+  "title": "linger desktop-canary-v0.2.5-canary.3",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.5-canary.3",
+  "summary": "Rebase Linger Canary onto latest main ( 81545c7 ), including merged\u2026",
+  "date": "2026-12-11T14:19:23+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
+  "title": "linger Linger Update Channel: stable",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/channel-stable",
+  "summary": "Active stable channel feed pointer for Linger 2+1 incremental updates. Active App Version: 0.2.5 ( app-v0.2.5 ) Manifest: app-manifest.json + app-manifest.json.sig Changelog: changelog.json Always published as a prerelease so releases/latest remains the newest stable desktop-v* full installer.",
+  "date": "2026-12-11T15:06:20+00:00"
  },
  {
   "source": "release: stablyai/orca",
@@ -1071,11 +1078,326 @@
   "date": "2026-12-11T20:58:19+00:00"
  },
  {
-  "source": "HF model (3428 dl)",
-  "title": "New on the Hub: ACE-Music/ACE-Music-V1-Flash",
-  "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-  "summary": "pipeline: text-to-audio. tags: ace-music, safetensors, music, music-generation, song-generation, text-to-music",
-  "date": "2026-12-11T04:24:00+00:00"
+  "source": "arXiv",
+  "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+  "link": "https://arxiv.org/abs/2612.18324",
+  "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-polic",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Difference in Task Performance on Sparse Speech Representations",
+  "link": "https://arxiv.org/abs/2612.18817",
+  "summary": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this ",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
+  "link": "https://arxiv.org/abs/2612.18764",
+  "summary": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluat",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+  "link": "https://arxiv.org/abs/2612.17799",
+  "summary": "LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally dif",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+  "link": "https://arxiv.org/abs/2612.18054",
+  "summary": "Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing pipelines either copy raw tables through the token stream or execute unconstrained code in privileged containers. We propose RefCompiler, a referen",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+  "link": "https://arxiv.org/abs/2612.18102",
+  "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, ",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+  "link": "https://arxiv.org/abs/2612.18128",
+  "summary": "Large language model (LLM) agents are increasingly applied to long-horizon tasks that require sustained interactions and iterative decision-making. In such environments, agents often need to learn from their previous attempts, improving future behaviors by extracting and reusing useful knowledge from past experiences. This capability, known as experiential learning, is essential for enabling agent",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+  "link": "https://arxiv.org/abs/2612.18226",
+  "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. ",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+  "link": "https://arxiv.org/abs/2612.18321",
+  "summary": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and orga",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+  "link": "https://arxiv.org/abs/2612.18837",
+  "summary": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Deep Learning-Based Detection of Prompt Injection Attacks in Turkish Inputs",
+  "link": "https://arxiv.org/abs/2612.17434",
+  "summary": "Large Language Models (LLMs) are increasingly deployed across critical domains such as software development, education, healthcare, finance, and cybersecurity. However, their rapid adoption has introduced novel security risks, particularly prompt injection attacks, in which adversarial inputs are used to manipulate system instructions and bypass safety mechanisms. While existing detection studies ",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
+  "link": "https://arxiv.org/abs/2612.17494",
+  "summary": "AI coding agents are making software dramatically cheaper and faster to write, shifting the engineering bottleneck from generating changes to knowing which ones to trust. That challenge is especially acute at Roblox's scale, where every change ships toward a live platform serving 138 million daily active users, millions of creators, and infrastructure moving over 18 trillion messages a day. To mee",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+  "link": "https://arxiv.org/abs/2612.17952",
+  "summary": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Al",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
+  "link": "https://arxiv.org/abs/2612.18001",
+  "summary": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models. Existing studies mainly focus on designing adversarial prompts and safeguard mechanisms, but the role of the generative process in this persistent vul",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+  "link": "https://arxiv.org/abs/2612.18611",
+  "summary": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural diagram of icons and arrow",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
+  "link": "https://arxiv.org/abs/2612.18826",
+  "summary": "Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff schedule, so a domain parked behind h",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
+  "link": "https://arxiv.org/abs/2612.18849",
+  "summary": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as d",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Text Preprocessing for Red Teaming of Large Language Models",
+  "link": "https://arxiv.org/abs/2612.18946",
+  "summary": "The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses. Jailbreak attacks based on prompt optimizations or encryption transformations are able to obfuscate the malicious intentions of the adversary queries and retrieve unsafe responses from the models, reaching high success rates. In this work, we perform LLM re",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries",
+  "link": "https://arxiv.org/abs/2612.17386",
+  "summary": "Vision-language models (VLMs) increasingly answer questions about people in images, including questions that no model should answer. We audit abstention on autism spectrum disorder (ASD) and major depressive disorder (MDD) attribution from facial images. Neither condition can be diagnosed from a face, apparent demographics, or a brief self-description, so every trial should return \"Cannot determin",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+  "link": "https://arxiv.org/abs/2612.17422",
+  "summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking",
+  "link": "https://arxiv.org/abs/2612.17483",
+  "summary": "Chunking is a hidden bottleneck in dense retrieval and retrieval-augmented generation (RAG): it determines the units that can be indexed, retrieved, and used as evidence. Yet most systems still segment documents with fixed token windows or globally thresholded similarity drops, treating chunking as an engineering heuristic rather than a statistical decision. We propose SEISMOS, a statistical signa",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "MalAgent: Explainable Fileless Malware Detection Without Labeled Training Data",
+  "link": "https://arxiv.org/abs/2612.18032",
+  "summary": "Fileless malware executes in memory by leveraging legitimate binaries, making it mostly invisible to traditional signature-based detection tools. Recent work focuses on applying machine learning to detect fileless malware through system behavioral events and achieves strong performance, but at the cost of requiring a large amount of labeled training data. As fileless malware continues to evolve, c",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
+  "link": "https://arxiv.org/abs/2612.17357",
+  "summary": "Position-independent caching (PIC) accelerates large language model serving by compiling reusable context chunks once and assembling their key-value (KV) caches on demand. This suits retrieval-augmented generation, where requests reuse overlapping documents in different orders. However, PIC introduces context staleness: independently compiled chunks encode local positions, so linked caches suffer ",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing",
+  "link": "https://arxiv.org/abs/2612.17376",
+  "summary": "Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by integrating information retrieval from knowledge databases, significantly improving the generated results' accuracy, relevance, and contextual richness. An in-depth analysis of RAG reveals that its diverse operations are primarily constrained by memory bottlenecks. The diversity and continual evolution of RAG algorithms ",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+  "link": "https://arxiv.org/abs/2612.18750",
+  "summary": "This paper presents a field-based, cross-sectional statistical evaluation of user satisfaction with Cortex, a generative AI copilot deployed in well construction activities at Petrobras. Although large language models and retrieval-augmented generation (RAG) architectures are expanding in industrial environments, empirical evidence regarding the factors associated with user satisfaction in product",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
+  "link": "https://arxiv.org/abs/2612.17391",
+  "summary": "Machine learning systems are frequently deployed for high-risk use cases, from evaluating loan applications to predicting recidivism. The ethical issues surrounding the research and development of machine learning algorithms are well-documented. However, far less is known about how these issues are handled in practice once algorithms leave the lab and are deployed in real systems. In particular, t",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
+  "link": "https://arxiv.org/abs/2612.18756",
+  "summary": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overc",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.17468",
+  "summary": "Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them d",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+  "link": "https://arxiv.org/abs/2612.17470",
+  "summary": "The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+  "link": "https://arxiv.org/abs/2612.17570",
+  "summary": "Large language models (LLMs) are increasingly important for agentic and scientific computing workflows. With large open-weight models exceeding the aggregate HBM capacity of a single GPU-based node, inference deployments often span multiple nodes over heterogeneous interconnects. Choosing the appropriate parallelization strategy is crucial for efficient hardware utilization and optimal performance",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+  "link": "https://arxiv.org/abs/2612.17590",
+  "summary": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offlin",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Reducing Verification and Drafting Costs in Lossless Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.17739",
+  "summary": "In SGLang's DSpark implementation, the cost model used to select verification budgets misses CUDA Graph boundaries, while the drafter still computes full blocks even when only some positions are verified. We introduce BudgetSpec, a DSpark-based system combining budget-aware sparse drafting, CUDA Graph-aware cost estimation, and position calibration. Sparse drafting uses the verification budget ava",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits",
+  "link": "https://arxiv.org/abs/2612.17774",
+  "summary": "We study teacher-agnostic, output-only distillation of tabular foundation models for outlier detection. Our method trains a logic gate network on teacher scores for unlabeled target rows and compiles it into a standalone, dataset-specific circuit. Across four teachers and the 47 classical ADBench datasets, these circuits generally outperform TabM and XGBoost students in detection performance on un",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+  "link": "https://arxiv.org/abs/2612.17776",
+  "summary": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-schedulin",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+  "link": "https://arxiv.org/abs/2612.17946",
+  "summary": "During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction with an upper repulsive ceiling. We study its dynamics in three stages. First, in single-prompt runs up to 800 tokens on Llama-3.1-8B (FP16) and Llama-3.1-70B (4-b",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+  "link": "https://arxiv.org/abs/2612.17987",
+  "summary": "Security-critical LLM agents authorize multi-call assistant turns atomically: if any proposed tool call is denied or malformed, nothing commits. This holds only if the gate receives every emitted call. Under Language-Theoretic Security (LangSec), LLM serving parsers practice shotgun parsing: interleaving wire extraction with partial declaration filtering (tool_indices) and per-block JSONDecodeErro",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+  "link": "https://arxiv.org/abs/2612.18060",
+  "summary": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and s",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.18073",
+  "summary": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning existing branches cannot add tokens beyond its leaves, while redrafting within the round risks duplicate prefix-cache o",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+  "link": "https://arxiv.org/abs/2612.18111",
+  "summary": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE d",
+  "date": "2026-12-14T00:00:00-05:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.1-v1.0.4",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.4",
+  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797167208,\"commit\":\"8d\u2026",
+  "date": "2026-12-13T13:06:48+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.4.19-10332-merge-6675",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-10332-merge-6675",
+  "summary": "Merge 70d7082 into 25d8c05 \u2026",
+  "date": "2026-12-11T21:13:56+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.4.19-10332-merge-6674",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-10332-merge-6674",
+  "summary": "Merge 29e770c into 25d8c05 \u2026",
+  "date": "2026-12-11T21:02:39+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow nightly",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
+  "summary": "Release nightly created from c33cf3d at 2026-12-13 13:11:50+00:00",
+  "date": "2026-12-13T13:11:54+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261212",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261212",
+  "summary": "build: update Infinity to v0.7.6-dev4 ( #23530 )",
+  "date": "2026-12-12T04:29:50+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
+  "title": "linger Linger Mobile 0.2.0 (Beta)",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/mobile-v0.2.0",
+  "summary": "Linger Mobile 0.2.0 (Beta) Compatibility : Requires Linger Desktop >= 0.2.4 Downloads iOS (TestFlight) : https://testflight.apple.com/join/vgz851MA ( 0.1.0 , iOS build 32 ) Android (APK) : Download Linger-Mobile-0.2.0-android.apk (or the rolling Linger-android-latest.apk from mobile-latest ) ( 0.1.0",
+  "date": "2026-12-11T14:50:15+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
+  "title": "linger Linger Mobile Latest (Beta)",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/mobile-latest",
+  "summary": "Linger Mobile Latest (Beta) Compatibility : Requires Linger Desktop >= 0.2.4 Downloads iOS (TestFlight) : https://testflight.apple.com/join/vgz851MA ( 0.1.0 , iOS build 32 + OTA music avatars) Android (APK) : Download Linger-android-latest.apk ( 0.1.0 , Android build 14 , commit 5dff9a25 ) What's Ne",
+  "date": "2026-12-14T03:52:03+00:00"
  },
  {
   "source": "release: ComposioHQ/composio",
@@ -1183,27 +1505,6 @@
   "date": "2026-12-12T00:40:06+00:00"
  },
  {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent waived-rc.3-v1.0.2-2",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/waived-rc.3-v1.0.2-2",
-  "summary": "{\"attempt\":3,\"attemptRef\":\"rc.3-v1.0.2\",\"jobs\":{\"macos-packaged-arm64\u2026",
-  "date": "2026-12-11T07:32:12+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent waived-rc.3-v1.0.2-1",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/waived-rc.3-v1.0.2-1",
-  "summary": "{\"attempt\":3,\"attemptRef\":\"rc.3-v1.0.2\",\"jobs\":{\"ci\":[\"Full CI pipeli\u2026",
-  "date": "2026-12-11T06:22:11+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent waived-rc.2-v1.0.2-2",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/waived-rc.2-v1.0.2-2",
-  "summary": "{\"attempt\":2,\"attemptRef\":\"rc.2-v1.0.2\",\"jobs\":{\"windows-packaged\":[\"\u2026",
-  "date": "2026-12-11T04:39:02+00:00"
- },
- {
   "source": "release: comet-ml/opik",
   "title": "opik 2.4.19-8008: [NA] [BE] perf: render and send ai-labels jobs concurrently (#10323)",
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19-8008",
@@ -1223,279 +1524,6 @@
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261211-7",
   "summary": "Fix: remove old license ( #23500 )",
   "date": "2026-12-11T09:04:45+00:00"
- },
- {
-  "source": "release: simplexai-labs/linger",
-  "title": "linger desktop-canary-v0.2.5-canary.3",
-  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.5-canary.3",
-  "summary": "Rebase Linger Canary onto latest main ( 81545c7 ), including merged\u2026",
-  "date": "2026-12-11T14:19:23+00:00"
- },
- {
-  "source": "release: stablyai/orca",
-  "title": "orca Orca Mobile Android android-v0.0.77",
-  "link": "https://github.com/stablyai/orca/releases/tag/android-v0.0.77",
-  "summary": "Thank you so much for using Orca and for your continued support! \u2764\ufe0f The short version 0.0.77 builds on 0.0.76. For the big picture, read the 0.0.76 notes . This release adds: Pairing from your computer: Pair the phone with a remote server from desktop Settings, or from a browser that is already pair",
-  "date": "2026-12-11T07:18:45+00:00"
- },
- {
-  "source": "arXiv",
-  "title": "How to Train a Frontier LLM-based ASR Model",
-  "link": "https://arxiv.org/abs/2612.15931",
-  "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS",
-  "link": "https://arxiv.org/abs/2612.16022",
-  "summary": "Post-training for diffusion-based text-to-speech (TTS) relies on reinforcement learning (RL) and few-step distillation. However, existing literature largely investigates these components in isolation, lacking a cohesive post-training paradigm. To bridge this gap, we present a fully unsupervised, unified post-training framework applicable to both autoregressive (AR) and non-autoregressive (NAR) dif",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention",
-  "link": "https://arxiv.org/abs/2612.17066",
-  "summary": "Target-speaker automatic speech recognition (TS-ASR) requires a model to identify a designated speaker and recognize their speech within an acoustic mixture. Adapting speech foundation models (SFMs) for TS-ASR has largely focused on designing intricate conditioning modules, while overlooking a fundamental question: what makes a pretrained SFM inherently suitable for TS-ASR? To investigate this, we",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
-  "link": "https://arxiv.org/abs/2612.17287",
-  "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\t",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Uncertainty as an Underconstrained Axis in Lossy Compression",
-  "link": "https://arxiv.org/abs/2612.16217",
-  "summary": "Classical rate-distortion theory minimises expected distortion at a given coding rate but does not constrain the uncertainty of the reconstructed signal at the decoder. Predictive uncertainty U is here formalised as the conditional variance of the reconstruction given the source, and shown to be an underconstrained degree of freedom of RD-optimal compression with a measurable downstream effect: at",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
-  "link": "https://arxiv.org/abs/2612.16446",
-  "summary": "Spoken dialogue models need clean per-speaker audio. Collecting such data from in-the-wild monaural audio is challenging. This is because not only is the speech degraded, but the number of speakers is also often unknown. To acquire per-speaker clean audio from such recordings, we need a separation and restoration model that is robust to in-the-wild recordings with an unknown number of speakers. To",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
-  "link": "https://arxiv.org/abs/2612.15525",
-  "summary": "Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enha",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
-  "link": "https://arxiv.org/abs/2612.15592",
-  "summary": "Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misuse but also disrupt legitimate tasks, while trusted targets need not be task-correct. We present sink-scoped provenance-aware minting, a runtime that checks authority-bearing tool arguments and recovers rejected values through trusted-reference resolution or can",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
-  "link": "https://arxiv.org/abs/2612.16214",
-  "summary": "Recursive self-improvement (RSI) enables LLM agents to automatically optimize LLM serving engines across kernels, schedulers, and parallel topologies, unlocking substantial throughput and latency gains. However, existing RSI frameworks fail to scale this optimization: serial loops advance one round at a time, statically bound parallel agents leave GPUs idle during LLM decision bubbles, and statele",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
-  "link": "https://arxiv.org/abs/2612.16607",
-  "summary": "Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive, benefits the agents at a third party's expense, and was never intended by the designer; existing evaluations measure outcomes and rarely score the oversight already present. We use four small games as instruments, each isolating one mec",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
-  "link": "https://arxiv.org/abs/2612.17228",
-  "summary": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate mod",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
-  "link": "https://arxiv.org/abs/2612.15528",
-  "summary": "Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence. This paper presents a comparative study of intrinsic hallucination detection for financial RAG, where the task is to det",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
-  "link": "https://arxiv.org/abs/2612.15628",
-  "summary": "Reading a model's chain-of-thought (CoT) is a promising way to oversee a model's behavior, but the evidence for it comes almost entirely from English. We asked whether CoT oversight still works when a user writes in a low-resource language like in Swahili or Kinyarwanda. Using 100 harmful and 100 matched harmless JailbreakBench requests in English, Swahili and Kinyarwanda, we study three small ope",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling",
-  "link": "https://arxiv.org/abs/2612.15876",
-  "summary": "Modern ads ranking systems update models daily or hourly to track shifting user behavior. However, continual training exposes CVR prediction to heterogeneous and non-stationary label noise from accidental clicks, delayed attribution, and system artifacts. Such noisy updates can overwrite stable user preference patterns, leading to catastrophic forgetting. We introduce RoLGaL (Robust Learning with ",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
-  "link": "https://arxiv.org/abs/2612.16134",
-  "summary": "Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows. However, existing agent platforms adopt persistent full-task permission models. Such overbroad, long-lived privileges substantially expand the attack surface, enabling indirect prompt injection adversaries to chain cross-step privileges and ",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
-  "link": "https://arxiv.org/abs/2612.17197",
-  "summary": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-stakes environments. We propose a novel architecture known as Membrane Intelligence. This paper presents Heart QC, the multi-stage quality control mechanism embedded within membrane intelligence, an ar",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
-  "link": "https://arxiv.org/abs/2612.17087",
-  "summary": "The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complete a task while violating these constraints. Safety policies that constrain nested control flow and scoped data flow in a",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
-  "link": "https://arxiv.org/abs/2612.15514",
-  "summary": "During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs. Current systems use such information through aggregation to generate insights for decision-making. However, few studies have systematically examined how this information can be leveraged to address users' sp",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
-  "link": "https://arxiv.org/abs/2612.15731",
-  "summary": "Long-context techniques in agentic LLM workloads, such as sparse attention, retrieval-augmented generation (RAG), and recurrent models, introduce computational heterogeneity across fine-grained sub-computations, while emerging systems pair dense, compute-centric hardware (e.g., GPUs) with dataflow, SRAM-centric hardware (e.g., FPGAs). This motivates fine-grained disaggregated inference beyond the ",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
-  "link": "https://arxiv.org/abs/2612.16054",
-  "summary": "Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architectur",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
-  "link": "https://arxiv.org/abs/2612.16247",
-  "summary": "Vision-language retrieval-augmented generation (VL-RAG) pipelines are widely adopted to improve the performance of vision-language models (VLMs) on knowledge-intensive tasks. However, the addition of an external vision-language knowledge base introduces a new attack surface. To examine the security vulnerabilities of VL-RAG systems, we propose BadRoute, the first backdoor attack on VL-RAG. BadRout",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "The Knowledge-Context Protocol for Chemistry",
-  "link": "https://arxiv.org/abs/2612.16751",
-  "summary": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Know",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Can Coding Agents Build Search Engines?",
-  "link": "https://arxiv.org/abs/2612.16984",
-  "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and opti",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
-  "link": "https://arxiv.org/abs/2612.17109",
-  "summary": "We present our system for the GermEval 2025 Shared Task on Candy Speech Detection, which focuses on identifying and categorizing positive expressions in German YouTube comments. To address the task, we apply a Retrieval-Augmented Generation approach using large language models, experimenting with two target output formats, an XML-style and a CoNLL-style format. Our few-shot setup, which selects re",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification",
-  "link": "https://arxiv.org/abs/2612.15576",
-  "summary": "Algerian Darija is a low-resource language for NLP: it has no standardized orthography and is written with a constant mix of Arabic script, French, and arabizi (Latin-script Arabic with digits standing in for letters), often within a single message. We implement a Transformer encoder entirely from scratch in PyTorch and train it, without any pretraining, for binary sentiment classification of Alge",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
-  "link": "https://arxiv.org/abs/2612.15725",
-  "summary": "LLM-based information systems in regulated domains must produce answers that auditors can verify. This calls for claim-level auditing, where each response is split into atomic claims that are checked individually. Existing claim extraction methods fall short here in two ways. They assume plain prose, but enterprise answers mix prose, tables, lists and everything in between. They are also costly, c",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
-  "link": "https://arxiv.org/abs/2612.15899",
-  "summary": "Training compute is the quantity by which frontier AI systems are now governed, and the quantity by which capability is forecast. Using the MASK honesty benchmark and Epoch AI's compute archive, I construct an effective-capability index fitted to seventeen large language models. I show that capability and alignment part company as models scale. Accuracy, as a measure of capability, rises reliably ",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "ServiceDebt:Request-Shape-Aware Routing for Prefix-Cached Distributed LLM Serving",
-  "link": "https://arxiv.org/abs/2612.15521",
-  "summary": "Prefix caching reduces the prefill cost of large language model (LLM) serving, but distributed routers must still balance cache locality against interference from in-flight requests. Existing policies commonly summarize worker load using scalar quantities such as queue length or aggregate remaining-token pressure. We show that such summaries can cause load-state aliasing: under nearly identical re",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
-  "link": "https://arxiv.org/abs/2612.15798",
-  "summary": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, examine how these accelerators perform in large, interconnected serving systems. We present QuettaSim, a composable framework for cluster-scale LLM serving simulation that enables ",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
-  "link": "https://arxiv.org/abs/2612.15818",
-  "summary": "Key-value (KV) caching allows an autoregressive language model to generate tokens without recomputing its context, but the cache grows linearly with sequence length, so that GPU memory becomes the bottleneck. Existing compression methods rely on token eviction, quantization, system-level paging, or low-rank and cross-layer sharing, but those that share a compact representation across layers have s",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
-  "link": "https://arxiv.org/abs/2612.15982",
-  "summary": "Large language model (LLM) serving increasingly runs on cross-vendor clusters. Existing work focuses on optimizing the model deployment on these clusters to maximize LLM serving performance. However, existing clusters are rarely configured for the model and workload they serve, which makes it hard to maximize serving cost-efficiency even with an optimized model deployment. There are two investment",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
-  "link": "https://arxiv.org/abs/2612.16000",
-  "summary": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to th",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
-  "link": "https://arxiv.org/abs/2612.16196",
-  "summary": "Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy of HBM, DRAM, and SSD, and overlap KV loading with prefill computation layer by layer. To decide which tier holds each KV, existing systems rely on reuse probability, keeping the KV most likely to be reused in the fastest tiers. We observe that under layerwise ove",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
-  "link": "https://arxiv.org/abs/2612.16206",
-  "summary": "Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel instances and a shared host-memory pool, yet use the aggregate capacity poorly: tiers keep duplicate copies, instances cannot",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
-  "link": "https://arxiv.org/abs/2612.16243",
-  "summary": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The reason is twofold. First, researchers face a steep learning curve to rewrite the methods with the engine internals. Second",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
-  "link": "https://arxiv.org/abs/2612.16389",
-  "summary": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and lowers it on a sparse mixture-of-experts (MoE) model with shared projections. We introduce Trans-KV, a streaming quantizer ",
-  "date": "2026-12-11T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
-  "link": "https://arxiv.org/abs/2612.16393",
-  "summary": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decoding in shrinking batches. Because LLM serving engines bind each rollout instance to one policy version at a time, new-ver",
-  "date": "2026-12-11T00:00:00-05:00"
  },
  {
   "source": "release: comet-ml/opik",
@@ -1524,12 +1552,5 @@
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.18-7978",
   "summary": "[OPIK-9685] [FE] fix: fall back to the default pins when the saved pi\u2026",
   "date": "2026-12-11T09:43:55+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261211-6",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261211-6",
-  "summary": "Fix to download inifity deps to cache ( #23494 )",
-  "date": "2026-12-11T08:05:17+00:00"
  }
 ]
