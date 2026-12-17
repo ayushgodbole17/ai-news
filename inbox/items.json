@@ -288,6 +288,13 @@
  },
  {
   "source": "MarkTechPost",
+  "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+  "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+  "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost .",
+  "date": "2026-12-17T05:25:14+00:00"
+ },
+ {
+  "source": "MarkTechPost",
   "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
   "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
   "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
@@ -350,13 +357,6 @@
   "date": "2026-12-15T00:10:03+00:00"
  },
  {
-  "source": "MarkTechPost",
-  "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-  "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-  "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost .",
-  "date": "2026-12-14T18:23:33+00:00"
- },
- {
   "source": "MIT News",
   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
   "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
@@ -376,6 +376,13 @@
   "link": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
   "summary": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU time.",
   "date": "2026-12-16T00:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "How Higgsfield built a fast-growing business around AI video",
+  "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+  "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+  "date": "2026-12-17T04:53:24+00:00"
  },
  {
   "source": "TechCrunch AI",
@@ -474,13 +481,6 @@
   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
   "date": "2026-12-15T23:48:41+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
-  "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-  "date": "2026-12-15T23:35:00+00:00"
  },
  {
   "source": "The Verge AI",
@@ -764,6 +764,13 @@
  },
  {
   "source": "InfoQ",
+  "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+  "link": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust. It records existing application behavior and blocks deployment until the Rust version matches every recorded case. Benchmarks show large speedups for CLI and server workloads, but slower single calls because of FFI overhead. Some engineers criticized one-to-one ports. By Olimpiu Pop",
+  "date": "2026-12-17T06:06:00+00:00"
+ },
+ {
+  "source": "InfoQ",
   "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
   "link": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "summary": "Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine using the kitty graphics protocol. It includes a Chromium WebView component and supports macOS and Linux. Windows works through WSL. It also underlies the company's terminal-browser project. By Daniel Curtis",
@@ -861,13 +868,6 @@
   "date": "2026-12-14T16:00:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
-  "link": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Netflix previewed ja, a JDK 25+ terminal toolchain for Java that works with module, Maven, and Gradle projects. It bundles standalone tools for resolution, formatting, symbol search, and docs, aimed at developers and coding agents. By A N M Bazlur Rahman",
-  "date": "2026-12-14T14:42:00+00:00"
- },
- {
   "source": "ByteByteGo",
   "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
   "link": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
@@ -889,21 +889,28 @@
   "date": "2026-12-14T16:30:43+00:00"
  },
  {
-  "source": "HN (246pts)",
+  "source": "HN (258pts)",
+  "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+  "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+  "summary": "",
+  "date": "2026-12-17T04:20:49+00:00"
+ },
+ {
+  "source": "HN (247pts)",
   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
   "link": "https://jo3-l.dev/posts/chonky-sdk/",
   "summary": "",
   "date": "2026-12-15T16:19:24+00:00"
  },
  {
-  "source": "HN (127pts)",
+  "source": "HN (133pts)",
   "title": "Why I believe Anthropic is not trustworthy",
   "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
   "summary": "",
   "date": "2026-12-16T17:29:10+00:00"
  },
  {
-  "source": "HN (46pts)",
+  "source": "HN (47pts)",
   "title": "Anthropic Economic Index report: Undercurrents",
   "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
   "summary": "",
@@ -945,11 +952,18 @@
   "date": "2026-12-15T17:29:55+00:00"
  },
  {
-  "source": "HN (1163pts)",
+  "source": "HN (1483pts)",
   "title": "I don't want your goddamn Claude output",
   "link": "https://news.ycombinator.com/item?id=50927814",
   "summary": "",
   "date": "2026-12-16T23:28:40+00:00"
+ },
+ {
+  "source": "HN (158pts)",
+  "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+  "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+  "summary": "",
+  "date": "2026-12-16T19:15:05+00:00"
  },
  {
   "source": "HN (153pts)",
@@ -959,13 +973,6 @@
   "date": "2026-12-15T00:05:28+00:00"
  },
  {
-  "source": "HN (139pts)",
-  "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
-  "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-  "summary": "",
-  "date": "2026-12-16T19:15:05+00:00"
- },
- {
   "source": "HN (33pts)",
   "title": "Make your own phone widgets with Claude",
   "link": "https://claude.com/resources/articles/make-widgets",
@@ -973,7 +980,7 @@
   "date": "2026-12-15T03:05:37+00:00"
  },
  {
-  "source": "HN (175pts)",
+  "source": "HN (269pts)",
   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
   "link": "https://wisdomtable.ai/",
   "summary": "",
@@ -1029,7 +1036,7 @@
   "date": "2026-12-15T15:44:26+00:00"
  },
  {
-  "source": "HN (39pts)",
+  "source": "HN (41pts)",
   "title": "Show HN: LocalGPT \u2013 a ChatGPT-style iOS/Android app for your own LLM server",
   "link": "https://github.com/yazinsai/localgpt",
   "summary": "",
@@ -1050,7 +1057,7 @@
   "date": "2026-12-14T17:25:06+00:00"
  },
  {
-  "source": "HN (43pts)",
+  "source": "HN (44pts)",
   "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
   "link": "https://news.ycombinator.com/item?id=50903238",
   "summary": "",
@@ -1064,7 +1071,7 @@
   "date": "2026-12-15T16:30:49+00:00"
  },
  {
-  "source": "HN (633pts)",
+  "source": "HN (634pts)",
   "title": "Gemini Agent",
   "link": "https://gemini.google/overview/agent/",
   "summary": "",
@@ -1078,14 +1085,14 @@
   "date": "2026-12-15T22:07:20+00:00"
  },
  {
-  "source": "HN (259pts)",
+  "source": "HN (297pts)",
   "title": "Gemini Live 1 and Gemini Live Duplex 1",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
   "summary": "",
   "date": "2026-12-16T20:07:25+00:00"
  },
  {
-  "source": "HN (1175pts)",
+  "source": "HN (1185pts)",
   "title": "We call upon Congress to protect open source and open-weight A.I.",
   "link": "https://openintelligence.foundation/protect-open-models/",
   "summary": "",
@@ -1106,21 +1113,21 @@
   "date": "2026-12-15T15:13:59+00:00"
  },
  {
-  "source": "HN (662pts)",
+  "source": "HN (663pts)",
   "title": "Ask HN: How do I stop getting dumber",
   "link": "https://news.ycombinator.com/item?id=50906074",
   "summary": "",
   "date": "2026-12-15T15:26:14+00:00"
  },
  {
-  "source": "HN (128pts)",
+  "source": "HN (129pts)",
   "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
   "link": "https://news.ycombinator.com/item?id=50905886",
   "summary": "",
   "date": "2026-12-15T15:10:39+00:00"
  },
  {
-  "source": "HN (300pts)",
+  "source": "HN (347pts)",
   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
   "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
   "summary": "",
@@ -1135,10 +1142,17 @@
  },
  {
   "source": "release: BerriAI/litellm",
+  "title": "litellm v1.113.6",
+  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.113.6",
+  "summary": "Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.6 Same command for the docker.io/litellm/litel",
+  "date": "2026-12-17T04:57:22+00:00"
+ },
+ {
+  "source": "release: BerriAI/litellm",
   "title": "litellm v1.112.8",
   "link": "https://github.com/BerriAI/litellm/releases/tag/v1.112.8",
-  "summary": "Verify Docker Image Signature cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.8 What's Changed fix(proxy): backpor",
-  "date": "2026-12-17T02:25:56+00:00"
+  "summary": "Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.112.8 Same command for the docker.io/litellm/litel",
+  "date": "2026-12-17T04:57:19+00:00"
  },
  {
   "source": "release: BerriAI/litellm",
@@ -1153,13 +1167,6 @@
   "link": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0",
   "summary": "Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.114.0 Same command for the docker.io/litellm/litel",
   "date": "2026-12-17T03:51:52+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm 1.108.32 (LTS)",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.108.32",
-  "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-is",
-  "date": "2026-12-16T21:37:19+00:00"
  },
  {
   "source": "release: ComposioHQ/composio",
@@ -1219,6 +1226,13 @@
  },
  {
   "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent canary canary.20261217T064500Z-v1.0.6",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261217T064500Z-v1.0.6",
+  "summary": "Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6) Release Date: December 17, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (man",
+  "date": "2026-12-17T07:22:37+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
   "title": "hermes-agent Hermes Agent v1.0.6",
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
   "summary": "Hermes Agent v1.0.6 Mobile push notifications on Hermes Cloud Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn\u2019t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new ",
@@ -1237,13 +1251,6 @@
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.6",
   "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797456845,\"commit\":\"bf\u2026",
   "date": "2026-12-16T21:34:05+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent rc.1-v1.0.5",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.5",
-  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797422916,\"commit\":\"e8\u2026",
-  "date": "2026-12-16T12:08:36+00:00"
  },
  {
   "source": "release: PrefectHQ/fastmcp",
@@ -1529,8 +1536,8 @@
   "source": "release: koala73/worldmonitor",
   "title": "worldmonitor convex-deployed",
   "link": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed",
-  "summary": "feat(api): signed incident webhooks and developer map integration ( #1 \u2026",
-  "date": "2026-12-15T11:54:32+00:00"
+  "summary": "fix(growth): show the Day-0 follow screen again without the trial off\u2026",
+  "date": "2026-12-17T08:19:08+00:00"
  },
  {
   "source": "release: langchain-ai/langchain",
@@ -1569,10 +1576,17 @@
  },
  {
   "source": "release: mlflow/mlflow",
+  "title": "mlflow v3.18.2",
+  "link": "https://github.com/mlflow/mlflow/releases/tag/v3.18.2",
+  "summary": "Bump version to 3.18.2 ( #29005 ) [skip ci]",
+  "date": "2026-12-17T01:12:34+00:00"
+ },
+ {
+  "source": "release: mlflow/mlflow",
   "title": "mlflow Model Catalog",
   "link": "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest",
   "summary": "Per-provider model catalog files. Updated weekly by CI.",
-  "date": "2026-12-17T03:21:52+00:00"
+  "date": "2026-12-17T05:21:59+00:00"
  },
  {
   "source": "release: mlflow/mlflow",
@@ -1587,13 +1601,6 @@
   "link": "https://github.com/mlflow/mlflow/releases/tag/v3.12.2",
   "summary": "MLflow 3.12.2 is a patch release that fixes spark_udf environment archives being rejected on Databricks Serverless. Bug fixes: [Scoring] Avoid .. symlinks in prebuilt spark_udf environment archives ( #28817 , @joshuawong-db )",
   "date": "2026-12-14T09:51:14+00:00"
- },
- {
-  "source": "release: mlflow/mlflow",
-  "title": "mlflow MLflow 3.8.3",
-  "link": "https://github.com/mlflow/mlflow/releases/tag/v3.8.3",
-  "summary": "MLflow 3.8.3 is a patch release that includes a bug fix for spark_udf environment packaging on Databricks Serverless. Bug fixes: [Scoring] Avoid .. symlinks in prebuilt spark_udf environment archives ( #28816 , @joshuawong-db ) Small bug fixes and documentation updates: #28634 , @joshuawong-db",
-  "date": "2026-12-14T09:52:13+00:00"
  },
  {
   "source": "release: morluto/rea",
@@ -1613,29 +1620,29 @@
   "source": "release: n8n-io/n8n",
   "title": "n8n v2",
   "link": "https://github.com/n8n-io/n8n/releases/tag/v2",
-  "summary": "2.50.14 (2026-12-16)",
-  "date": "2026-12-16T09:39:20+00:00"
+  "summary": "2.50.15 (2026-12-17) Bug Fixes Bump @opentelemetry/resources to 2.12.1 ( #47818 ) ( a9c1ae2 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47815 ) ( 5babb8d ) core: Cancel in-process sub-workflows at the worker drain deadline while queued jobs",
+  "date": "2026-12-17T08:21:36+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
-  "title": "n8n v1: :rocket: Release 1.123.110 (#47777)",
-  "link": "https://github.com/n8n-io/n8n/releases/tag/v1",
-  "summary": "Co-authored-by: n8n-release-helper[bot] <265227495+n8n-release-helper[bot]@users.noreply.github.com>",
-  "date": "2026-12-16T08:20:34+00:00"
+  "title": "n8n n8n@3.7.2",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.2",
+  "summary": "3.7.2 (2026-12-17) Bug Fixes ai-builder: Hide the empty Assistant while the onboarding prompt loads ( #47823 ) ( f723f50 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47805 ) ( ce6931a ) editor: Show the trigger panel icons at one size and li",
+  "date": "2026-12-17T08:24:44+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
-  "title": "n8n stable",
-  "link": "https://github.com/n8n-io/n8n/releases/tag/stable",
-  "summary": "3.6.5 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47626 ) ( 3962fb5 )",
-  "date": "2026-12-16T08:44:37+00:00"
+  "title": "n8n n8n@2.50.15",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.15",
+  "summary": "2.50.15 (2026-12-17) Bug Fixes Bump @opentelemetry/resources to 2.12.1 ( #47818 ) ( a9c1ae2 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47815 ) ( 5babb8d ) core: Cancel in-process sub-workflows at the worker drain deadline while queued jobs",
+  "date": "2026-12-17T08:20:48+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
-  "title": "n8n n8n@3.7.1",
-  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.1",
-  "summary": "3.7.1 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47625 ) ( fb416c8 ) editor: Tidy Agent Builder chat toggle, header layout, and switch alignment ( #47631 ) ( f3367c8 ) Features core: Add workflow.afterActivate and workflow.afterDeactivate external hooks",
-  "date": "2026-12-16T08:25:57+00:00"
+  "title": "n8n beta",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/beta",
+  "summary": "3.7.2 (2026-12-17) Bug Fixes ai-builder: Hide the empty Assistant while the onboarding prompt loads ( #47823 ) ( f723f50 ) core, editor: Let users who can share credentials reveal executions that used a deleted credential ( #47805 ) ( ce6931a ) editor: Show the trigger panel icons at one size and li",
+  "date": "2026-12-17T08:23:04+00:00"
  },
  {
   "source": "release: qdrant/qdrant",
@@ -1779,6 +1786,13 @@
  },
  {
   "source": "release: walidboulanouar/freefall",
+  "title": "freefall Freefall v0.3.0",
+  "link": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0",
+  "summary": "Freefall 0.3.0 carries about 200 changes made since 0.2.0, most of them reported or written by people testing 0.2.0. Live voice gets a faster default model and a full-duplex option, push to talk always has a way to hear you, and the Windows installer works much better. Website: https://freefall.run ",
+  "date": "2026-12-17T06:43:31+00:00"
+ },
+ {
+  "source": "release: walidboulanouar/freefall",
   "title": "freefall Freefall v0.2.0",
   "link": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0",
   "summary": "Freefall is an open-source desktop agent that sees your screen and acts on it when you ask, by voice or by text. You talk, it plans the clicks and keys, shows you what it is about to do, and asks before anything that sends, deletes or pays. It works with the model you choose, from the big hosted one",
@@ -1811,6 +1825,517 @@
   "link": "https://github.com/wonderwhy-er/DesktopCommanderMCP/releases/tag/alpha-v.0.3.7-alpha.0",
   "summary": "Automated release commit with version bump from 0.3.6 to 0.3.7-alpha.0",
   "date": "2026-12-16T12:32:01+00:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR",
+  "link": "https://arxiv.org/abs/2612.26525",
+  "summary": "This paper presents a controlled dialect-aware wordlevel benchmark for evaluating automatic speech recognition (ASR) systems on Sri Lankan Tamil speech. The benchmark comprises 2,800 isolated-word recordings from 140 native speakers representing four target dialect groups: Colombo, Jaffna, Upcountry, and Muslim Tamil. Each speaker recorded 20 words selected from a linguistically informed vocabular",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+  "link": "https://arxiv.org/abs/2612.27068",
+  "summary": "In multi-session counseling, an intervention can shape what a client discloses in later sessions. Supervised fine-tuning (SFT) on recorded dialogues teaches a model to imitate individual replies but gives it no opportunity to observe how clients respond to its own interventions. We introduce Lyncia-o1, a Chinese counseling model that combines SFT with interactive reinforcement learning (RL) on Qwe",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
+  "link": "https://arxiv.org/abs/2612.25201",
+  "summary": "Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interaction, and evidence. It reads the literature for four things: where computation runs, how interaction fails, what affect is claimed against what is measured, and how strong the evidence is. The corpus converged on one architect",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans",
+  "link": "https://arxiv.org/abs/2612.26353",
+  "summary": "Virtual humans are increasingly deployed across different platforms in several domains, yet little is known about how they influence the perception of audiovisual speech. We introduce SyDH, a large-scale corpus of audio-driven digital humans designed to address this gap. Our pipeline follows industry-standard workflows for 3D character creation, using Character Creator, facial animation with NVIDI",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+  "link": "https://arxiv.org/abs/2612.26760",
+  "summary": "Despite advances in visual grounding and multi-step task execution, GUI agents are commonly evaluated under pre-specified task requirements that remain fixed throughout execution. In practice, user intent and interface states continue to evolve during execution, requiring bidirectional interaction in which new user feedback guides subsequent actions and GUI observations inform clarification or int",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+  "link": "https://arxiv.org/abs/2612.27098",
+  "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever g",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Calibrating Agentic LLMs for Clinical Prediction",
+  "link": "https://arxiv.org/abs/2612.25160",
+  "summary": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+  "link": "https://arxiv.org/abs/2612.25399",
+  "summary": "Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic alpha-research system built in this tradition and then measured which of its parts actually earn ",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+  "link": "https://arxiv.org/abs/2612.25837",
+  "summary": "A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+  "link": "https://arxiv.org/abs/2612.25872",
+  "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content ",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+  "link": "https://arxiv.org/abs/2612.25873",
+  "summary": "Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves parametric recall intact. We forma",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+  "link": "https://arxiv.org/abs/2612.26367",
+  "summary": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing toleran",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+  "link": "https://arxiv.org/abs/2612.26861",
+  "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with ",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling",
+  "link": "https://arxiv.org/abs/2612.25224",
+  "summary": "Large-scale LLM agent serving suffers from resource fragmentation because existing systems assign each task a fixed bundle of GPU and CPU resources. We present Wenbo, a DAG-centric execution system that builds executable DAGs from agent reasoning graphs and dynamically schedules their computation nodes across shared GPUs and CPUs through a Director, Scheduler, and Workers.Our theoretical analysis ",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization",
+  "link": "https://arxiv.org/abs/2612.25975",
+  "summary": "Excavation support system (ESS) design is a technically demanding, time-consuming, multi-stage task. This paper presents PIT (Pit-support Intelligent Team), a knowledge-driven LLM-agent workflow for preliminary ESS design. From a geotechnical investigation report, PIT automates site information extraction, code-compliant scheme generation, Particle Swarm Optimization-based cost optimization, multi",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+  "link": "https://arxiv.org/abs/2612.26821",
+  "summary": "Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail. However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test generation. We introduce Triptych, a repository-level benchmark that annotates",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Who Holds the Guardrails? Measuring Safety-Control Provenance in Publicly Exposed Generative AI",
+  "link": "https://arxiv.org/abs/2612.25447",
+  "summary": "Most child-safety evaluations focus on provider-managed AI services. We instead study publicly reachable, unauthenticated self-hosted deployments, where model weights, system instructions, moderation, and administrative control may have different provenance. From search-index data, we identify 1,305 endpoints across 5,868 service fingerprints without submitting prompts or invoking models. For 11,5",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+  "link": "https://arxiv.org/abs/2612.25451",
+  "summary": "Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals. We propose ATTRACK, a defence measuring how strongly untrusted content influences each proposed tool call. Its influence test deletes untrusted content and scores the same call again, blocking calls whose log-probability drops be",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+  "link": "https://arxiv.org/abs/2612.25579",
+  "summary": "LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already carry signs of suspicious instructions and early resistance before long contexts and multi-turn reasoning override that resistance and reframe an injection into a routine ",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+  "link": "https://arxiv.org/abs/2612.26127",
+  "summary": "Indirect prompt injection is usually studied as a wording problem: find text that makes an agent obey. We hold the injected text fixed and change only what the user asked for. Compliance then behaves like a switch. In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems",
+  "link": "https://arxiv.org/abs/2612.26283",
+  "summary": "The security of agentic AI systems is inseparable from our ability to discover their vulnerabilities. In the absence of general robustness guarantees for agentic AI systems, security must be assessed empirically against adversaries of specified capability. The credibility of such assessments depends on the adversary's ability to both optimize attacks and adapt to deployed defenses. However, the co",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+  "link": "https://arxiv.org/abs/2612.26529",
+  "summary": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these symptoms share a single structural root: agentic security is fundamentally contextual and long-horizon, whereas the evaluat",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+  "link": "https://arxiv.org/abs/2612.26947",
+  "summary": "Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entropy at a worker step flags deviations from the principal's instructions in a controlled delegation pipeli",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
+  "link": "https://arxiv.org/abs/2612.25746",
+  "summary": "Event-structured dynamic interactions--focal interactions repeatedly perturbed by external events--pose a system problem: represent the perturbation, deploy cheaply, and decide when another observation is worth its wait. We present RAAP, evaluated on Apex Legends Global Series battle-royale fight prediction: an open setting with directional third-party intervention and informative censoring. Stage",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Retrieval Usefulness as an Automatic Preference Signal for Small RAG Models",
+  "link": "https://arxiv.org/abs/2612.25176",
+  "summary": "Can retrieval usefulness provide an automatic preference signal for small retrieval-augmented generation (RAG) models without human preference annotation? We generate synthetic questions and references from unlabelled passages, compare answers generated with and without retrieval, and use post-hoc exact-match and token-F1 scores to construct Direct Preference Optimization (DPO) pairs. Neither cand",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+  "link": "https://arxiv.org/abs/2612.25402",
+  "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collabor",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
+  "link": "https://arxiv.org/abs/2612.25581",
+  "summary": "Adaptive Retrieval-Augmented Generation (RAG) systems such as Self-aware Knowledge Retrieval (SeaKR) typically retrieve passages iteratively based on the Large Language Model (LLM)'s internal uncertainty, but use the full retrieved passages as external context without filtering irrelevant content which can reduce answer generation quality. In this work, we examine how sentence-level filtering meth",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
+  "link": "https://arxiv.org/abs/2612.26285",
+  "summary": "Retrieval-Augmented Generation (RAG) systems combine information retrieval with large language models to improve grounding, factual consistency, and domain adaptation. In practice, RAG performance depends on a heterogeneous set of interacting design choices, including chunking strategy, embedding models, retrieval methods, reranking, and generator selection, making configuration optimization costl",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+  "link": "https://arxiv.org/abs/2612.26537",
+  "summary": "Conversational assistants continually decide what to say as well as how to respond: whether to answer directly, ask for clarification, gather missing information, offer a conditional answer, or decline. Choosing appropriately among these strategies is important, particularly when requests are ambiguous or incomplete. Yet we know little about whether assistants adapt their response strategy to what",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Alambic: Open Medical Rerankers",
+  "link": "https://arxiv.org/abs/2612.26959",
+  "summary": "Retrieval-augmented generation for clinicians and biomedical researchers stands or falls on reranking, yet the best biomedical rerankers are language models of 4 to 8 billion parameters that need a GPU, out of reach for hospitals and small teams that must keep patient data on site. We present Alambic, three open biomedical rerankers of 68 M, 120 M and 310 M parameters that run on a CPU. Each one o",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+  "link": "https://arxiv.org/abs/2612.27083",
+  "summary": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-refusal, UR). We introduce SPAL-EU, a benchmark of 7,901 synthetic minimal pairs, LLM-generated and automatically verified in twelve European languages, six of them low-resource. In h",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+  "link": "https://arxiv.org/abs/2612.25838",
+  "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. How",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Zero Entropy Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.25280",
+  "summary": "In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the target model can be large, the distribution is unpredictable, and therefore speculation is statistically challenging. However, by fixing the random bits used for stochasti",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+  "link": "https://arxiv.org/abs/2612.25599",
+  "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Recovering Tool Caches from Mutable Contexts via Projection Steering",
+  "link": "https://arxiv.org/abs/2612.25827",
+  "summary": "Long-horizon agents solve complex tasks through multi-turn tool calling, where tool responses dominate the trajectory tokens and incur substantial prefill costs. Under periodic context compaction, identical tool responses frequently reappear after a different prefix and at different positions, yet they still have to be re-prefilled. Existing Key-Value (KV) cache reuse techniques either require ide",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "DSpruce: Shortlist-Restricted Serial Correction for Parallel Block Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.25909",
+  "summary": "Parallel block drafters accelerate speculative decoding by predicting an entire block of future tokens in one forward pass. However, they predict each position without knowing which tokens were chosen at earlier positions, causing drafted tokens to conflict with one another and fail verification early. Existing sequential heads restore these token-to-token dependencies after the parallel pass, but",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution",
+  "link": "https://arxiv.org/abs/2612.25912",
+  "summary": "Long-context LLM inference is increasingly bottlenecked by key--value (KV) cache capacity and memory bandwidth, making sparse attention a promising approach for scalable execution. RetroInfer addresses this challenge with a training-free, cluster-based sparse attention engine designed to maximize decoding throughput. It retrieves important KVs by vector search and estimates attention scores for th",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+  "link": "https://arxiv.org/abs/2612.26034",
+  "summary": "Speculative decoding accelerates large language model inference by drafting tokens cheaply and verifying them in parallel. When exact tree verification stops at a mismatch, the decoder can leave a target-supported sibling and its already scored descendants unused. We propose ReTree, a training-free decoder that checks how often a candidate appeared at a mismatch with the same target token, compare",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
+  "link": "https://arxiv.org/abs/2612.26085",
+  "summary": "In prefill/decode (P/D) disaggregated LLM serving, data-parallel attention (DPA) partitions a decode instance into multiple ranks, each managing an independent, finite key-value (KV) cache. Greedy prefix affinity can exhaust memory on popular ranks and trap requests in local allocation queues, while load-only balancing sacrifices cached prefixes and re-transfers KV state. We present EvoDP, an intr",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.26162",
+  "summary": "Tree-based speculative decoding accelerates autoregressive large language models by verifying branching multi-token continuations in parallel. However, in long-horizon generation with large contexts and extended outputs, draft trees lose speedup to two bottlenecks: uncalibrated drafts discard likely continuations under finite tree budgets, while unified masked verification inflates latency with co",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Online Context Distillation: Learning from a Single Forward Pass",
+  "link": "https://arxiv.org/abs/2612.26372",
+  "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (docu",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+  "link": "https://arxiv.org/abs/2612.26615",
+  "summary": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpus and retrieving matching continuations to generate subsequent drafts. However, the lack of isolation in corpus updates and retrieval allows one tenant's privat",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+  "link": "https://arxiv.org/abs/2612.26616",
+  "summary": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Host HiCache (L2), and Prefill-to-Decode (P->D) transfer. Prior sequence and remote-tier sharding omit global-view DSA pref",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SALT: Salience-Aware Lexical Trie for Long-Context Compression",
+  "link": "https://arxiv.org/abs/2607.17486",
+  "summary": "As large language models (LLMs) process increasingly longer prompts, computation and KV-cache memory costs have emerged as major bottlenecks in inference systems. Existing input-level prompt compression methods address this, but rank each sentence by a scalar relevance score, treating the document as an unstructured pool of words and sentences. Under tight budgets, this causes theme collapse, wher",
+  "date": "2026-12-17T00:00:00-05:00"
+ },
+ {
+  "source": "HF Papers (6 up)",
+  "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+  "link": "https://huggingface.co/papers/2612.26249",
+  "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitch",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (1 up)",
+  "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+  "link": "https://huggingface.co/papers/2612.27229",
+  "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action t",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (0 up)",
+  "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+  "link": "https://huggingface.co/papers/2612.26213",
+  "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only afte",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (40 up)",
+  "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "link": "https://huggingface.co/papers/2612.25958",
+  "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine.",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (5 up)",
+  "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "link": "https://huggingface.co/papers/2612.27231",
+  "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Gu",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (33 up)",
+  "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+  "link": "https://huggingface.co/papers/2612.21769",
+  "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstructio",
+  "date": "2026-12-14T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (18 up)",
+  "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+  "link": "https://huggingface.co/papers/2612.26075",
+  "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue a",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (26 up)",
+  "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+  "link": "https://huggingface.co/papers/2612.23913",
+  "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating video",
+  "date": "2026-12-14T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (12 up)",
+  "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+  "link": "https://huggingface.co/papers/2612.26709",
+  "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (4 up)",
+  "title": "JevAgent: Bringing Decision Models into Agent Systems",
+  "link": "https://huggingface.co/papers/2612.26255",
+  "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose J",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (5 up)",
+  "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+  "link": "https://huggingface.co/papers/2612.27215",
+  "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (1 up)",
+  "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+  "link": "https://huggingface.co/papers/2612.25838",
+  "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. How",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (18 up)",
+  "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+  "link": "https://huggingface.co/papers/2612.26190",
+  "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies f",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (2 up)",
+  "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+  "link": "https://huggingface.co/papers/2612.25663",
+  "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. Thi",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (13 up)",
+  "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+  "link": "https://huggingface.co/papers/2612.26079",
+  "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities ",
+  "date": "2026-12-15T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (9 up)",
+  "title": "Grounding Dexterous World Action Models in Physical Representations",
+  "link": "https://huggingface.co/papers/2612.24998",
+  "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-obj",
+  "date": "2026-12-14T19:00:00+00:00"
+ },
+ {
+  "source": "HF model (550650 dl)",
+  "title": "New on the Hub: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "link": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "summary": "pipeline: image-text-to-text. tags: gguf, unsloth, deepseek, image-text-to-text, endpoints_compatible, conversational",
+  "date": "2026-12-14T13:00:05+00:00"
+ },
+ {
+  "source": "HF model (1856 dl)",
+  "title": "New on the Hub: LoyalAI/loyal-6gb",
+  "link": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "summary": "pipeline: text-generation. tags: gguf, loyal, ternary, conversational, tool-use, reasoning",
+  "date": "2026-12-16T02:51:33+00:00"
+ },
+ {
+  "source": "HF model (4032 dl)",
+  "title": "New on the Hub: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "link": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, deepseek_v41, text-generation, uncensored, abliterated",
+  "date": "2026-12-14T12:56:12+00:00"
+ },
+ {
+  "source": "HF model (160942 dl)",
+  "title": "New on the Hub: AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "summary": "pipeline: text-generation. tags: gguf, atomic-chat, deepseek, deepseek41, gsq, rco",
+  "date": "2026-12-14T13:04:55+00:00"
+ },
+ {
+  "source": "MarkTechPost",
+  "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+  "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+  "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost .",
+  "date": "2026-12-14T18:23:33+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+  "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+  "date": "2026-12-15T23:35:00+00:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+  "link": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Netflix previewed ja, a JDK 25+ terminal toolchain for Java that works with module, Maven, and Gradle projects. It bundles standalone tools for resolution, formatting, symbol search, and docs, aimed at developers and coding agents. By A N M Bazlur Rahman",
+  "date": "2026-12-14T14:42:00+00:00"
+ },
+ {
+  "source": "release: BerriAI/litellm",
+  "title": "litellm 1.108.32 (LTS)",
+  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.108.32",
+  "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-is",
+  "date": "2026-12-16T21:37:19+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.1-v1.0.5",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.5",
+  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797422916,\"commit\":\"e8\u2026",
+  "date": "2026-12-16T12:08:36+00:00"
+ },
+ {
+  "source": "release: mlflow/mlflow",
+  "title": "mlflow MLflow 3.8.3",
+  "link": "https://github.com/mlflow/mlflow/releases/tag/v3.8.3",
+  "summary": "MLflow 3.8.3 is a patch release that includes a bug fix for spark_udf environment packaging on Databricks Serverless. Bug fixes: [Scoring] Avoid .. symlinks in prebuilt spark_udf environment archives ( #28816 , @joshuawong-db ) Small bug fixes and documentation updates: #28634 , @joshuawong-db",
+  "date": "2026-12-14T09:52:13+00:00"
+ },
+ {
+  "source": "release: n8n-io/n8n",
+  "title": "n8n v1: :rocket: Release 1.123.110 (#47777)",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/v1",
+  "summary": "Co-authored-by: n8n-release-helper[bot] <265227495+n8n-release-helper[bot]@users.noreply.github.com>",
+  "date": "2026-12-16T08:20:34+00:00"
+ },
+ {
+  "source": "release: n8n-io/n8n",
+  "title": "n8n stable",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/stable",
+  "summary": "3.6.5 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47626 ) ( 3962fb5 )",
+  "date": "2026-12-16T08:44:37+00:00"
+ },
+ {
+  "source": "release: n8n-io/n8n",
+  "title": "n8n n8n@3.7.1",
+  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.1",
+  "summary": "3.7.1 (2026-12-16) Bug Fixes editor: Keep inline text edit text in place when editing starts ( #47625 ) ( fb416c8 ) editor: Tidy Agent Builder chat toggle, header layout, and switch alignment ( #47631 ) ( f3367c8 ) Features core: Add workflow.afterActivate and workflow.afterDeactivate external hooks",
+  "date": "2026-12-16T08:25:57+00:00"
  },
  {
   "source": "arXiv",
@@ -2163,27 +2688,6 @@
   "date": "2026-12-16T00:00:00-05:00"
  },
  {
-  "source": "HF Papers (1 up)",
-  "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-  "link": "https://huggingface.co/papers/2612.25663",
-  "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. Thi",
-  "date": "2026-12-15T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (10 up)",
-  "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-  "link": "https://huggingface.co/papers/2612.26079",
-  "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities ",
-  "date": "2026-12-15T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (8 up)",
-  "title": "Grounding Dexterous World Action Models in Physical Representations",
-  "link": "https://huggingface.co/papers/2612.24998",
-  "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-obj",
-  "date": "2026-12-14T19:00:00+00:00"
- },
- {
   "source": "HF Papers (2 up)",
   "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
   "link": "https://huggingface.co/papers/2612.25599",
@@ -2224,34 +2728,6 @@
   "link": "https://huggingface.co/papers/2612.24482",
   "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features. While often effective, this design inherits assumptions from classical segmentation pipelines, namely that the extracted features are ",
   "date": "2026-12-14T19:00:00+00:00"
- },
- {
-  "source": "HF model (550650 dl)",
-  "title": "New on the Hub: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-  "link": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-  "summary": "pipeline: image-text-to-text. tags: gguf, unsloth, deepseek, image-text-to-text, endpoints_compatible, conversational",
-  "date": "2026-12-14T13:00:05+00:00"
- },
- {
-  "source": "HF model (1856 dl)",
-  "title": "New on the Hub: LoyalAI/loyal-6gb",
-  "link": "https://huggingface.co/LoyalAI/loyal-6gb",
-  "summary": "pipeline: text-generation. tags: gguf, loyal, ternary, conversational, tool-use, reasoning",
-  "date": "2026-12-16T02:51:33+00:00"
- },
- {
-  "source": "HF model (4032 dl)",
-  "title": "New on the Hub: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-  "link": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, deepseek_v41, text-generation, uncensored, abliterated",
-  "date": "2026-12-14T12:56:12+00:00"
- },
- {
-  "source": "HF model (160942 dl)",
-  "title": "New on the Hub: AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-  "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-  "summary": "pipeline: text-generation. tags: gguf, atomic-chat, deepseek, deepseek41, gsq, rco",
-  "date": "2026-12-14T13:04:55+00:00"
  },
  {
   "source": "release: BerriAI/litellm",
@@ -3528,13 +4004,6 @@
   "date": "2026-12-14T21:47:53+00:00"
  },
  {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent Hermes Agent canary canary.20261214T070524Z-v1.0.3",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3",
-  "summary": "Hermes Agent v1.0.3+canary.20261214T070524Z (canary.20261214T070524Z-v1.0.3) Release Date: December 14, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (man",
-  "date": "2026-12-14T07:49:56+00:00"
- },
- {
   "source": "release: comet-ml/opik",
   "title": "opik 2.4.22-8044: [NA] [SDK] fix: encode with meteorjson instead of orjson (#10368)",
   "link": "https://github.com/comet-ml/opik/releases/tag/2.4.22-8044",
@@ -3617,320 +4086,5 @@
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.5.0",
   "summary": "Critical fix claude-mem starts again on macOS 12 ( #7219 , thanks @xinxuxin ; reported by @yo2dw1 in discussion #7125 ). From v17.2.2 to v17.4.1, one database update used SQL that the SQLite built into macOS 12 (3.37) doesn't understand. Setup ended with an HTTP 503 and the worker logged near \">>\": ",
   "date": "2026-12-14T17:57:33+00:00"
- },
- {
-  "source": "arXiv",
-  "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
-  "link": "https://arxiv.org/abs/2612.18324",
-  "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-polic",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Difference in Task Performance on Sparse Speech Representations",
-  "link": "https://arxiv.org/abs/2612.18817",
-  "summary": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this ",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Algorithm-Architecture-Front-End Co-Design for Streaming Keyword Spotting and Barge-In on Non-Cacheable-Memory IoT Microcontrollers",
-  "link": "https://arxiv.org/abs/2612.18764",
-  "summary": "Continuous streaming keyword spotting (KWS) and full-duplex barge-in on IoT microcontrollers remain challenging despite strong offline accuracy when long-context models spill into non-cacheable external PSRAM inside sealed enclosures. To resolve cross-layer latency and echo bottlenecks without a neural processing unit (NPU), we present a tri-layer algorithm-architecture-front-end co-design evaluat",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
-  "link": "https://arxiv.org/abs/2612.17799",
-  "summary": "LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally dif",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
-  "link": "https://arxiv.org/abs/2612.18054",
-  "summary": "Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing pipelines either copy raw tables through the token stream or execute unconstrained code in privileged containers. We propose RefCompiler, a referen",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-  "link": "https://arxiv.org/abs/2612.18102",
-  "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, ",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
-  "link": "https://arxiv.org/abs/2612.18128",
-  "summary": "Large language model (LLM) agents are increasingly applied to long-horizon tasks that require sustained interactions and iterative decision-making. In such environments, agents often need to learn from their previous attempts, improving future behaviors by extracting and reusing useful knowledge from past experiences. This capability, known as experiential learning, is essential for enabling agent",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-  "link": "https://arxiv.org/abs/2612.18226",
-  "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. ",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
-  "link": "https://arxiv.org/abs/2612.18321",
-  "summary": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and orga",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
-  "link": "https://arxiv.org/abs/2612.18837",
-  "summary": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Deep Learning-Based Detection of Prompt Injection Attacks in Turkish Inputs",
-  "link": "https://arxiv.org/abs/2612.17434",
-  "summary": "Large Language Models (LLMs) are increasingly deployed across critical domains such as software development, education, healthcare, finance, and cybersecurity. However, their rapid adoption has introduced novel security risks, particularly prompt injection attacks, in which adversarial inputs are used to manipulate system instructions and bypass safety mechanisms. While existing detection studies ",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review",
-  "link": "https://arxiv.org/abs/2612.17494",
-  "summary": "AI coding agents are making software dramatically cheaper and faster to write, shifting the engineering bottleneck from generating changes to knowing which ones to trust. That challenge is especially acute at Roblox's scale, where every change ships toward a live platform serving 138 million daily active users, millions of creators, and infrastructure moving over 18 trillion messages a day. To mee",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
-  "link": "https://arxiv.org/abs/2612.17952",
-  "summary": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Al",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
-  "link": "https://arxiv.org/abs/2612.18001",
-  "summary": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models. Existing studies mainly focus on designing adversarial prompts and safeguard mechanisms, but the role of the generative process in this persistent vul",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
-  "link": "https://arxiv.org/abs/2612.18611",
-  "summary": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic Prompt Injection (SPI), an automated black-box attack, draws a malicious coding objective as a text-free procedural diagram of icons and arrow",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification",
-  "link": "https://arxiv.org/abs/2612.18826",
-  "summary": "Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates in Certificate Transparency logs. Suspicious domains enter a watchlist that is re-crawled on a falloff schedule, so a domain parked behind h",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Argox: A Framework for Securing Large Language Models from Model Inversion Attacks",
-  "link": "https://arxiv.org/abs/2612.18849",
-  "summary": "Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success, while practical defenses for deployed models remain limited. Existing mitigation approaches mainly rely on training-time techniques such as d",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Text Preprocessing for Red Teaming of Large Language Models",
-  "link": "https://arxiv.org/abs/2612.18946",
-  "summary": "The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical risks because of potential misuses. Jailbreak attacks based on prompt optimizations or encryption transformations are able to obfuscate the malicious intentions of the adversary queries and retrieve unsafe responses from the models, reaching high success rates. In this work, we perform LLM re",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries",
-  "link": "https://arxiv.org/abs/2612.17386",
-  "summary": "Vision-language models (VLMs) increasingly answer questions about people in images, including questions that no model should answer. We audit abstention on autism spectrum disorder (ASD) and major depressive disorder (MDD) attribution from facial images. Neither condition can be diagnosed from a face, apparent demographics, or a brief self-description, so every trial should return \"Cannot determin",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-  "link": "https://arxiv.org/abs/2612.17422",
-  "summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking",
-  "link": "https://arxiv.org/abs/2612.17483",
-  "summary": "Chunking is a hidden bottleneck in dense retrieval and retrieval-augmented generation (RAG): it determines the units that can be indexed, retrieved, and used as evidence. Yet most systems still segment documents with fixed token windows or globally thresholded similarity drops, treating chunking as an engineering heuristic rather than a statistical decision. We propose SEISMOS, a statistical signa",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "MalAgent: Explainable Fileless Malware Detection Without Labeled Training Data",
-  "link": "https://arxiv.org/abs/2612.18032",
-  "summary": "Fileless malware executes in memory by leveraging legitimate binaries, making it mostly invisible to traditional signature-based detection tools. Recent work focuses on applying machine learning to detect fileless malware through system behavioral events and achieves strong performance, but at the cost of requiring a large amount of labeled training data. As fileless malware continues to evolve, c",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
-  "link": "https://arxiv.org/abs/2612.17357",
-  "summary": "Position-independent caching (PIC) accelerates large language model serving by compiling reusable context chunks once and assembling their key-value (KV) caches on demand. This suits retrieval-augmented generation, where requests reuse overlapping documents in different orders. However, PIC introduces context staleness: independently compiled chunks encode local positions, so linked caches suffer ",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing",
-  "link": "https://arxiv.org/abs/2612.17376",
-  "summary": "Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by integrating information retrieval from knowledge databases, significantly improving the generated results' accuracy, relevance, and contextual richness. An in-depth analysis of RAG reveals that its diverse operations are primarily constrained by memory bottlenecks. The diversity and continual evolution of RAG algorithms ",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
-  "link": "https://arxiv.org/abs/2612.18750",
-  "summary": "This paper presents a field-based, cross-sectional statistical evaluation of user satisfaction with Cortex, a generative AI copilot deployed in well construction activities at Petrobras. Although large language models and retrieval-augmented generation (RAG) architectures are expanding in industrial environments, empirical evidence regarding the factors associated with user satisfaction in product",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
-  "link": "https://arxiv.org/abs/2612.17391",
-  "summary": "Machine learning systems are frequently deployed for high-risk use cases, from evaluating loan applications to predicting recidivism. The ethical issues surrounding the research and development of machine learning algorithms are well-documented. However, far less is known about how these issues are handled in practice once algorithms leave the lab and are deployed in real systems. In particular, t",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
-  "link": "https://arxiv.org/abs/2612.18756",
-  "summary": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from predictive outcomes, leaving vulnerable applicants at risk of procedural harm. To overc",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
-  "link": "https://arxiv.org/abs/2612.17468",
-  "summary": "Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these features are prepared and delivered. Storing all features for 250B tokens requires 7.68 PB with a 92B model, yet preparing them d",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
-  "link": "https://arxiv.org/abs/2612.17470",
-  "summary": "The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask whether this budget can be set per input without training, and propose FitKV, which reads how strongly the final prompt queries agree on where to attend and sets a",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
-  "link": "https://arxiv.org/abs/2612.17570",
-  "summary": "Large language models (LLMs) are increasingly important for agentic and scientific computing workflows. With large open-weight models exceeding the aggregate HBM capacity of a single GPU-based node, inference deployments often span multiple nodes over heterogeneous interconnects. Choosing the appropriate parallelization strategy is crucial for efficient hardware utilization and optimal performance",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
-  "link": "https://arxiv.org/abs/2612.17590",
-  "summary": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offlin",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Reducing Verification and Drafting Costs in Lossless Speculative Decoding",
-  "link": "https://arxiv.org/abs/2612.17739",
-  "summary": "In SGLang's DSpark implementation, the cost model used to select verification budgets misses CUDA Graph boundaries, while the drafter still computes full blocks even when only some positions are verified. We introduce BudgetSpec, a DSpark-based system combining budget-aware sparse drafting, CUDA Graph-aware cost estimation, and position calibration. Sparse drafting uses the verification budget ava",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits",
-  "link": "https://arxiv.org/abs/2612.17774",
-  "summary": "We study teacher-agnostic, output-only distillation of tabular foundation models for outlier detection. Our method trains a logic gate network on teacher scores for unlabeled target rows and compiles it into a standalone, dataset-specific circuit. Across four teachers and the 47 classical ADBench datasets, these circuits generally outperform TabM and XGBoost students in detection performance on un",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
-  "link": "https://arxiv.org/abs/2612.17776",
-  "summary": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-schedulin",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
-  "link": "https://arxiv.org/abs/2612.17946",
-  "summary": "During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction with an upper repulsive ceiling. We study its dynamics in three stages. First, in single-prompt runs up to 800 tokens on Llama-3.1-8B (FP16) and Llama-3.1-70B (4-b",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
-  "link": "https://arxiv.org/abs/2612.17987",
-  "summary": "Security-critical LLM agents authorize multi-call assistant turns atomically: if any proposed tool call is denied or malformed, nothing commits. This holds only if the gate receives every emitted call. Under Language-Theoretic Security (LangSec), LLM serving parsers practice shotgun parsing: interleaving wire extraction with partial declaration filtering (tool_indices) and per-block JSONDecodeErro",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
-  "link": "https://arxiv.org/abs/2612.18060",
-  "summary": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and s",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
-  "link": "https://arxiv.org/abs/2612.18073",
-  "summary": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning existing branches cannot add tokens beyond its leaves, while redrafting within the round risks duplicate prefix-cache o",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
-  "link": "https://arxiv.org/abs/2612.18111",
-  "summary": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE d",
-  "date": "2026-12-14T00:00:00-05:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.20-8017",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.20-8017",
-  "summary": "Update versions to 2.4.19 and bump base version to 2.4.20",
-  "date": "2026-12-14T08:20:28+00:00"
- },
- {
-  "source": "release: comet-ml/opik",
-  "title": "opik 2.4.19",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.4.19",
-  "summary": "What's Changed [NA] [SDK] [DOCS] feat: custom classifier rules in the Python SDK, and a guardrails docs refresh by @alexkuzmik in #10327 [OPIK-9415] [INFRA] chore: send an OIDC token with the release-n-deploy completion call by @ferc in #10255 [NA] [FE] feat: framed stats chips and a redesigned cost",
-  "date": "2026-12-14T08:19:57+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261214-4",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261214-4",
-  "summary": "fix: add missing description to timeline template ( #23589 )",
-  "date": "2026-12-14T08:02:24+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261214-3",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261214-3",
-  "summary": "Resolve built-in DeepDoc engine as the default OCR model ( #23577 )",
-  "date": "2026-12-14T06:46:41+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261214-2: fix(syncer): quote MySQL table names returned by SHOW TABLES (#23540)",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261214-2",
-  "summary": "Closes #23539 .",
-  "date": "2026-12-14T05:37:17+00:00"
- },
- {
-  "source": "release: n8n-io/n8n",
-  "title": "n8n n8n@3.6.3",
-  "link": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.3",
-  "summary": "3.6.3 (2026-12-14) Bug Fixes core: Hide headers used by built-in authentication in resume output of the Wait node ( #47196 ) ( d9a97c9 ) core: Let the verified Brave Search package install again ( #47297 ) ( 3b4b535 ) Custom Model Endpoint Node: Show the node in search and evaluations, and name conn",
-  "date": "2026-12-14T08:21:51+00:00"
  }
 ]
