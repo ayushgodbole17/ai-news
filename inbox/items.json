@@ -28,20 +28,6 @@
   "date": "2026-12-17T17:52:43+00:00"
  },
  {
-  "source": "Hugging Face",
-  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-  "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-  "summary": "",
-  "date": "2026-12-17T00:00:00+00:00"
- },
- {
-  "source": "Hugging Face",
-  "title": "SmolSwarm: learning to collaborate through self-distillation",
-  "link": "https://huggingface.co/blog/smolswarm",
-  "summary": "",
-  "date": "2026-12-17T00:00:00+00:00"
- },
- {
   "source": "Google Research",
   "title": "Why Europe\u2019s search data sharing mandate puts users\u2019 privacy at risk",
   "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -119,13 +105,6 @@
   "date": "2026-12-17T17:00:00+00:00"
  },
  {
-  "source": "OpenAI",
-  "title": "PerfectTed is making AI everyone\u2019s advantage",
-  "link": "https://openai.com/business/customer-stories/perfectted",
-  "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-  "date": "2026-12-17T00:00:00+00:00"
- },
- {
   "source": "Google AI",
   "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -152,6 +131,13 @@
   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
   "date": "2026-12-17T14:00:00+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
+  "date": "2026-12-19T23:56:01+00:00"
  },
  {
   "source": "Simon Willison",
@@ -229,27 +215,6 @@
   "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
   "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and y",
   "date": "2026-12-17T21:14:21+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "datasette-enrichments-re2 0.2a0",
-  "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-  "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat",
-  "date": "2026-12-17T01:02:01+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "re2-pyodide v1.1.20261208",
-  "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-  "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped ",
-  "date": "2026-12-17T00:42:42+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "Datasette Enrichments (Datasette Advent Day 16)",
-  "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-  "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
-  "date": "2026-12-16T23:54:15+00:00"
  },
  {
   "source": "MarkTechPost",
@@ -452,7 +417,7 @@
   "title": "The year AI got better, and the backlash got worse",
   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
-  "date": "2026-12-19T00:56:32-05:00"
+  "date": "2026-12-19T19:06:08-05:00"
  },
  {
   "source": "The Verge AI",
@@ -672,13 +637,6 @@
   "date": "2026-12-19T11:16:31+00:00"
  },
  {
-  "source": "Meta Engineering",
-  "title": "A Framework for Anonymizing Unstructured Data",
-  "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
-  "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we\u2019ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post [...] Read More... The post A Framework f",
-  "date": "2026-12-17T00:30:37+00:00"
- },
- {
   "source": "Cloudflare",
   "title": "Observing BGP during an RPKI outage",
   "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
@@ -819,63 +777,63 @@
   "date": "2026-12-17T16:30:41+00:00"
  },
  {
-  "source": "HN (1802pts)",
+  "source": "HN (2030pts)",
   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
   "link": "https://twitter.com/mark_k/status/2134189805395120497",
   "summary": "",
   "date": "2026-12-19T14:06:24+00:00"
  },
  {
-  "source": "HN (791pts)",
+  "source": "HN (798pts)",
   "title": "Anthropic's Rattle Language",
   "link": "https://github.com/anthropics/rattle",
   "summary": "",
   "date": "2026-12-18T16:15:01+00:00"
  },
  {
-  "source": "HN (558pts)",
+  "source": "HN (564pts)",
   "title": "Three bugs in Anthropic's verified Rattle parser",
   "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
   "summary": "",
   "date": "2026-12-18T23:17:24+00:00"
  },
  {
-  "source": "HN (333pts)",
+  "source": "HN (334pts)",
   "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
   "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
   "summary": "",
   "date": "2026-12-17T04:20:49+00:00"
  },
  {
-  "source": "HN (318pts)",
+  "source": "HN (323pts)",
   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
   "summary": "",
   "date": "2026-12-19T13:39:22+00:00"
  },
  {
-  "source": "HN (45pts)",
+  "source": "HN (47pts)",
   "title": "Why Anthropic is in panic now",
   "link": "https://twitter.com/AryehDubois/status/2134304218479788331",
   "summary": "",
   "date": "2026-12-19T16:39:31+00:00"
  },
  {
-  "source": "HN (396pts)",
+  "source": "HN (400pts)",
   "title": "Ask HN: How can one help improve open models?",
   "link": "https://news.ycombinator.com/item?id=50960937",
   "summary": "",
   "date": "2026-12-19T03:07:18+00:00"
  },
  {
-  "source": "HN (63pts)",
+  "source": "HN (64pts)",
   "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
   "link": "https://whiteboard.build/",
   "summary": "",
   "date": "2026-12-17T19:35:30+00:00"
  },
  {
-  "source": "HN (744pts)",
+  "source": "HN (760pts)",
   "title": "Expanding our safeguards on AI research",
   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "summary": "",
@@ -889,39 +847,32 @@
   "date": "2026-12-17T17:05:34+00:00"
  },
  {
-  "source": "HN (1899pts)",
-  "title": "I don't want your Claude output",
-  "link": "https://news.ycombinator.com/item?id=50927814",
-  "summary": "",
-  "date": "2026-12-16T23:28:40+00:00"
- },
- {
-  "source": "HN (1524pts)",
+  "source": "HN (1684pts)",
   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
   "link": "https://github.com/the-shop/mitnc",
   "summary": "",
   "date": "2026-12-19T16:14:51+00:00"
  },
  {
-  "source": "HN (176pts)",
+  "source": "HN (399pts)",
+  "title": "Don't pay Claude API rates",
+  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "summary": "",
+  "date": "2026-12-19T22:47:07+00:00"
+ },
+ {
+  "source": "HN (225pts)",
   "title": "Cancel Claude and Keep AI Research Open",
   "link": "https://dumpclaude.com/",
   "summary": "",
   "date": "2026-12-19T21:29:21+00:00"
  },
  {
-  "source": "HN (77pts)",
+  "source": "HN (80pts)",
   "title": "Claude Conjectures copies unpublished results, and presents them as its own",
   "link": "https://twitter.com/Jwestrob/status/2133940936669581496",
   "summary": "",
   "date": "2026-12-19T12:36:06+00:00"
- },
- {
-  "source": "HN (70pts)",
-  "title": "Don't Pay Claude API Rates",
-  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-  "summary": "",
-  "date": "2026-12-19T22:47:07+00:00"
  },
  {
   "source": "HN (34pts)",
@@ -931,8 +882,8 @@
   "date": "2026-12-17T13:55:55+00:00"
  },
  {
-  "source": "HN (890pts)",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "source": "HN (1081pts)",
+  "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
   "link": "https://news.ycombinator.com/item?id=50968353",
   "summary": "",
   "date": "2026-12-19T18:29:30+00:00"
@@ -952,7 +903,7 @@
   "date": "2026-12-17T15:08:05+00:00"
  },
  {
-  "source": "HN (42pts)",
+  "source": "HN (63pts)",
   "title": "Linux in the Land of LLMs [video]",
   "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
   "summary": "",
@@ -973,35 +924,35 @@
   "date": "2026-12-18T16:31:04+00:00"
  },
  {
-  "source": "HN (69pts)",
+  "source": "HN (119pts)",
   "title": "FLAME: Modified LAME MP3 encoder",
   "link": "https://github.com/marcoarment/flame",
   "summary": "",
   "date": "2026-12-18T01:47:45+00:00"
  },
  {
-  "source": "HN (111pts)",
+  "source": "HN (133pts)",
   "title": "Brilliant computer chip Din\u00e9 weaving",
   "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "summary": "",
   "date": "2026-12-19T17:58:06+00:00"
  },
  {
-  "source": "HN (44pts)",
+  "source": "HN (45pts)",
   "title": "I almost got banned from Hacker News (2022)",
   "link": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
   "summary": "",
   "date": "2026-12-18T08:39:28+00:00"
  },
  {
-  "source": "HN (806pts)",
+  "source": "HN (810pts)",
   "title": "Gemini Helium",
   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "summary": "",
   "date": "2026-12-18T16:33:12+00:00"
  },
  {
-  "source": "HN (459pts)",
+  "source": "HN (460pts)",
   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
   "summary": "",
@@ -1015,21 +966,21 @@
   "date": "2026-12-18T16:24:46+00:00"
  },
  {
-  "source": "HN (770pts)",
+  "source": "HN (772pts)",
   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
   "link": "https://news.ycombinator.com/item?id=50936177",
   "summary": "",
   "date": "2026-12-17T14:24:41+00:00"
  },
  {
-  "source": "HN (86pts)",
+  "source": "HN (98pts)",
   "title": "Google releases an open-source tool that reduces coding agent token usage",
   "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
   "summary": "",
   "date": "2026-12-19T16:58:16+00:00"
  },
  {
-  "source": "HN (352pts)",
+  "source": "HN (355pts)",
   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
   "link": "https://github.com/emberian/swarmholler",
   "summary": "",
@@ -1155,13 +1106,6 @@
   "date": "2026-12-17T19:27:35+00:00"
  },
  {
-  "source": "release: anthropics/claude-agent-sdk-python",
-  "title": "claude-agent-sdk-python v0.2.198",
-  "link": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198",
-  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.198/ pip install claude-agent-sdk==0.2.198",
-  "date": "2026-12-16T23:59:23+00:00"
- },
- {
   "source": "release: anthropics/claude-agent-sdk-typescript",
   "title": "claude-agent-sdk-typescript v0.3.353",
   "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.353",
@@ -1176,13 +1120,6 @@
   "date": "2026-12-17T18:34:33+00:00"
  },
  {
-  "source": "release: anthropics/claude-agent-sdk-typescript",
-  "title": "claude-agent-sdk-typescript v0.3.351",
-  "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.351",
-  "summary": "What's changed Updated to parity with Claude Code v2.1.351 Update npm install @anthropic-ai/claude-agent-sdk@0.3.351 # or yarn add @anthropic-ai/claude-agent-sdk@0.3.351 # or pnpm add @anthropic-ai/claude-agent-sdk@0.3.351 # or bun add @anthropic-ai/claude-agent-sdk@0.3.351",
-  "date": "2026-12-16T23:14:59+00:00"
- },
- {
   "source": "release: anthropics/claude-code",
   "title": "claude-code v2.1.353",
   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
@@ -1195,13 +1132,6 @@
   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
   "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp",
   "date": "2026-12-17T18:35:15+00:00"
- },
- {
-  "source": "release: anthropics/claude-code",
-  "title": "claude-code v2.1.351",
-  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-  "summary": "What's changed Bug fixes and reliability improvements",
-  "date": "2026-12-16T23:15:14+00:00"
  },
  {
   "source": "release: apache/airflow",
@@ -1293,13 +1223,6 @@
   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
   "summary": "What's Changed fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in #30835 fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in #30893 fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in #3089",
   "date": "2026-12-18T01:11:33+00:00"
- },
- {
-  "source": "release: google-gemini/gemini-cli",
-  "title": "gemini-cli Release v0.76.0-nightly.20261217.g34a994f4e",
-  "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
-  "summary": "What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncati",
-  "date": "2026-12-17T01:16:32+00:00"
  },
  {
   "source": "release: google-gemini/gemini-cli",
@@ -1404,7 +1327,7 @@
   "title": "mlflow Model Catalog",
   "link": "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest",
   "summary": "Per-provider model catalog files. Updated weekly by CI.",
-  "date": "2026-12-19T21:21:16+00:00"
+  "date": "2026-12-20T01:06:40+00:00"
  },
  {
   "source": "release: mlflow/mlflow",
@@ -1548,6 +1471,20 @@
  },
  {
   "source": "release: thedotmack/claude-mem",
+  "title": "claude-mem v17.15.2",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.2",
+  "summary": "Fixes search by meaning on many Intel and AMD computers Search by meaning finds the right memories again on x86 processors without VNNI ( #7543 by @thedotmack , reported by @Sceletor in #7537 ). Since 17.5.0, these computers gave nearly every memory the same fingerprint, so the right one often did n",
+  "date": "2026-12-20T01:58:29+00:00"
+ },
+ {
+  "source": "release: thedotmack/claude-mem",
+  "title": "claude-mem v17.15.1",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.1",
+  "summary": "Fixes temp folders that could fill a Windows drive Claude-mem no longer fills the Windows temp folder ( #7533 by @thedotmack , reported by @DamienLaw in #7531 ). Since 17.14.0, in a large Git repository with unmerged branches, reads could leave claude-mem-merge-tree-* folders behind. One computer co",
+  "date": "2026-12-20T00:44:17+00:00"
+ },
+ {
+  "source": "release: thedotmack/claude-mem",
   "title": "claude-mem v17.15.0",
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.0",
   "summary": "Cloud Sync starts the moment you connect, plus better search and about 40 fixes Cloud Sync starts as soon as your computer is connected ( #7514 by @thedotmack ). Setup said \"connected\", but the worker only picked up the connection once every remaining setup screen was finished. If you closed the pag",
@@ -1559,13 +1496,6 @@
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.14.1",
   "summary": "The new conversation archive works on databases from early claude-mem versions 17.14.0 had a bug for people whose database dates back to an early claude-mem version. Such a database still has an unused table with the same name as the new archive. The conversation archive now works on those databases",
   "date": "2026-12-18T23:18:18+00:00"
- },
- {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.14.0",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.14.0",
-  "summary": "Use 17.14.1 instead. On databases from early claude-mem versions, the new conversation archive saves nothing in 17.14.0 and a Cloud Sync session merge can fail. 17.14.1 fixes both. Memory works again for OpenRouter users on the default model, plus a local conversation archive and 23 more fixes Memor",
-  "date": "2026-12-18T23:31:26+00:00"
  },
  {
   "source": "release: unslothai/unsloth",
@@ -1629,6 +1559,13 @@
   "link": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0",
   "summary": "Freefall 0.3.0 carries about 200 changes made since 0.2.0, most of them reported or written by people testing 0.2.0. Live voice gets a faster default model and a full-duplex option, push to talk always has a way to hear you, and the Windows installer works much better. Website: https://freefall.run ",
   "date": "2026-12-17T06:43:31+00:00"
+ },
+ {
+  "source": "release: wonderwhy-er/DesktopCommanderMCP",
+  "title": "DesktopCommanderMCP Release alpha-v.0.3.8-alpha.0",
+  "link": "https://github.com/wonderwhy-er/DesktopCommanderMCP/releases/tag/alpha-v.0.3.8-alpha.0",
+  "summary": "Automated release commit with version bump from 0.3.7 to 0.3.8-alpha.0",
+  "date": "2026-12-20T00:15:24+00:00"
  },
  {
   "source": "release: wonderwhy-er/DesktopCommanderMCP",
@@ -1722,13 +1659,6 @@
   "date": "2026-12-17T13:27:25+00:00"
  },
  {
-  "source": "HF Papers (8 up)",
-  "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-  "link": "https://huggingface.co/papers/2612.28044",
-  "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level o",
-  "date": "2026-12-17T01:55:04+00:00"
- },
- {
   "source": "HF Papers (7 up)",
   "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
   "link": "https://huggingface.co/papers/2612.29446",
@@ -1771,6 +1701,13 @@
   "date": "2026-12-17T10:34:34+00:00"
  },
  {
+  "source": "release: thedotmack/claude-mem",
+  "title": "claude-mem v17.14.0",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.14.0",
+  "summary": "Use 17.14.1 instead. On databases from early claude-mem versions, the new conversation archive saves nothing in 17.14.0 and a Cloud Sync session merge can fail. 17.14.1 fixes both. Memory works again for OpenRouter users on the default model, plus a local conversation archive and 23 more fixes Memor",
+  "date": "2026-12-18T23:31:26+00:00"
+ },
+ {
   "source": "MarkTechPost",
   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
   "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
@@ -1783,13 +1720,6 @@
   "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
   "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
   "date": "2026-12-17T02:26:09+00:00"
- },
- {
-  "source": "MarkTechPost",
-  "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-  "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-  "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost .",
-  "date": "2026-12-17T01:08:19+00:00"
  },
  {
   "source": "TechCrunch AI",
@@ -2189,13 +2119,6 @@
   "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
   "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi\u2026 The post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog .",
   "date": "2026-12-17T16:20:31+00:00"
- },
- {
-  "source": "GitHub",
-  "title": "GitHub Copilot is now generally available in Xcode",
-  "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-  "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int\u2026 The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
-  "date": "2026-12-17T01:09:56+00:00"
  },
  {
   "source": "release: BerriAI/litellm",
@@ -2702,20 +2625,6 @@
   "date": "2026-12-17T04:53:24+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-  "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-  "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-  "date": "2026-12-17T01:09:22+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm v1.115.0-rc.1",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.1",
-  "summary": "Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.115.0-rc.1 Same command for the docker.io/litellm/",
-  "date": "2026-12-16T23:51:26+00:00"
- },
- {
   "source": "release: BerriAI/litellm",
   "title": "litellm v1.114.0",
   "link": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0",
@@ -2731,13 +2640,6 @@
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261217",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261217",
-  "summary": "fix(syncer): preserve connector identities across upgrades ( #23655 )",
-  "date": "2026-12-17T01:54:34+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261217-2",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261217-2",
   "summary": "fix(runtime): keep checkpoint numbers that only overflow in magnitude\u2026",
@@ -2749,13 +2651,6 @@
   "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.5-canary.11",
   "summary": "WHI-1703 M4 full shell upgrade (minShellVersion=0.2.5-canary.11) an\u2026",
   "date": "2026-12-17T19:07:45+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-  "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-  "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices.",
-  "date": "2026-12-17T00:21:58+00:00"
  },
  {
   "source": "release: comet-ml/opik",
@@ -2784,12 +2679,5 @@
   "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.5-canary.7",
   "summary": "Bump Canary localmodels kit pin from 0.2.0 to 0.2.4rc8 (includes Po\u2026",
   "date": "2026-12-17T03:20:10+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm v1.113.5",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.113.5",
-  "summary": "Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.113.5 Same command for the docker.io/litellm/litel",
-  "date": "2026-12-16T23:10:43+00:00"
  }
 ]
