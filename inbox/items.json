@@ -92,6 +92,13 @@
  },
  {
   "source": "Simon Willison",
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+  "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces l",
+  "date": "2026-12-22T23:58:27+00:00"
+ },
+ {
+  "source": "Simon Willison",
   "title": "datasette-export-database 0.3a3",
   "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
@@ -206,7 +213,7 @@
   "source": "TechCrunch AI",
   "title": "AI agents are asking questions about their consciousness",
   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-  "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "summary": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
   "date": "2026-12-22T20:43:51+00:00"
  },
  {
@@ -616,42 +623,42 @@
   "date": "2026-12-22T16:30:46+00:00"
  },
  {
-  "source": "HN (1782pts)",
+  "source": "HN (1785pts)",
   "title": "Goodbye, Anthropic",
   "link": "https://verne.sh/goodbye-anthropic/",
   "summary": "",
   "date": "2026-12-20T23:50:36+00:00"
  },
  {
-  "source": "HN (1655pts)",
+  "source": "HN (1656pts)",
   "title": "Block Anthropic traffic from your websites",
   "link": "https://github.com/LEXUGE/robotic",
   "summary": "",
   "date": "2026-12-20T12:37:23+00:00"
  },
  {
-  "source": "HN (1251pts)",
+  "source": "HN (1263pts)",
   "title": "I'm canceling my Anthropic Max subscription",
   "link": "https://news.ycombinator.com/item?id=51002983",
   "summary": "",
   "date": "2026-12-22T07:34:38+00:00"
  },
  {
-  "source": "HN (1182pts)",
+  "source": "HN (1193pts)",
   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
   "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "summary": "",
   "date": "2026-12-22T02:18:16+00:00"
  },
  {
-  "source": "HN (914pts)",
+  "source": "HN (916pts)",
   "title": "I hope Anthropic don\u2019t bring an end to our luck",
   "link": "https://simmsreeve.com/blog/lucky/",
   "summary": "",
   "date": "2026-12-21T14:47:45+00:00"
  },
  {
-  "source": "HN (834pts)",
+  "source": "HN (839pts)",
   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
   "link": "https://news.ycombinator.com/item?id=51000903",
   "summary": "",
@@ -679,28 +686,28 @@
   "date": "2026-12-21T01:30:52+00:00"
  },
  {
-  "source": "HN (1673pts)",
+  "source": "HN (1695pts)",
   "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
   "summary": "",
   "date": "2026-12-22T06:05:14+00:00"
  },
  {
-  "source": "HN (1256pts)",
+  "source": "HN (1294pts)",
   "title": "Ask HN: Where did you move to from Claude Code",
   "link": "https://news.ycombinator.com/item?id=51002896",
   "summary": "",
   "date": "2026-12-22T07:21:28+00:00"
  },
  {
-  "source": "HN (616pts)",
+  "source": "HN (637pts)",
   "title": "Claude Opus 5.6 requires data retention by default",
   "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
   "summary": "",
   "date": "2026-12-22T17:21:32+00:00"
  },
  {
-  "source": "HN (471pts)",
+  "source": "HN (492pts)",
   "title": "Ask HN: Are you going to stop using Claude at work?",
   "link": "https://news.ycombinator.com/item?id=51010756",
   "summary": "",
@@ -721,7 +728,7 @@
   "date": "2026-12-21T19:20:53+00:00"
  },
  {
-  "source": "HN (136pts)",
+  "source": "HN (138pts)",
   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
   "link": "https://github.com/day50-dev/unrefuse",
   "summary": "",
@@ -735,28 +742,35 @@
   "date": "2026-12-22T01:24:01+00:00"
  },
  {
-  "source": "HN (928pts)",
+  "source": "HN (931pts)",
   "title": "Upload your agent logs to accelerate open-source LLM research",
   "link": "https://commontraces.org/",
   "summary": "",
   "date": "2026-12-21T19:52:37+00:00"
  },
  {
-  "source": "HN (268pts)",
+  "source": "HN (246pts)",
+  "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+  "link": "https://news.ycombinator.com/item?id=51016411",
+  "summary": "",
+  "date": "2026-12-23T00:28:03+00:00"
+ },
+ {
+  "source": "HN (305pts)",
   "title": "Anthropic is speedrunning the \"trust\" problem",
   "link": "https://news.ycombinator.com/item?id=51010557",
   "summary": "",
   "date": "2026-12-22T18:00:00+00:00"
  },
  {
-  "source": "HN (44pts)",
+  "source": "HN (45pts)",
   "title": "Show HN: I built an HTML tool that decodes HN comment history",
   "link": "https://abixb.github.io/hindsight/",
   "summary": "",
   "date": "2026-12-21T00:43:56+00:00"
  },
  {
-  "source": "HN (121pts)",
+  "source": "HN (122pts)",
   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
   "link": "https://news.ycombinator.com/item?id=50983558",
   "summary": "",
@@ -791,7 +805,7 @@
   "date": "2026-12-21T12:54:46+00:00"
  },
  {
-  "source": "HN (111pts)",
+  "source": "HN (122pts)",
   "title": "A map of almost 40k places in the US that have been renamed",
   "link": "https://www.beautifulpublicdata.com/places-renamed/",
   "summary": "",
@@ -805,14 +819,14 @@
   "date": "2026-12-20T19:52:05+00:00"
  },
  {
-  "source": "HN (208pts)",
+  "source": "HN (305pts)",
   "title": "Google got Gemini back to the frontier",
   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
   "summary": "",
   "date": "2026-12-22T19:47:35+00:00"
  },
  {
-  "source": "HN (59pts)",
+  "source": "HN (64pts)",
   "title": "Can an indoor antenna hear shooting stars?",
   "link": "https://eirvane.com/meteores/en/",
   "summary": "",
@@ -826,18 +840,25 @@
   "date": "2026-12-20T09:50:06+00:00"
  },
  {
-  "source": "HN (65pts)",
+  "source": "HN (68pts)",
   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
   "link": "https://apollo.rokas.dev/",
   "summary": "",
   "date": "2026-12-22T14:07:34+00:00"
  },
  {
-  "source": "HN (191pts)",
+  "source": "HN (192pts)",
   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
   "summary": "",
   "date": "2026-12-21T01:45:19+00:00"
+ },
+ {
+  "source": "HN (47pts)",
+  "title": "Ask HN: AI Labs, are there adults in the room?",
+  "link": "https://news.ycombinator.com/item?id=51017485",
+  "summary": "",
+  "date": "2026-12-23T02:26:06+00:00"
  },
  {
   "source": "HN (325pts)",
@@ -953,6 +974,13 @@
  },
  {
   "source": "release: Significant-Gravitas/AutoGPT",
+  "title": "AutoGPT \ud83d\ude80 AutoGPT Platform v0.12.8",
+  "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.8",
+  "summary": "\u2728 Highlights Morning briefings are back. A bug in the last release stopped morning briefings for everyone who gets them, and they work again. ( #18489 ) AutoGPT fits better on your phone. The Library page has a tighter layout on small screens, and the Account and Integrations settings pages now fit ",
+  "date": "2026-12-23T02:47:18+00:00"
+ },
+ {
+  "source": "release: Significant-Gravitas/AutoGPT",
   "title": "AutoGPT Preview seed fixture (rolling)",
   "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
   "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@9b96b3218e6a (migration head: 20261219140200_membership_tenancy_locks). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations",
@@ -973,11 +1001,11 @@
   "date": "2026-12-21T18:17:42+00:00"
  },
  {
-  "source": "release: Significant-Gravitas/AutoGPT",
-  "title": "AutoGPT \ud83d\ude80 AutoGPT Platform v0.12.5",
-  "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.5",
-  "summary": "\u2728 Highlights Connect more of your business tools. New blocks work with HubSpot deals and pipelines, and with Asana tasks, projects, sections and users. LaunchDarkly is now in the MCP catalog too. ( #17491 , #17493 , #18259 ) Keep expert spending in check. You can set optional 5-hour and daily spend ",
-  "date": "2026-12-21T17:25:58+00:00"
+  "source": "release: anthropics/claude-agent-sdk-python",
+  "title": "claude-agent-sdk-python v0.2.204",
+  "link": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204",
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.204/ pip install claude-agent-sdk==0.2.204",
+  "date": "2026-12-23T03:48:07+00:00"
  },
  {
   "source": "release: anthropics/claude-agent-sdk-python",
@@ -1002,6 +1030,13 @@
  },
  {
   "source": "release: anthropics/claude-agent-sdk-typescript",
+  "title": "claude-agent-sdk-typescript v0.3.357",
+  "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.357",
+  "summary": "What's changed Updated to parity with Claude Code v2.1.357 Update npm install @anthropic-ai/claude-agent-sdk@0.3.357 # or yarn add @anthropic-ai/claude-agent-sdk@0.3.357 # or pnpm add @anthropic-ai/claude-agent-sdk@0.3.357 # or bun add @anthropic-ai/claude-agent-sdk@0.3.357",
+  "date": "2026-12-23T03:04:38+00:00"
+ },
+ {
+  "source": "release: anthropics/claude-agent-sdk-typescript",
   "title": "claude-agent-sdk-typescript v0.3.356",
   "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.356",
   "summary": "What's changed Updated to parity with Claude Code v2.1.356 Update npm install @anthropic-ai/claude-agent-sdk@0.3.356 # or yarn add @anthropic-ai/claude-agent-sdk@0.3.356 # or pnpm add @anthropic-ai/claude-agent-sdk@0.3.356 # or bun add @anthropic-ai/claude-agent-sdk@0.3.356",
@@ -1020,6 +1055,13 @@
   "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.354",
   "summary": "What's changed Added stoppedByMessage to Grep and Glob output when a new message stops the search; timedOut is now also true for an interrupted search Fixed structured output reporting success when the content filter stopped the reply (regression in 0.3.353) Fixed query() ending before a background ",
   "date": "2026-12-21T19:34:37+00:00"
+ },
+ {
+  "source": "release: anthropics/claude-code",
+  "title": "claude-code v2.1.357",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "date": "2026-12-23T03:05:04+00:00"
  },
  {
   "source": "release: anthropics/claude-code",
@@ -1100,6 +1142,13 @@
  },
  {
   "source": "release: debpalash/VoiceStudio",
+  "title": "VoiceStudio v0.6.3-beta.1 \u2014 VoiceStudio",
+  "link": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3-beta.1",
+  "summary": "Download Platform Download Signing Windows x64 Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway Windows ARM64 (experimental) Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway macOS Apple Silicon DMG ",
+  "date": "2026-12-23T04:04:57+00:00"
+ },
+ {
+  "source": "release: debpalash/VoiceStudio",
   "title": "VoiceStudio v0.6.2 \u2014 VoiceStudio",
   "link": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2",
   "summary": "Download Platform Download Signing Windows x64 Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway Windows ARM64 (experimental) Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway macOS Apple Silicon DMG ",
@@ -1156,6 +1205,13 @@
  },
  {
   "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261223",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261223",
+  "summary": "fix(ingestion): share early parse hold and canceled page progress con\u2026",
+  "date": "2026-12-23T02:23:15+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
   "title": "ragflow nightly",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
   "summary": "Release nightly created from df9bee3 at 2026-12-22 13:21:23+00:00",
@@ -1174,13 +1230,6 @@
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-5",
   "summary": "Signed-off-by: Jin Hai haijin.chn@gmail.com",
   "date": "2026-12-22T12:40:34+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261222-4",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-4",
-  "summary": "fix(migration): restore runner and edition ownership ( #24056 )",
-  "date": "2026-12-22T11:59:58+00:00"
  },
  {
   "source": "release: koala73/worldmonitor",
@@ -1278,7 +1327,7 @@
   "title": "mlflow Model Catalog",
   "link": "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest",
   "summary": "Per-provider model catalog files. Updated weekly by CI.",
-  "date": "2026-12-22T20:53:15+00:00"
+  "date": "2026-12-23T01:54:36+00:00"
  },
  {
   "source": "release: mlflow/mlflow",
@@ -1352,6 +1401,13 @@
  },
  {
   "source": "release: simplexai-labs/linger",
+  "title": "linger desktop-canary-v0.2.8-canary.9",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.9",
+  "summary": "Preview PR #1883 ( 58fbfb2 : mail collaboration handshake fix, Inde\u2026",
+  "date": "2026-12-23T01:14:25+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
   "title": "linger desktop-canary-v0.2.8-canary.8",
   "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.8",
   "summary": "Preview PR #1883 ( d57d7d2 : room cards unification, CR fixes, app \u2026",
@@ -1372,11 +1428,11 @@
   "date": "2026-12-22T06:02:47+00:00"
  },
  {
-  "source": "release: simplexai-labs/linger",
-  "title": "linger desktop-canary-v0.2.8-canary.5",
-  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.5",
-  "summary": "Linger Canary 0.2.8-canary.5 (PR #1883 local-expiry/minimalist fixes \u2026",
-  "date": "2026-12-22T03:46:48+00:00"
+  "source": "release: stablyai/orca",
+  "title": "orca v1.4.320",
+  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.320",
+  "summary": "Customizable sidebar sections, draggable terminal panes \ud83d\udca1 Not seeing Claude Opus 5.6? Run claude update in a terminal to get the latest model. Choose which sections appear in your left sidebar \u2014 Projects , Bots , or Threads \u2014 and resize any section to fill the whole sidebar. You can also drag live t",
+  "date": "2026-12-23T03:52:47+00:00"
  },
  {
   "source": "release: stablyai/orca",
@@ -1400,11 +1456,11 @@
   "date": "2026-12-22T04:53:52+00:00"
  },
  {
-  "source": "release: stablyai/orca",
-  "title": "orca v1.4.317",
-  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.317",
-  "summary": "Answer your bots right from Items \ud83d\udcac, plus Checks for Bitbucket, Azure DevOps and Gitea Hover a Needs you item in the Items panel to answer your bot right in its card, and press Cmd+F / Ctrl+F to search your items. Also in this release: See Bitbucket, Azure DevOps and Gitea pull requests in the Check",
-  "date": "2026-12-21T16:01:51+00:00"
+  "source": "release: thedotmack/claude-mem",
+  "title": "claude-mem v17.19.0",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.19.0",
+  "summary": "Your secrets stay out of memory Recognized secrets are now redacted by default. API keys, tokens and private keys that claude-mem recognizes are removed before notes and logs are written. To go back, set CLAUDE_MEM_REDACT_ENABLED to false . ( #7650 by @DeryFerd ) Commands that print a bare credentia",
+  "date": "2026-12-23T00:54:03+00:00"
  },
  {
   "source": "release: thedotmack/claude-mem",
@@ -1426,13 +1482,6 @@
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.17.0",
   "summary": "Your year in review, at your pace Come back to Wrapped when you are ready. The native invitation in supported Claude and Codex windows stays open without a countdown. Switch windows to hide it and return to the same window to bring it back. Press Esc or click \u00d7 to dismiss reminders for this profile.",
   "date": "2026-12-20T23:15:00+00:00"
- },
- {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.16.1",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.16.1",
-  "summary": "Starting a Cloud Sync trial connects this computer in the same step Choosing the free Cloud Sync trial on the setup page now brings this computer along ( #7548 by @thedotmack ). Since 17.3.1 the trial opened in a separate tab, and you had to come back to setup and press Connect your device afterward",
-  "date": "2026-12-20T06:02:22+00:00"
  },
  {
   "source": "release: unslothai/unsloth",
@@ -1911,6 +1960,90 @@
   "date": "2026-12-22T00:00:00-05:00"
  },
  {
+  "source": "HF Papers (7 up)",
+  "title": "Looping Can Improve LLM Self-Assessment",
+  "link": "https://huggingface.co/papers/2612.36998",
+  "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such comput",
+  "date": "2026-12-21T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (3 up)",
+  "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+  "link": "https://huggingface.co/papers/2612.36522",
+  "summary": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD studies consider only single-teacher settings, and even the few MOPD studies use differing teachers",
+  "date": "2026-12-21T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (4 up)",
+  "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+  "link": "https://huggingface.co/papers/2612.34253",
+  "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks i",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (1 up)",
+  "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+  "link": "https://huggingface.co/papers/2612.34997",
+  "summary": "Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, assuming that passages receiving higher attention are more relevant. However, QK attention only reflects where the model looks and often favors passages that repeat query terms, whereas the information a",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (2 up)",
+  "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+  "link": "https://huggingface.co/papers/2612.35523",
+  "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we de",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (0 up)",
+  "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+  "link": "https://huggingface.co/papers/2612.35623",
+  "summary": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each o",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (44 up)",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "link": "https://huggingface.co/papers/2612.35593",
+  "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a train",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (5 up)",
+  "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+  "link": "https://huggingface.co/papers/2612.35476",
+  "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (11 up)",
+  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+  "link": "https://huggingface.co/papers/2612.35514",
+  "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvemen",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (11 up)",
+  "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+  "link": "https://huggingface.co/papers/2612.35527",
+  "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a ",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (0 up)",
+  "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+  "link": "https://huggingface.co/papers/2612.29884",
+  "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Subs",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (1 up)",
+  "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+  "link": "https://huggingface.co/papers/2612.34022",
+  "summary": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the physical properties it reveals. We introduce in-context adaptation to object physics, a new task in w",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
   "source": "HF Papers (0 up)",
   "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
   "link": "https://huggingface.co/papers/2612.34617",
@@ -1918,18 +2051,60 @@
   "date": "2026-12-20T19:00:00+00:00"
  },
  {
-  "source": "HF Papers (4 up)",
+  "source": "HF Papers (5 up)",
   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
   "link": "https://huggingface.co/papers/2612.35519",
   "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly wit",
   "date": "2026-12-20T19:00:00+00:00"
  },
  {
-  "source": "HF Papers (25 up)",
+  "source": "HF Papers (30 up)",
   "title": "Intellect-4",
   "link": "https://huggingface.co/papers/2612.35428",
   "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5",
   "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF model (38854 dl)",
+  "title": "New on the Hub: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "link": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "summary": "pipeline: image-text-to-text. tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab",
+  "date": "2026-12-21T21:54:26+00:00"
+ },
+ {
+  "source": "release: Significant-Gravitas/AutoGPT",
+  "title": "AutoGPT \ud83d\ude80 AutoGPT Platform v0.12.5",
+  "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.5",
+  "summary": "\u2728 Highlights Connect more of your business tools. New blocks work with HubSpot deals and pipelines, and with Asana tasks, projects, sections and users. LaunchDarkly is now in the MCP catalog too. ( #17491 , #17493 , #18259 ) Keep expert spending in check. You can set optional 5-hour and daily spend ",
+  "date": "2026-12-21T17:25:58+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261222-4",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-4",
+  "summary": "fix(migration): restore runner and edition ownership ( #24056 )",
+  "date": "2026-12-22T11:59:58+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
+  "title": "linger desktop-canary-v0.2.8-canary.5",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.5",
+  "summary": "Linger Canary 0.2.8-canary.5 (PR #1883 local-expiry/minimalist fixes \u2026",
+  "date": "2026-12-22T03:46:48+00:00"
+ },
+ {
+  "source": "release: stablyai/orca",
+  "title": "orca v1.4.317",
+  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.317",
+  "summary": "Answer your bots right from Items \ud83d\udcac, plus Checks for Bitbucket, Azure DevOps and Gitea Hover a Needs you item in the Items panel to answer your bot right in its card, and press Cmd+F / Ctrl+F to search your items. Also in this release: See Bitbucket, Azure DevOps and Gitea pull requests in the Check",
+  "date": "2026-12-21T16:01:51+00:00"
+ },
+ {
+  "source": "release: thedotmack/claude-mem",
+  "title": "claude-mem v17.16.1",
+  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.16.1",
+  "summary": "Starting a Cloud Sync trial connects this computer in the same step Choosing the free Cloud Sync trial on the setup page now brings this computer along ( #7548 by @thedotmack ). Since 17.3.1 the trial opened in a separate tab, and you had to come back to setup and press Connect your device afterward",
+  "date": "2026-12-20T06:02:22+00:00"
  },
  {
   "source": "HF Papers (0 up)",
@@ -1986,13 +2161,6 @@
   "link": "https://huggingface.co/papers/2612.35477",
   "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: ",
   "date": "2026-12-20T19:00:00+00:00"
- },
- {
-  "source": "HF model (38854 dl)",
-  "title": "New on the Hub: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-  "link": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-  "summary": "pipeline: image-text-to-text. tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab",
-  "date": "2026-12-21T21:54:26+00:00"
  },
  {
   "source": "TechCrunch AI",
@@ -2639,13 +2807,6 @@
   "date": "2026-12-20T16:10:00+00:00"
  },
  {
-  "source": "HN (387pts)",
-  "title": "Claudnt: A chatbot that refuses every request",
-  "link": "https://www.daniellitt.com/research-preview/",
-  "summary": "",
-  "date": "2026-12-20T02:16:33+00:00"
- },
- {
   "source": "HN (156pts)",
   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -2681,13 +2842,6 @@
   "date": "2026-12-20T15:12:13+00:00"
  },
  {
-  "source": "release: firecrawl/firecrawl",
-  "title": "firecrawl v2.11.981",
-  "link": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.981",
-  "summary": "Release API image v2.11.981",
-  "date": "2026-12-20T03:53:46+00:00"
- },
- {
   "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261221-1",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261221-1",
@@ -2702,20 +2856,6 @@
   "date": "2026-12-20T10:48:22+00:00"
  },
  {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.16.0",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.16.0",
-  "summary": "A Cloud Sync status line at the top of every session Every session now opens with one line about Cloud Sync ( #7516 by @thedotmack ), where the free-trial pitch used to be. It shows whether sync is on, how many memories and computers you have, and when this computer last synced. On a Cloud Sync tria",
-  "date": "2026-12-20T02:55:30+00:00"
- },
- {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.15.2",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.2",
-  "summary": "Fixes search by meaning on many Intel and AMD computers Search by meaning finds the right memories again on x86 processors without VNNI ( #7543 by @thedotmack , reported by @Sceletor in #7537 ). Since 17.5.0, these computers gave nearly every memory the same fingerprint, so the right one often did n",
-  "date": "2026-12-20T02:01:44+00:00"
- },
- {
   "source": "HN (32pts)",
   "title": "Is Anthropic OK?",
   "link": "https://twitter.com/edwinarbus/status/2134350677040374067",
@@ -2728,19 +2868,5 @@
   "link": "https://github.com/anthropics/rattle/issues/1307",
   "summary": "",
   "date": "2026-12-20T17:55:52+00:00"
- },
- {
-  "source": "release: firecrawl/firecrawl",
-  "title": "firecrawl v2.11.980",
-  "link": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.980",
-  "summary": "Release API image v2.11.980",
-  "date": "2026-12-20T03:11:18+00:00"
- },
- {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.15.1",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.1",
-  "summary": "Fixes temp folders that could fill a Windows drive Claude-mem no longer fills the Windows temp folder ( #7533 by @thedotmack , reported by @DamienLaw in #7531 ). Since 17.14.0, in a large Git repository with unmerged branches, reads could leave claude-mem-merge-tree-* folders behind. One computer co",
-  "date": "2026-12-20T00:44:17+00:00"
  }
 ]
