@@ -14,6 +14,41 @@
   "date": "2026-12-21T17:08:49+00:00"
  },
  {
+  "source": "Google Research",
+  "title": "Embedding-free topic discovery in Google Shopping",
+  "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "summary": "Machine Intelligence",
+  "date": "2026-12-22T15:57:40+00:00"
+ },
+ {
+  "source": "DeepMind",
+  "title": "Bringing real-time security oversight to AI agents",
+  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "summary": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
+  "date": "2026-12-22T14:02:46+00:00"
+ },
+ {
+  "source": "OpenAI",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "link": "https://openai.com/index/chatgpt-financial-services-updates",
+  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+  "date": "2026-12-22T19:00:00+00:00"
+ },
+ {
+  "source": "OpenAI",
+  "title": "An update on OpenAI\u2019s approach to safety cases",
+  "link": "https://openai.com/index/openai-safety-cases-update",
+  "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+  "date": "2026-12-22T12:00:00+00:00"
+ },
+ {
+  "source": "OpenAI",
+  "title": "Opening an OpenAI Office in Canada",
+  "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+  "date": "2026-12-22T00:00:00+00:00"
+ },
+ {
   "source": "OpenAI",
   "title": "Introducing OpenAI Voyager",
   "link": "https://openai.com/index/voyager",
@@ -57,6 +92,27 @@
  },
  {
   "source": "Simon Willison",
+  "title": "datasette-export-database 0.3a3",
+  "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+  "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+  "date": "2026-12-22T23:57:20+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "title": "llm-anthropic 0.32",
+  "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+  "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+  "date": "2026-12-22T23:53:09+00:00"
+ },
+ {
+  "source": "Simon Willison",
+  "title": "asgi-gzip 0.4",
+  "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+  "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip ",
+  "date": "2026-12-22T23:49:26+00:00"
+ },
+ {
+  "source": "Simon Willison",
   "title": "Quoting Artificial Analysis",
   "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher",
@@ -78,24 +134,17 @@
  },
  {
   "source": "Simon Willison",
+  "title": "Fetching and streaming user-provided URLs with safehttpx",
+  "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+  "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. Y",
+  "date": "2026-12-21T04:55:00+00:00"
+ },
+ {
+  "source": "Simon Willison",
   "title": "The Web Component (Datasette Advent Day 20)",
   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
   "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reus",
   "date": "2026-12-20T22:50:17+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-  "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
-  "date": "2026-12-19T23:56:01+00:00"
- },
- {
-  "source": "Simon Willison",
-  "title": "Quoting Maciej Ceg\u0142owski",
-  "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-  "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
-  "date": "2026-12-19T21:53:24+00:00"
  },
  {
   "source": "MarkTechPost",
@@ -119,25 +168,18 @@
   "date": "2026-12-20T06:17:58+00:00"
  },
  {
-  "source": "MarkTechPost",
-  "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
-  "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
-  "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
-  "date": "2026-12-19T19:11:05+00:00"
+  "source": "MIT News",
+  "title": "MIT community members elected to the National Academy of Inventors for 2026",
+  "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+  "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+  "date": "2026-12-22T15:15:00-05:00"
  },
  {
-  "source": "MarkTechPost",
-  "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-  "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-  "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost .",
-  "date": "2026-12-19T18:34:00+00:00"
- },
- {
-  "source": "MarkTechPost",
-  "title": "Liquid AI\u2019s ParaTTT Trains 7.3\u00d7 Faster Than TTT-MLP With Stronger Recall",
-  "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-  "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3\u00d7 faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI\u2019s ParaTTT Trains 7.3\u00d7 Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost .",
-  "date": "2026-12-19T09:26:59+00:00"
+  "source": "MIT News",
+  "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+  "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+  "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+  "date": "2026-12-22T05:00:00-05:00"
  },
  {
   "source": "Together AI",
@@ -152,6 +194,48 @@
   "link": "https://www.together.ai/blog/zero-data-retention",
   "summary": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
   "date": "2026-12-21T00:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+  "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+  "date": "2026-12-22T21:13:30+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "AI agents are asking questions about their consciousness",
+  "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+  "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+  "date": "2026-12-22T20:43:51+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+  "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+  "date": "2026-12-22T16:41:50+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+  "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+  "date": "2026-12-22T15:45:15+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Are we in the middle of the next crypto war?",
+  "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+  "date": "2026-12-22T15:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+  "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+  "summary": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut.",
+  "date": "2026-12-22T13:33:18+00:00"
  },
  {
   "source": "TechCrunch AI",
@@ -217,46 +301,32 @@
   "date": "2026-12-21T16:42:11+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
-  "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-  "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-  "date": "2026-12-21T14:52:36+00:00"
+  "source": "The Verge AI",
+  "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [\u2026]",
+  "date": "2026-12-22T18:28:05-05:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI \u2014 researchers see some blind spots",
-  "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
-  "date": "2026-12-21T14:34:10+00:00"
+  "source": "The Verge AI",
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [\u2026]",
+  "date": "2026-12-22T14:54:24-05:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-  "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-  "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-  "date": "2026-12-21T01:00:00+00:00"
+  "source": "The Verge AI",
+  "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+  "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [\u2026]",
+  "date": "2026-12-22T12:33:24-05:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
-  "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-  "summary": "\"If it replaces human creativity, then there's a problem.\"",
-  "date": "2026-12-20T21:48:42+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "US Senate passes new chip export controls",
-  "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-  "summary": "The House could take up the bill on Monday.",
-  "date": "2026-12-20T21:05:06+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
-  "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-  "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
-  "date": "2026-12-20T17:26:34+00:00"
+  "source": "The Verge AI",
+  "title": "Meta Muses can now talk to each other",
+  "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [\u2026]",
+  "date": "2026-12-22T05:41:22-05:00"
  },
  {
   "source": "The Verge AI",
@@ -301,39 +371,25 @@
   "date": "2026-12-21T08:39:36-05:00"
  },
  {
-  "source": "The Verge AI",
-  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [\u2026]",
-  "date": "2026-12-21T14:51:07-05:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "The year AI got better, and the backlash got worse",
-  "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
-  "date": "2026-12-20T18:34:02-05:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "Of course AI can\u2019t make GTA VI",
-  "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [\u2026]",
-  "date": "2026-12-21T10:54:57-05:00"
- },
- {
-  "source": "The Verge AI",
-  "title": "Our favorite Installer things of 2026",
-  "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-  "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [\u2026]",
-  "date": "2026-12-19T13:42:05-05:00"
- },
- {
   "source": "VS Code",
   "title": "Visual Studio Code 1.152 (Insiders)",
   "link": "https://code.visualstudio.com/updates/v1_152",
   "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
   "date": "2027-01-06T17:00:00+00:00"
+ },
+ {
+  "source": "GitHub",
+  "title": "Secret scanning adds a detector for Confluent",
+  "link": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+  "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
+  "date": "2026-12-22T17:07:53+00:00"
+ },
+ {
+  "source": "GitHub",
+  "title": "Public monitoring adds alerts for generic patterns",
+  "link": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+  "summary": "In your enterprise\u2019s \"Public monitoring\" view, you can now see alerts for secrets that aren\u2019t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog .",
+  "date": "2026-12-22T17:03:34+00:00"
  },
  {
   "source": "GitHub",
@@ -392,11 +448,11 @@
   "date": "2026-12-21T16:00:00+00:00"
  },
  {
-  "source": "Interconnects",
-  "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
-  "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-  "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-  "date": "2026-12-19T14:24:43+00:00"
+  "source": "Pragmatic Engineer",
+  "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+  "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+  "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers \u2013 plus links to 36 more essays by hands-on software professionals",
+  "date": "2026-12-22T15:35:03+00:00"
  },
  {
   "source": "Netflix Tech",
@@ -404,13 +460,6 @@
   "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
   "summary": "",
   "date": "2026-12-21T18:20:37+00:00"
- },
- {
-  "source": "Netflix Tech",
-  "title": "Generative Recommendation at Netflix with Semantic IDs",
-  "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-  "summary": "",
-  "date": "2026-12-19T11:16:31+00:00"
  },
  {
   "source": "Meta Engineering",
@@ -421,10 +470,38 @@
  },
  {
   "source": "Cloudflare",
+  "title": "Introducing Autonomous WAF: The attack is in the pattern",
+  "link": "https://blog.cloudflare.com/autonomous-waf/",
+  "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It\u2019s available in closed beta and will be an optional feature of Cloudflare WAF.",
+  "date": "2026-12-22T20:50:57+00:00"
+ },
+ {
+  "source": "Cloudflare",
+  "title": "How we built UDP flood protection for Cloudflare Realtime",
+  "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+  "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+  "date": "2026-12-22T18:28:16+00:00"
+ },
+ {
+  "source": "Cloudflare",
+  "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+  "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+  "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+  "date": "2026-12-22T17:10:18+00:00"
+ },
+ {
+  "source": "Cloudflare",
   "title": "Introducing global rate limiting",
   "link": "https://blog.cloudflare.com/global-rate-limiting/",
   "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
   "date": "2026-12-21T14:00:00+00:00"
+ },
+ {
+  "source": "AWS Architecture",
+  "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+  "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+  "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.",
+  "date": "2026-12-22T21:07:23+00:00"
  },
  {
   "source": "Martin Fowler",
@@ -432,6 +509,20 @@
   "link": "https://martinfowler.com/fragments/2026-12-21.html",
   "summary": "Here\u2019s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60\u2019s and 70\u2019s Formula 1 cars had powerful engines, but the safety measures didn\u2019t keep up. So during that ",
   "date": "2026-12-21T15:38:00-05:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+  "link": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts fell from 4.9 to 1.6 per 1000 merges, and approval waits shortened. By Olimpiu Pop",
+  "date": "2026-12-22T14:14:00+00:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+  "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on \u03c4\u00b2-bench telecom and other benchmarks. By Anthony Alford",
+  "date": "2026-12-22T13:00:00+00:00"
  },
  {
   "source": "InfoQ",
@@ -518,256 +609,256 @@
   "date": "2026-12-20T18:00:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-  "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
-  "date": "2026-12-19T14:17:00+00:00"
- },
- {
-  "source": "InfoQ",
-  "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-  "link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs. By Renato Losio",
-  "date": "2026-12-19T10:29:00+00:00"
- },
- {
   "source": "ByteByteGo",
-  "title": "EP237: Top AI Lab Model Families",
-  "link": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
-  "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
-  "date": "2026-12-19T16:31:17+00:00"
+  "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+  "link": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+  "summary": "In this article, we\u2019re going to look at this in detail.",
+  "date": "2026-12-22T16:30:46+00:00"
  },
  {
-  "source": "HN (2934pts)",
-  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-  "link": "https://twitter.com/mark_k/status/2134189805395120497",
-  "summary": "",
-  "date": "2026-12-19T14:06:24+00:00"
- },
- {
-  "source": "HN (1737pts)",
+  "source": "HN (1782pts)",
   "title": "Goodbye, Anthropic",
   "link": "https://verne.sh/goodbye-anthropic/",
   "summary": "",
   "date": "2026-12-20T23:50:36+00:00"
  },
  {
-  "source": "HN (1640pts)",
+  "source": "HN (1655pts)",
   "title": "Block Anthropic traffic from your websites",
   "link": "https://github.com/LEXUGE/robotic",
   "summary": "",
   "date": "2026-12-20T12:37:23+00:00"
  },
  {
-  "source": "HN (887pts)",
-  "title": "I hope Anthropic don\u2019t bring an end to our luck",
-  "link": "https://simmsreeve.com/blog/lucky/",
+  "source": "HN (1251pts)",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "link": "https://news.ycombinator.com/item?id=51002983",
   "summary": "",
-  "date": "2026-12-21T14:47:45+00:00"
+  "date": "2026-12-22T07:34:38+00:00"
  },
  {
-  "source": "HN (608pts)",
+  "source": "HN (1182pts)",
   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
   "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "summary": "",
   "date": "2026-12-22T02:18:16+00:00"
  },
  {
-  "source": "HN (600pts)",
-  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-  "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "source": "HN (914pts)",
+  "title": "I hope Anthropic don\u2019t bring an end to our luck",
+  "link": "https://simmsreeve.com/blog/lucky/",
   "summary": "",
-  "date": "2026-12-21T00:41:17+00:00"
+  "date": "2026-12-21T14:47:45+00:00"
  },
  {
-  "source": "HN (578pts)",
-  "title": "Anthropic's developer backlash has officially broken a GitHub record",
-  "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-  "summary": "",
-  "date": "2026-12-21T00:50:08+00:00"
- },
- {
-  "source": "HN (565pts)",
-  "title": "Anthropic to block Claude from being used to pretrain new AI models",
-  "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-  "summary": "",
-  "date": "2026-12-21T01:30:52+00:00"
- },
- {
-  "source": "HN (371pts)",
+  "source": "HN (834pts)",
   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
   "link": "https://news.ycombinator.com/item?id=51000903",
   "summary": "",
   "date": "2026-12-22T02:25:42+00:00"
  },
  {
-  "source": "HN (2151pts)",
-  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-  "link": "https://github.com/the-shop/mitnc",
+  "source": "HN (605pts)",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
   "summary": "",
-  "date": "2026-12-19T16:14:51+00:00"
+  "date": "2026-12-21T00:41:17+00:00"
  },
  {
-  "source": "HN (990pts)",
-  "title": "Don't pay Claude API rates",
-  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "HN (585pts)",
+  "title": "Anthropic's developer backlash has officially broken a GitHub record",
+  "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
   "summary": "",
-  "date": "2026-12-19T22:47:07+00:00"
+  "date": "2026-12-21T00:50:08+00:00"
  },
  {
-  "source": "HN (452pts)",
+  "source": "HN (568pts)",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "summary": "",
+  "date": "2026-12-21T01:30:52+00:00"
+ },
+ {
+  "source": "HN (1673pts)",
   "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
   "summary": "",
   "date": "2026-12-22T06:05:14+00:00"
  },
  {
-  "source": "HN (404pts)",
-  "title": "Claude sabotaged latest Strata release?",
-  "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-  "summary": "",
-  "date": "2026-12-21T18:40:23+00:00"
- },
- {
-  "source": "HN (289pts)",
-  "title": "Cancel Claude and Keep AI Research Open",
-  "link": "https://dumpclaude.com/",
-  "summary": "",
-  "date": "2026-12-19T21:29:21+00:00"
- },
- {
-  "source": "HN (191pts)",
+  "source": "HN (1256pts)",
   "title": "Ask HN: Where did you move to from Claude Code",
   "link": "https://news.ycombinator.com/item?id=51002896",
   "summary": "",
   "date": "2026-12-22T07:21:28+00:00"
  },
  {
-  "source": "HN (176pts)",
+  "source": "HN (616pts)",
+  "title": "Claude Opus 5.6 requires data retention by default",
+  "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+  "summary": "",
+  "date": "2026-12-22T17:21:32+00:00"
+ },
+ {
+  "source": "HN (471pts)",
+  "title": "Ask HN: Are you going to stop using Claude at work?",
+  "link": "https://news.ycombinator.com/item?id=51010756",
+  "summary": "",
+  "date": "2026-12-22T18:13:58+00:00"
+ },
+ {
+  "source": "HN (409pts)",
+  "title": "Claude sabotaged latest Strata release?",
+  "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+  "summary": "",
+  "date": "2026-12-21T18:40:23+00:00"
+ },
+ {
+  "source": "HN (177pts)",
   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
   "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
   "summary": "",
   "date": "2026-12-21T19:20:53+00:00"
  },
  {
-  "source": "HN (94pts)",
-  "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-  "link": "https://twitter.com/Jwestrob/status/2133940936669581496",
-  "summary": "",
-  "date": "2026-12-19T12:36:06+00:00"
- },
- {
-  "source": "HN (707pts)",
-  "title": "Upload your agent logs to accelerate open-source LLM research",
-  "link": "https://commontraces.org/",
-  "summary": "",
-  "date": "2026-12-21T19:52:37+00:00"
- },
- {
-  "source": "HN (99pts)",
-  "title": "Linux in the Land of LLMs [video]",
-  "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-  "summary": "",
-  "date": "2026-12-19T16:08:32+00:00"
- },
- {
-  "source": "HN (34pts)",
-  "title": "Show HN: I built an HTML tool that decodes HN comment history",
-  "link": "https://abixb.github.io/hindsight/",
-  "summary": "",
-  "date": "2026-12-21T00:43:56+00:00"
- },
- {
-  "source": "HN (120pts)",
-  "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-  "link": "https://news.ycombinator.com/item?id=50983558",
-  "summary": "",
-  "date": "2026-12-21T00:30:04+00:00"
- },
- {
-  "source": "HN (785pts)",
-  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-  "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-  "summary": "",
-  "date": "2026-12-20T11:13:15+00:00"
- },
- {
-  "source": "HN (189pts)",
-  "title": "Brilliant computer chip Din\u00e9 weaving",
-  "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-  "summary": "",
-  "date": "2026-12-19T17:58:06+00:00"
- },
- {
-  "source": "HN (32pts)",
-  "title": "Libgit2 v2.0.0 Released",
-  "link": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
-  "summary": "",
-  "date": "2026-12-21T19:11:53+00:00"
- },
- {
-  "source": "HN (356pts)",
-  "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-  "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-  "summary": "",
-  "date": "2026-12-21T12:54:46+00:00"
- },
- {
-  "source": "HN (847pts)",
-  "title": "I got a live feed of everyone's Gemini chat titles",
-  "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-  "summary": "",
-  "date": "2026-12-20T19:52:05+00:00"
- },
- {
-  "source": "HN (480pts)",
-  "title": "Show HN: A web browser for going down rabbit holes",
-  "link": "https://news.ycombinator.com/item?id=50975131",
-  "summary": "",
-  "date": "2026-12-20T09:50:06+00:00"
- },
- {
-  "source": "HN (116pts)",
-  "title": "Google releases an open-source tool that reduces coding agent token usage",
-  "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-  "summary": "",
-  "date": "2026-12-19T16:58:16+00:00"
- },
- {
-  "source": "HN (190pts)",
-  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-  "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-  "summary": "",
-  "date": "2026-12-21T01:45:19+00:00"
- },
- {
-  "source": "HN (67pts)",
+  "source": "HN (136pts)",
   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
   "link": "https://github.com/day50-dev/unrefuse",
   "summary": "",
   "date": "2026-12-22T03:39:25+00:00"
  },
  {
-  "source": "HN (306pts)",
+  "source": "HN (66pts)",
+  "title": "With models later than Claude 5.5, structured outputs might never match schema",
+  "link": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+  "summary": "",
+  "date": "2026-12-22T01:24:01+00:00"
+ },
+ {
+  "source": "HN (928pts)",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "link": "https://commontraces.org/",
+  "summary": "",
+  "date": "2026-12-21T19:52:37+00:00"
+ },
+ {
+  "source": "HN (268pts)",
+  "title": "Anthropic is speedrunning the \"trust\" problem",
+  "link": "https://news.ycombinator.com/item?id=51010557",
+  "summary": "",
+  "date": "2026-12-22T18:00:00+00:00"
+ },
+ {
+  "source": "HN (44pts)",
+  "title": "Show HN: I built an HTML tool that decodes HN comment history",
+  "link": "https://abixb.github.io/hindsight/",
+  "summary": "",
+  "date": "2026-12-21T00:43:56+00:00"
+ },
+ {
+  "source": "HN (121pts)",
+  "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+  "link": "https://news.ycombinator.com/item?id=50983558",
+  "summary": "",
+  "date": "2026-12-21T00:30:04+00:00"
+ },
+ {
+  "source": "HN (44pts)",
+  "title": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
+  "link": "https://news.ycombinator.com/item?id=51003559",
+  "summary": "",
+  "date": "2026-12-22T08:44:37+00:00"
+ },
+ {
+  "source": "HN (791pts)",
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "summary": "",
+  "date": "2026-12-20T11:13:15+00:00"
+ },
+ {
+  "source": "HN (34pts)",
+  "title": "Libgit2 v2.0.0 Released",
+  "link": "https://github.com/libgit2/libgit2/releases/tag/v2.0.0",
+  "summary": "",
+  "date": "2026-12-21T19:11:53+00:00"
+ },
+ {
+  "source": "HN (366pts)",
+  "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+  "summary": "",
+  "date": "2026-12-21T12:54:46+00:00"
+ },
+ {
+  "source": "HN (111pts)",
+  "title": "A map of almost 40k places in the US that have been renamed",
+  "link": "https://www.beautifulpublicdata.com/places-renamed/",
+  "summary": "",
+  "date": "2026-12-22T02:39:45+00:00"
+ },
+ {
+  "source": "HN (850pts)",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "summary": "",
+  "date": "2026-12-20T19:52:05+00:00"
+ },
+ {
+  "source": "HN (208pts)",
+  "title": "Google got Gemini back to the frontier",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "summary": "",
+  "date": "2026-12-22T19:47:35+00:00"
+ },
+ {
+  "source": "HN (59pts)",
+  "title": "Can an indoor antenna hear shooting stars?",
+  "link": "https://eirvane.com/meteores/en/",
+  "summary": "",
+  "date": "2026-12-22T03:17:04+00:00"
+ },
+ {
+  "source": "HN (483pts)",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "link": "https://news.ycombinator.com/item?id=50975131",
+  "summary": "",
+  "date": "2026-12-20T09:50:06+00:00"
+ },
+ {
+  "source": "HN (65pts)",
+  "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+  "link": "https://apollo.rokas.dev/",
+  "summary": "",
+  "date": "2026-12-22T14:07:34+00:00"
+ },
+ {
+  "source": "HN (191pts)",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+  "summary": "",
+  "date": "2026-12-21T01:45:19+00:00"
+ },
+ {
+  "source": "HN (325pts)",
   "title": "Ask HN: So, where is all the improvement?",
   "link": "https://news.ycombinator.com/item?id=50993690",
   "summary": "",
   "date": "2026-12-21T17:27:26+00:00"
  },
  {
-  "source": "HN (1886pts)",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-  "link": "https://news.ycombinator.com/item?id=50968353",
-  "summary": "",
-  "date": "2026-12-19T18:29:30+00:00"
+  "source": "release: BerriAI/litellm",
+  "title": "litellm v1.115.0",
+  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
+  "summary": "Verify Docker Image Signature cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.115.0 What's Changed feat(cost-map): add",
+  "date": "2026-12-22T21:49:52+00:00"
  },
  {
-  "source": "HN (33pts)",
-  "title": "With models later than Claude 5.5, structured outputs might never match schema",
-  "link": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-  "summary": "",
-  "date": "2026-12-22T01:24:01+00:00"
+  "source": "release: ComposioHQ/composio",
+  "title": "composio CLI Beta @composio/cli@0.6.10-beta.657",
+  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.10-beta.657",
+  "summary": "What's Changed docs: update toolkits, API spec, and meta tools data by @sdkrelease[bot] in #5905 feat(cli): suggest close toolkit and tool slugs on lookup misses by Alberto Schiabel (@jkomyno) in #5917 Full Changelog : https://github.com/ComposioHQ/composio/compare/@composio/cli@0.6.10-beta.656...@c",
+  "date": "2026-12-22T14:08:22+00:00"
  },
  {
   "source": "release: ComposioHQ/composio",
@@ -791,13 +882,6 @@
   "date": "2026-12-20T23:50:21+00:00"
  },
  {
-  "source": "release: ComposioHQ/composio",
-  "title": "composio CLI Beta @composio/cli@0.6.9-beta.653",
-  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.9-beta.653",
-  "summary": "What's Changed fix(cli): retry Windows installer test cleanup while the executable is locked by Alberto Schiabel (@jkomyno) in #5912 Full Changelog : https://github.com/ComposioHQ/composio/compare/@composio/cli@0.6.9-beta.652...@composio/cli@0.6.9-beta.653",
-  "date": "2026-12-20T23:38:45+00:00"
- },
- {
   "source": "release: Graphify-Labs/graphify",
   "title": "graphify v0.9.132",
   "link": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.132",
@@ -806,10 +890,17 @@
  },
  {
   "source": "release: HumanSignal/label-studio",
-  "title": "label-studio 1.24.0.dev20261222",
+  "title": "label-studio 1.24.0.dev20261223",
   "link": "https://github.com/HumanSignal/label-studio/releases/tag/nightly",
   "summary": "Nightly Build This is an automated nightly build that is recreated every night with the latest changes from the develop branch. Installation You can install this nightly build by downloading the wheel package (the file ending in .whl ) from the Assets section below this description. After downloadin",
-  "date": "2026-12-22T00:06:38+00:00"
+  "date": "2026-12-23T00:08:10+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.1-v1.1.0",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.0",
+  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797977256,\"commit\":\"0e\u2026",
+  "date": "2026-12-22T22:07:36+00:00"
  },
  {
   "source": "release: NousResearch/hermes-agent",
@@ -831,13 +922,6 @@
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
   "summary": "Hermes Agent v1.0.8 Release Date: December 19, 2026 This patch rolls up 416 PRs merged since v1.0.7 for the CLI, desktop apps, Microsoft Store, Docker and Hermes Cloud. Full curated notes follow in v1.1.0. Desktop downloads Platform Installer macOS \u00b7 Apple Silicon Download Windows \u00b7 Universal Downlo",
   "date": "2026-12-20T08:07:16+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent rc.1-v1.0.8",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.8",
-  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6\u2026",
-  "date": "2026-12-20T06:41:46+00:00"
  },
  {
   "source": "release: PrefectHQ/fastmcp",
@@ -871,8 +955,15 @@
   "source": "release: Significant-Gravitas/AutoGPT",
   "title": "AutoGPT Preview seed fixture (rolling)",
   "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture",
-  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@87b19e2199fe (migration head: 20261219110000_user_signup_reported_default). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrat",
-  "date": "2026-12-22T08:52:20+00:00"
+  "summary": "Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@9b96b3218e6a (migration head: 20261219140200_membership_tenancy_locks). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations",
+  "date": "2026-12-22T16:07:44+00:00"
+ },
+ {
+  "source": "release: Significant-Gravitas/AutoGPT",
+  "title": "AutoGPT \ud83d\ude80 AutoGPT Platform v0.12.7",
+  "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.7",
+  "summary": "\u2728 Highlights Newer AI models, and Otto uses them by default. Claude Opus 5.6 and Sonnet 5.6 are now available, Otto uses them by default, and the Orchestrator block starts with Claude Opus 5.6. Meta Muse Ember 1.1 has also been added to the model catalog. ( #18454 , #18455 , #18457 , #18458 , #18459",
+  "date": "2026-12-22T23:18:33+00:00"
  },
  {
   "source": "release: Significant-Gravitas/AutoGPT",
@@ -890,6 +981,13 @@
  },
  {
   "source": "release: anthropics/claude-agent-sdk-python",
+  "title": "claude-agent-sdk-python v0.2.203",
+  "link": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203",
+  "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.203/ pip install claude-agent-sdk==0.2.203",
+  "date": "2026-12-22T19:29:39+00:00"
+ },
+ {
+  "source": "release: anthropics/claude-agent-sdk-python",
   "title": "claude-agent-sdk-python v0.2.202",
   "link": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202",
   "summary": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.202/ pip install claude-agent-sdk==0.2.202",
@@ -904,6 +1002,13 @@
  },
  {
   "source": "release: anthropics/claude-agent-sdk-typescript",
+  "title": "claude-agent-sdk-typescript v0.3.356",
+  "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.356",
+  "summary": "What's changed Updated to parity with Claude Code v2.1.356 Update npm install @anthropic-ai/claude-agent-sdk@0.3.356 # or yarn add @anthropic-ai/claude-agent-sdk@0.3.356 # or pnpm add @anthropic-ai/claude-agent-sdk@0.3.356 # or bun add @anthropic-ai/claude-agent-sdk@0.3.356",
+  "date": "2026-12-22T18:44:32+00:00"
+ },
+ {
+  "source": "release: anthropics/claude-agent-sdk-typescript",
   "title": "claude-agent-sdk-typescript v0.3.355",
   "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.355",
   "summary": "What's changed Updated to parity with Claude Code v2.1.355 Update npm install @anthropic-ai/claude-agent-sdk@0.3.355 # or yarn add @anthropic-ai/claude-agent-sdk@0.3.355 # or pnpm add @anthropic-ai/claude-agent-sdk@0.3.355 # or bun add @anthropic-ai/claude-agent-sdk@0.3.355",
@@ -915,6 +1020,13 @@
   "link": "https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.354",
   "summary": "What's changed Added stoppedByMessage to Grep and Glob output when a new message stops the search; timedOut is now also true for an interrupted search Fixed structured output reporting success when the content filter stopped the reply (regression in 0.3.353) Fixed query() ending before a background ",
   "date": "2026-12-21T19:34:37+00:00"
+ },
+ {
+  "source": "release: anthropics/claude-code",
+  "title": "claude-code v2.1.356",
+  "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "date": "2026-12-22T18:45:18+00:00"
  },
  {
   "source": "release: anthropics/claude-code",
@@ -960,38 +1072,45 @@
  },
  {
   "source": "release: comet-ml/opik",
-  "title": "opik 2.5.12-10136-merge-7379",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-10136-merge-7379",
-  "summary": "Merge 7398226 into bba35b8 \u2026",
-  "date": "2026-12-22T08:36:49+00:00"
+  "title": "opik 2.5.14-8347",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.14-8347",
+  "summary": "chore(deps): Update python (non-major) ( #10142 )",
+  "date": "2026-12-22T21:22:25+00:00"
  },
  {
   "source": "release: comet-ml/opik",
-  "title": "opik 2.5.12-8305",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-8305",
-  "summary": "[NA] [SDK] [DOCS] Update automatically OpenAPI spec and Fern code ( #1 \u2026",
-  "date": "2026-12-22T09:00:04+00:00"
+  "title": "opik 2.5.14-8341",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.14-8341",
+  "summary": "[OPIK-9719] [BE] perf: read only the row on optimization writes and c\u2026",
+  "date": "2026-12-22T18:22:36+00:00"
  },
  {
   "source": "release: comet-ml/opik",
-  "title": "opik 2.5.12-8304",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-8304",
-  "summary": "chore(deps): Update dependency org.apache.httpcomponents.client5:http\u2026",
-  "date": "2026-12-22T08:59:22+00:00"
+  "title": "opik 2.5.14-8336",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.14-8336",
+  "summary": "[NA] [BE] fix: update opentelemetry-api to 1.45.1 with the matching S\u2026",
+  "date": "2026-12-22T17:20:28+00:00"
  },
  {
   "source": "release: comet-ml/opik",
-  "title": "opik 2.5.12-8303",
-  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-8303",
-  "summary": "[OPIK-9748] [FE] [DOCS] docs: rework the Cost center page and link to\u2026",
-  "date": "2026-12-22T08:35:37+00:00"
+  "title": "opik 2.5.14-8332",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.14-8332",
+  "summary": "[NA] [BE] fix: suspend chat completions before streaming so a fast pr\u2026",
+  "date": "2026-12-22T16:17:06+00:00"
  },
  {
   "source": "release: debpalash/VoiceStudio",
-  "title": "VoiceStudio v0.6.2-beta.1 \u2014 VoiceStudio",
-  "link": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2-beta.1",
+  "title": "VoiceStudio v0.6.2 \u2014 VoiceStudio",
+  "link": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2",
   "summary": "Download Platform Download Signing Windows x64 Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway Windows ARM64 (experimental) Installer \u26a0\ufe0f Unsigned: SmartScreen shows \"Windows protected your PC\"; choose More info \u2192 Run anyway macOS Apple Silicon DMG ",
-  "date": "2026-12-19T11:54:23+00:00"
+  "date": "2026-12-22T14:22:23+00:00"
+ },
+ {
+  "source": "release: dsherret/ts-morph",
+  "title": "ts-morph 29.1.0",
+  "link": "https://github.com/dsherret/ts-morph/releases/tag/29.1.0",
+  "summary": "feat: preserve multi-line layout and support useNewLines when inserting JSX attributes ( #1873 ) Full Changelog : 29.0.1...29.1.0",
+  "date": "2026-12-22T19:08:48+00:00"
  },
  {
   "source": "release: dsherret/ts-morph",
@@ -1004,8 +1123,8 @@
   "source": "release: dsherret/ts-morph",
   "title": "ts-morph 29.0.0",
   "link": "https://github.com/dsherret/ts-morph/releases/tag/29.0.0",
-  "summary": "Breaking Changes fix(BREAKING): include BindingElement in ExportedDeclarations ( #1686 ) fix(BREAKING): don't quote import attribute values when printing structures ( #1792 ) feat(BREAKING): widen PropertyAccessExpression#getNameNode() return type to MemberName ( Identifier | PrivateIdentifier ) via",
-  "date": "2026-12-22T00:42:09+00:00"
+  "summary": "This is the last major release before moving to TypeScript 7+ Breaking Changes fix(BREAKING): include BindingElement in ExportedDeclarations ( #1686 ) fix(BREAKING): don't quote import attribute values when printing structures ( #1792 ) feat(BREAKING): widen PropertyAccessExpression#getNameNode() re",
+  "date": "2026-12-22T19:13:42+00:00"
  },
  {
   "source": "release: firecrawl/firecrawl",
@@ -1037,6 +1156,13 @@
  },
  {
   "source": "release: infiniflow/ragflow",
+  "title": "ragflow nightly",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
+  "summary": "Release nightly created from df9bee3 at 2026-12-22 13:21:23+00:00",
+  "date": "2026-12-22T13:21:28+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261222: feat(cli): add syncer and ingestor in admin mode (#24030)",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222",
   "summary": "Signed-off-by: Jin Hai haijin.chn@gmail.com",
@@ -1044,24 +1170,17 @@
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261222-2: Refactor(dao): remove nested transaction in create user (#24036)",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-2",
-  "summary": "Summary As title.",
-  "date": "2026-12-22T08:13:45+00:00"
+  "title": "ragflow dev-20261222-5: fix(config) add model dir to the config file (#24059)",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-5",
+  "summary": "Signed-off-by: Jin Hai haijin.chn@gmail.com",
+  "date": "2026-12-22T12:40:34+00:00"
  },
  {
   "source": "release: infiniflow/ragflow",
-  "title": "ragflow nightly",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/nightly",
-  "summary": "Release nightly created from a599bfb at 2026-12-21 13:11:45+00:00",
-  "date": "2026-12-21T13:11:54+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261221",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261221",
-  "summary": "Fix: The Decision model on the chat configuration page displays the d\u2026",
-  "date": "2026-12-21T01:49:01+00:00"
+  "title": "ragflow dev-20261222-4",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-4",
+  "summary": "fix(migration): restore runner and edition ownership ( #24056 )",
+  "date": "2026-12-22T11:59:58+00:00"
  },
  {
   "source": "release: koala73/worldmonitor",
@@ -1069,6 +1188,13 @@
   "link": "https://github.com/koala73/worldmonitor/releases/tag/convex-deployed",
   "summary": "fix(readouts): prevent dev deployments from sending production digest\u2026",
   "date": "2026-12-22T07:37:51+00:00"
+ },
+ {
+  "source": "release: langchain-ai/langchain",
+  "title": "langchain langchain-anthropic==1.9.3",
+  "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+  "summary": "Changes since langchain-anthropic==1.9.2 release(anthropic): 1.9.3 ( #42594 ) fix(anthropic,langchain): parse structured output from the last text block ( #42593 ) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 ( #42592 )",
+  "date": "2026-12-22T16:07:05+00:00"
  },
  {
   "source": "release: langchain-ai/langchain",
@@ -1092,11 +1218,18 @@
   "date": "2026-12-21T06:45:47+00:00"
  },
  {
-  "source": "release: langchain-ai/langchain",
-  "title": "langchain langchain-anthropic==1.9.2",
-  "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
-  "summary": "Changes since langchain-anthropic==1.9.1 release(anthropic): 1.9.2 ( #42575 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev ( #4246",
-  "date": "2026-12-21T06:51:37+00:00"
+  "source": "release: langfuse/langfuse",
+  "title": "langfuse v4.103.0",
+  "link": "https://github.com/langfuse/langfuse/releases/tag/v4.103.0",
+  "summary": "What's Changed feat(blob-export): export organization audit logs to blob storage by @tomas-karnagel in #22565 feat(evals): add session starter, contract and completions to code evaluators by @marliessophie in #22709 feat(in-app-agent): make the docs MCP server URL configurable by @tobi12345 in #2280",
+  "date": "2026-12-22T14:15:22+00:00"
+ },
+ {
+  "source": "release: langfuse/langfuse",
+  "title": "langfuse v4.102.0",
+  "link": "https://github.com/langfuse/langfuse/releases/tag/v4.102.0",
+  "summary": "What's Changed chore(deps): bump the rust-dependencies group across 1 directory with 9 updates by @dependabot [bot] in #22465 fix(web): show API key expiry errors inline and gate forbidden label/member actions (LFE-17647) by @nkabardin in #22455 test(web): anchor topics result windows to now by @nka",
+  "date": "2026-12-22T12:38:59+00:00"
  },
  {
   "source": "release: leon-ai/leon",
@@ -1145,7 +1278,7 @@
   "title": "mlflow Model Catalog",
   "link": "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest",
   "summary": "Per-provider model catalog files. Updated weekly by CI.",
-  "date": "2026-12-22T07:53:40+00:00"
+  "date": "2026-12-22T20:53:15+00:00"
  },
  {
   "source": "release: mlflow/mlflow",
@@ -1156,10 +1289,24 @@
  },
  {
   "source": "release: modelscope/FunASR",
+  "title": "FunASR FunASR ONNX runtime v0.4.13",
+  "link": "https://github.com/modelscope/FunASR/releases/tag/runtime-onnx-v0.4.13",
+  "summary": "The standalone Python ONNX runtime now handles short streaming tails and long recordings more reliably. The main funasr package and model weights are unchanged. Install python -m pip install funasr-onnx For an existing installation, run python -m pip install -U funasr-onnx to pick up the fixes. Chec",
+  "date": "2026-12-23T00:07:13+00:00"
+ },
+ {
+  "source": "release: modelscope/FunASR",
   "title": "FunASR v1.4.30",
   "link": "https://github.com/modelscope/FunASR/releases/tag/v1.4.30",
   "summary": "FunASR 1.4.30 Audio classification and fine-tuning. Identify an instrument with Qwen-Audio-Jev , then train Jev-Tiny on labelled audio . The training guide covers validation, checkpoint recovery and export. Word timing and subtitles. Request word timings from SenseVoiceSmall with output_timestamp=Tr",
-  "date": "2026-12-21T03:26:17+00:00"
+  "date": "2026-12-22T14:34:50+00:00"
+ },
+ {
+  "source": "release: modelscope/FunASR",
+  "title": "FunASR FunASR ONNX runtime v0.4.12",
+  "link": "https://github.com/modelscope/FunASR/releases/tag/runtime-onnx-v0.4.12",
+  "summary": "This is a patch release of the standalone Python package funasr-onnx . It does not change the root funasr package or any model weights. Export diagnostics. When a wrapper needs to export a local model, it now suggests installing FunASR only when the toolkit itself is missing. If the toolkit is insta",
+  "date": "2026-12-22T14:34:53+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
@@ -1205,6 +1352,13 @@
  },
  {
   "source": "release: simplexai-labs/linger",
+  "title": "linger desktop-canary-v0.2.8-canary.8",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.8",
+  "summary": "Preview PR #1883 ( d57d7d2 : room cards unification, CR fixes, app \u2026",
+  "date": "2026-12-22T11:32:35+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
   "title": "linger desktop-canary-v0.2.8-canary.7",
   "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.7",
   "summary": "Linger Canary 0.2.8-canary.7 (PR #1883 bfcbdd6 + PR #1904 ae9536f \u2026",
@@ -1225,11 +1379,18 @@
   "date": "2026-12-22T03:46:48+00:00"
  },
  {
-  "source": "release: simplexai-labs/linger",
-  "title": "linger desktop-canary-v0.2.8-canary.4",
-  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.4",
-  "summary": "Linger Canary 0.2.8-canary.4 (PR #1883 own attachment alignment + com\u2026",
-  "date": "2026-12-22T03:06:31+00:00"
+  "source": "release: stablyai/orca",
+  "title": "orca v1.4.319",
+  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.319",
+  "summary": "Agent auto updates, experimental threads \ud83d\udca1 Not seeing Claude Opus 5.6? Run claude update in a terminal to get the latest model. Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give ",
+  "date": "2026-12-22T19:25:47+00:00"
+ },
+ {
+  "source": "release: stablyai/orca",
+  "title": "orca Orca Mobile Android android-v0.0.82",
+  "link": "https://github.com/stablyai/orca/releases/tag/android-v0.0.82",
+  "summary": "Unified Bot Folders \ud83d\udcc1, Activity on the main tab bar, Tasks \"For you\" and cleaner interfaces Your desktop bot folders \u2014 with their custom icons and colours \u2014 now mirror straight onto your phone's Bots tab. Also in this release: Jump straight into Activity from the main tab bar (with Usage one tap awa",
+  "date": "2026-12-22T22:27:23+00:00"
  },
  {
   "source": "release: stablyai/orca",
@@ -1244,20 +1405,6 @@
   "link": "https://github.com/stablyai/orca/releases/tag/v1.4.317",
   "summary": "Answer your bots right from Items \ud83d\udcac, plus Checks for Bitbucket, Azure DevOps and Gitea Hover a Needs you item in the Items panel to answer your bot right in its card, and press Cmd+F / Ctrl+F to search your items. Also in this release: See Bitbucket, Azure DevOps and Gitea pull requests in the Check",
   "date": "2026-12-21T16:01:51+00:00"
- },
- {
-  "source": "release: stablyai/orca",
-  "title": "orca Orca Mobile iOS symbols mobile-ios-symbols-v0.0.82",
-  "link": "https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.82",
-  "summary": "Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.",
-  "date": "2026-12-21T17:49:19+00:00"
- },
- {
-  "source": "release: stablyai/orca",
-  "title": "orca v1.4.316",
-  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.316",
-  "summary": "Polished bot folders \ud83d\udcc1, dependable WSL reconnects and an experimental Threads view, plus terminal link previews Drag bots between folders and drop them before, after or inside a folder, and sign in to Claude straight from a bot chat. On Windows, Reconnect brings your WSL host back as soon as it's av",
-  "date": "2026-12-20T09:59:40+00:00"
  },
  {
   "source": "release: thedotmack/claude-mem",
@@ -1295,18 +1442,32 @@
   "date": "2026-12-21T21:17:42+00:00"
  },
  {
-  "source": "release: unslothai/unsloth",
-  "title": "unsloth Meta Muse Glimmer 1.5",
-  "link": "https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta",
-  "summary": "Run Meta's new Muse Glimmer 1.5 locally in Unsloth, a 30B vision model for coding and AI agents with a 1M+ token context window. We also support Mistral 5's NemoChonk Nano , a 95B MoE model with just 6.7B active parameters. Highlights Muse Glimmer 1.5 + vision - 17GB RAM Guide \u00b7 GGUF 200 tok/s RTX 5",
-  "date": "2026-12-19T11:16:05+00:00"
+  "source": "release: upstash/context7",
+  "title": "context7 @upstash/context7-tools-ai-sdk@1.0.5",
+  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-tools-ai-sdk%401.0.5",
+  "summary": "Patch Changes fe136e1 : Raise the default Context7Agent limit from five to seven steps so it can answer after three calls to each built-in tool. 637f2c3 : Update the default Context7Agent prompt to use explicit library IDs directly and include the documentation question when resolving a library name",
+  "date": "2026-12-22T09:17:14+00:00"
  },
  {
-  "source": "release: unslothai/unsloth",
-  "title": "unsloth v0.1.938-beta",
-  "link": "https://github.com/unslothai/unsloth/releases/tag/v0.1.938-beta",
-  "summary": "Update README.md",
-  "date": "2026-12-19T09:09:49+00:00"
+  "source": "release: upstash/context7",
+  "title": "context7 @upstash/context7-mcp@4.9.19",
+  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.19",
+  "summary": "Patch Changes abb51f9 : Show the native sign-in button in Claude Code Desktop when an anonymous caller reaches the monthly limit. 1fbc427 : The experimental submit-docs-feedback tool now asks agents to describe the result in their own words and avoid quoting the user. 4dd5c28 : Start native sign-in ",
+  "date": "2026-12-22T14:22:47+00:00"
+ },
+ {
+  "source": "release: upstash/context7",
+  "title": "context7 @upstash/context7-mcp@4.9.18",
+  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.18",
+  "summary": "Patch Changes aa8e2fc : With the experimental source code tools on, grep-code , glob-code and read-code load up front in Claude Code, and the server instructions and tool descriptions say more clearly when to read source, when to use the docs, and when to use the agent's own tools. Sessions without ",
+  "date": "2026-12-22T14:07:56+00:00"
+ },
+ {
+  "source": "release: upstash/context7",
+  "title": "context7 @upstash/context7-mcp@4.9.17",
+  "link": "https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.17",
+  "summary": "Patch Changes 6b5d6f7 : Clients that support MCP Tasks get the result of a first source index sooner. The first call waits up to 25 seconds, as it does for other clients, and each task poll waits for the index at the API for up to 30 seconds instead of returning at once.",
+  "date": "2026-12-22T11:28:54+00:00"
  },
  {
   "source": "release: volcengine/OpenViking",
@@ -1365,6 +1526,622 @@
   "date": "2026-12-21T10:46:04+00:00"
  },
  {
+  "source": "arXiv",
+  "title": "Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French",
+  "link": "https://arxiv.org/abs/2612.32234",
+  "summary": "Can a lower word error rate tell an educator whether a synthetic voice reads mathematics more reliably? We study one Senegalese French instructor using 4.36 and 14.18 hours of curated lessons. We compare 37 speech synthesis configurations across Qwen3-TTS, VoxCPM2 and Kokoro on 16 identical prompts. For two Qwen checkpoints, mean word error rate falls from 3.72% to 0.81%. Yet the rates match on ea",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+  "link": "https://arxiv.org/abs/2612.32383",
+  "summary": "End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside mo",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning",
+  "link": "https://arxiv.org/abs/2612.33294",
+  "summary": "Instruction-conditioned text-to-speech synthesis aims to render the same text and speaker identity with different expressive intents, yet recent token-based systems often respond weakly to emotion requests despite producing natural speech. We identify two breakpoints in the editing chain: an emotion label underspecifies context-appropriate delivery before planning, while a target-aware speech plan",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models",
+  "link": "https://arxiv.org/abs/2612.34134",
+  "summary": "Audio CAPTCHAs provide an accessible alternative to visual CAPTCHAs, while traditional transcription-based CAPTCHAs have been broken by automatic speech recognition (ASR). Recent designs improve resistance to ASR-based attacks through adversarial interferences or reasoning-based tasks; however, the emergence of large audio-language models (LALMs) challenges these designs by combining audio percept",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment",
+  "link": "https://arxiv.org/abs/2612.34272",
+  "summary": "Fine-grained speech-text alignment, such as understanding subtle shifts in speaking rate or vocal delivery, requires audio-text models to assign high similarity to accurate descriptions, while distinguishing them from inaccurate ones. We introduce Structured Local Supervision (SLS), a framework that adapts pretrained audio-text models using structured captions with SigLIP and supervised contrastiv",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+  "link": "https://arxiv.org/abs/2612.31981",
+  "summary": "Full-duplex spoken language models can process user speech and generate responses concurrently, but most do not incorporate visual information from the surrounding environment. We propose D2-Omni, an open-source, low-latency multimodal full-duplex model that extends the full-duplex speech model D2 with streaming visual representations from a pretrained vision encoder. The model receives synchroniz",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+  "link": "https://arxiv.org/abs/2612.32416",
+  "summary": "Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. Through speech, users can guide, correct, or redirect agents while they perform computer tasks. However, existing benchmarks provide limited insight into how reliably agents adapt their ongoing actions to user speech. We introduce DuplexCUA-Bench, a bilingua",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+  "link": "https://arxiv.org/abs/2612.31549",
+  "summary": "Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential, there are several key limitations regarding their accuracy in screening papers and extracting key pieces of data from the full texts of papers. We use two base models (Qwen3-8B and GPT-5) and two agentic s",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Prompt Injection That Survives Recovery in LLM Agents",
+  "link": "https://arxiv.org/abs/2612.31782",
+  "summary": "Prompt injection is unlikely to be fully prevented, so agent deployments increasingly rely on detecting a compromise and then recovering from it, by clearing the conversation, asking the agent to repair its own actions, undoing logged tool calls, or restoring a snapshot. Existing evaluations of recovery assume an attacker who does not plan for cleanup. We study recovery-aware prompt injection, in ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+  "link": "https://arxiv.org/abs/2612.31832",
+  "summary": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that w",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents",
+  "link": "https://arxiv.org/abs/2612.31866",
+  "summary": "Tool-using LLM agents operate sequentially: they reason, call a tool, observe its result, and repeat. Each call blocks on execution, leaving the accelerator idle with no cheap signal about what comes next. We show that signal already exists: future tool calls are linearly decodable from a single frozen residual-stream state at roughly three-quarters model depth, a byproduct of the forward pass tha",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents",
+  "link": "https://arxiv.org/abs/2612.32082",
+  "summary": "Agent self-evolution has garnered increasing attention, where LLM agents improve their policies by extracting and internalizing reusable skills from their own interactions. However, we find that current methods can exhibit \\emph{evolutionary stagnation}, where policy improvement gradually diminishes over successive evolution rounds as skill-extraction quality degrades and skill extraction becomes ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates",
+  "link": "https://arxiv.org/abs/2612.32931",
+  "summary": "Long-running LLM agents require memory that evolves across sessions without eroding earlier knowledge. Parametric memory compresses interactions into a fixed-size state decoded into a reusable low-rank adapter, avoiding growing prompts and per-query retrieval. Yet coordinate-wise recurrent updates couple retention with overwriting, so new or noisy sessions interfere with competing preferences. We ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+  "link": "https://arxiv.org/abs/2612.33056",
+  "summary": "Long-horizon LLM agents can continually improve by consolidating accumulated experience into their model parameters, yet indiscriminate updating is neither necessary nor always beneficial. Frequent updates incur substantial training costs and may overfit transient experience or interfere with previously acquired capabilities, whereas delayed updates can force agents to repeatedly reconstruct reaso",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Rollout Reuse and Allocation in Two-Stage LLM Agent Evaluation",
+  "link": "https://arxiv.org/abs/2612.33988",
+  "summary": "Evaluating an LLM agent on a fixed budget means choosing between reaching a new checkpoint (a saved agent state) and sampling more rollouts from one already reached. Evaluators often decide after a short first stage. We ask two questions about that stage: should its rollouts count toward the estimated failure rate, and should a disagreement (a success and a failure at one checkpoint) trigger wider",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+  "link": "https://arxiv.org/abs/2612.34253",
+  "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks i",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+  "link": "https://arxiv.org/abs/2612.34655",
+  "summary": "Evaluating whether LLM coding agents can build complete, stateful software systems from dense written specifications remains a critical challenge in software engineering. Existing coding benchmarks primarily focus on short-program synthesis or repository repair, leaving open how faithfully agents implement interdependent rules that only interact over long execution histories. Systematically testin",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+  "link": "https://arxiv.org/abs/2612.35410",
+  "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or g",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+  "link": "https://arxiv.org/abs/2612.35488",
+  "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outp",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+  "link": "https://arxiv.org/abs/2612.31553",
+  "summary": "Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into a finite-sample guarantee. The guarantee assumes that deployment traffic is exchangeable with the builder's calibration data, which is rarely true. We ask whether the promise survives deployment, whether an operator can restore",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+  "link": "https://arxiv.org/abs/2612.31640",
+  "summary": "Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We propose SURE (Semi-supervised Uncertainty-weighted Representation-based External detection), a framework that trains a lightweight classifier on the LLM's hidden state representations to detect harmful ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+  "link": "https://arxiv.org/abs/2612.31735",
+  "summary": "Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucinatio",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing",
+  "link": "https://arxiv.org/abs/2612.32019",
+  "summary": "A language model can begin a helpful answer and drift into unsafe content before it ends. The ideal correction is local, retracting the unsafe span and continuing with a safe answer that still serves the request rather than refusing. This correction runs into a conflict: a faithful safe rewrite must engage with the unsafe content to see why it is unsafe, yet that same engagement is what makes the ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+  "link": "https://arxiv.org/abs/2612.32176",
+  "summary": "Looped language models reuse a weight-tied block across recurrent steps, so the loop count $d$ is an inference-time knob that also moves safety behaviour. Prior work shows that refusal degrades under fewer loops and that jailbreak success varies with depth, but compares each depth against one reference direction and within one architecture. We introduce \\textbf{DISA} (Depth-Indexed Safety Audit), ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability",
+  "link": "https://arxiv.org/abs/2612.32216",
+  "summary": "Optimisation-based jailbreaking attacks can reliably elicit harmful behaviour from the source model, yet fail to consistently manipulate target models after transfer. To understand this gap, we utilise causal interventions to characterise localised attack effectiveness and trace its changes from source to target models. We find that, in the source model, jailbreaking success relies heavily on a sm",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Recovering Apple's Prompt-Engineering Layer: Architecture and Security Analysis of On-Device Foundation Models",
+  "link": "https://arxiv.org/abs/2612.32317",
+  "summary": "Apple's on-device foundation models are the most security-conscious ML artifacts we observed on the platform: base weights ship in per-device cryptex disk images with TSS personalization and integrity checks, behind a text-only SDK. We map what that hardening covers and what it does not: cryptex metadata declares DSME content encryption, yet every image enumerated on stock macOS 27.0.1 is raw and ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services",
+  "link": "https://arxiv.org/abs/2612.32338",
+  "summary": "System prompts play a critical role in guiding the behavior of large language models (LLMs), yet they remain highly vulnerable to prompt leakage attacks that attempt to extract hidden instructions. Existing defense methods, such as defensive prompting and output filtering, typically rely on direct access to system prompts, which is impractical in many real-world scenarios, particularly in third-pa",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
+  "link": "https://arxiv.org/abs/2612.32344",
+  "summary": "A promising way to monitor language models cheaply is a two-stage cascade: a lightweight probe inspects internal activations during inference and escalates only suspicious turns to an LLM safety judge. While these cascades catch most static jailbreaks on hosted models, we test whether they hold up on open-weight reasoning models (DeepSeek-R1-Distill-Llama-8B and Qwen3-4B) paired with a frontier ju",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+  "link": "https://arxiv.org/abs/2612.32569",
+  "summary": "Large language model (LLM) assistants now read the user's Gmail, summarize it and draft replies. Prior work treats the risk as prompt injection, in which an email carries an instruction that hijacks the assistant, and defenses detect or demote such instructions. However, the assistant does not read the email that the user sees, and an email that asks for nothing can still mislead it. In this paper",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PORT: Plug-In Capability Transfer Across Model Families",
+  "link": "https://arxiv.org/abs/2612.32946",
+  "summary": "Can a capability learned by one language model be transferred to a different model family and used there without retraining? Cross-family transfer typically requires retraining the target model, constructing a separate converter for each pair of models, or relying on a shared output space. We present PORT, which packages a capability as a self-contained, plug-in module rather than as behavior fuse",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+  "link": "https://arxiv.org/abs/2612.31743",
+  "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, mak",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+  "link": "https://arxiv.org/abs/2612.31845",
+  "summary": "Graph retrieval-augmented generation (GraphRAG) has emerged as a powerful paradigm for equipping large language models with relational knowledge stored in graphs to support multi-hop reasoning. A central challenge is how to construct these knowledge graphs efficiently. Most methods build the graph upfront, before observing a single user query, incurring substantial costs to extract and store knowl",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
+  "link": "https://arxiv.org/abs/2612.32148",
+  "summary": "Synthetic training data for retrieval-augmented generation (RAG) is usually accepted once the passage it was written from answers the generated question, and nothing checks whether that passage's neighbors in the corpus answer it just as well. When they do, the retriever is pushed to separate passages that are equally relevant, and the generator can learn to answer from plausibility instead of evi",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework",
+  "link": "https://arxiv.org/abs/2612.32962",
+  "summary": "Recorded technical meetings contain spoken accounts of practical experience alongside diagrams, photographs, and shared design documents. Making such material searchable requires more than producing plausible answers: a prototype must preserve source identity, respect the time at which evidence becomes available, and distinguish retrieved identifiers from semantically valid support. This paper spe",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "The Reliability of Test-Execution Feedback from LLM-Generated Tests in Code Refinement",
+  "link": "https://arxiv.org/abs/2612.33596",
+  "summary": "Code-refinement workflows can use LLM-generated tests when curated tests are unavailable. When generated code fails such a test, the failing test and its execution output form test-fail feedback for refinement. However, the failure shows only that the generated code and test disagree; the test may itself be incorrect. We conduct an empirical study of test-execution feedback from LLM-generated exam",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
+  "link": "https://arxiv.org/abs/2612.33760",
+  "summary": "Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification. We present ThreadAtlas, a provenance-preserving graph architecture where individual documents retain ownership of their entities, narratives, and ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Do RAG pipelines benefit from query-biased snippets?",
+  "link": "https://arxiv.org/abs/2612.33889",
+  "summary": "Retrieval-augmented generation (RAG) inherits design choices shaped by decades of research into how humans search and consume results. Query-biased snippets are one such design choice: short extractive or abstractive surrogates that let a reader judge relevance without opening the full document. It is unclear whether this benefit transfers to the generator, a large language model (LLM), which can ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
+  "link": "https://arxiv.org/abs/2612.34002",
+  "summary": "Graph-based retrieval-augmented generation (GraphRAG) has advanced multi-hop retrieval by exploiting structured knowledge to discover interconnected evidence. Hypergraph-based RAG further extends this paradigm by modeling higher-order semantic dependencies beyond pairwise graphs. However, existing hypergraph-based RAG methods primarily treat hypergraphs as static structural carriers rather than le",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation",
+  "link": "https://arxiv.org/abs/2612.34021",
+  "summary": "When can a language model's preference for one response over another support a claim of system improvement? We audit two aspects of pairwise evaluation using synthetic records from an offline teaching lab. First, we ask whether consistent judgments satisfy the stated criteria. A simulated judge selects the same answer in both presentation orders for nine of 12 diagnostic pairs. Only one of those n",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "A Hippocampus-Inspired Node Index for Biomedical RAG: What Helped and What Did Not on a Small, Lexically Strong Benchmark",
+  "link": "https://arxiv.org/abs/2612.34231",
+  "summary": "Retrieval-augmented generation (RAG) over biomedical text must find the right passage and show where it came from. Inspired by hippocampal indexing theory, we built a retrieval system over 13.9M chunks (drug labels, trial records, PubMed, PMC) that combines lexical search, a MeSH-anchored concept graph (2.9M nodes, 8.6M edges), personalized PageRank (PPR) spreading, and weighted rank fusion, and t",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "The Ruler and the Judge: Benchmark-Conditional Evaluation of LLM-as-a-Judge",
+  "link": "https://arxiv.org/abs/2612.34382",
+  "summary": "LLM judges are increasingly used to rank systems and validate claimed improvements, but their validation often reduces to a single question: how well do judge scores correlate with aggregated human ratings? We argue that this question is too fragile. A judge can correlate with human averages while collapsing the rating scale, compressing meaningful margins, or confidently separating systems that h",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity",
+  "link": "https://arxiv.org/abs/2612.34436",
+  "summary": "interRAI assessments are mandated for all publicly funded home and residential aged care in New Zealand. Each includes hundreds of item responses and algorithm-generated scores, a complex record that is difficult for non-specialists to interpret and challenging for large language models (LLMs). We examined whether enriching interRAI data into human-readable text with a purpose-built Codebook impro",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "IndicSwipe-v2: A High-Performance, On-Device Gesture Typing Mobile Keyboard for 22 Indian Languages",
+  "link": "https://arxiv.org/abs/2612.32308",
+  "summary": "We present IndicSwipe-v2, an open-source, on-device gesture keyboard for swipe-typing across all 22 scheduled languages of India. Unlike closed-source commercial keyboards such as GBoard, IndicSwipe-v2 is fully open, running two compact on-device Transformer models, one for gesture decoding over the familiar Roman QWERTY layout, and one for transliterating the result into native script, entirely o",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Automated Regulatory Compliance Verification for Software and AI Systems: A Reference Architecture, Taxonomy, and Systematic Literature Review",
+  "link": "https://arxiv.org/abs/2612.33191",
+  "summary": "Under the GDPR, the EU AI Act, and industry safety standards, manual auditing cannot keep up with modern software and AI systems. We systematically review 185 studies (2006--2026) on automated regulatory compliance verification to establish conceptual foundations, a reference architecture, adoption drivers and barriers, and a taxonomy of verification mechanisms, representative tools, and evaluatio",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems",
+  "link": "https://arxiv.org/abs/2612.31405",
+  "summary": "Complex real-world computing systems are hard to optimize because their performance emerges from many interacting components and depends on the hardware and workloads they serve. We introduce LMSysDojo, a toolkit that reconstructs sealed, reproducible playgrounds from merged performance pull requests in vLLM and SGLang: agents optimize live GPU deployments, and each patch is scored against the hum",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ORAS: Opportunistic Runahead for Memory-Constrained Agent Serving",
+  "link": "https://arxiv.org/abs/2612.31797",
+  "summary": "LLM agents solve a task over many turns, and each turn's request must wait whenever GPU memory cannot hold the task's large key-value (KV) cache. Yet while requests wait, first-come-first-served admission can leave a substantial part of GPU memory unused, and this memory often still holds the prefix KV cache that a waiting request needs. We present ORAS, an agent serving system that opportunistica",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration",
+  "link": "https://arxiv.org/abs/2612.31839",
+  "summary": "In multi-instance large language model (LLM) serving, dynamic request arrivals and unpredictable autoregressive decoding can create runtime resource inefficiencies such as GPU external memory fragmentation and load imbalance, complicating low-latency serving under high load. Runtime rescheduling can mitigate such inefficiencies by moving active requests across GPUs, but existing live-migration mec",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Loose Bounds Move Bytes: Certifying Quantized KV Cache Reads",
+  "link": "https://arxiv.org/abs/2612.31856",
+  "summary": "Quantizing the key-value (KV) cache reduces GPU memory use. A conservative runtime certificate can still force the decoder to fetch original keys and values for reads whose attention error already meets the tolerance. Our method, KeyWi, stores signed coefficients along directions selected from prefill queries. It bounds rounding and omitted components separately to obtain logit-error intervals val",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving",
+  "link": "https://arxiv.org/abs/2612.31925",
+  "summary": "LLM serving increasingly depends on effective KVCache capacity to retain reusable context and sustain concurrent requests. Existing systems maintain two host memory pools for distributed prefix caching and decoding-local offloading. Separate storage and control duplicate KV, discard reusable generated states, and leave scheduling with incomplete information about KV placement and available capacit",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Infmem: Unified and Adaptive Memory Management for LLM Inference",
+  "link": "https://arxiv.org/abs/2612.32023",
+  "summary": "With growing model sizes and context lengths, inference for large language models (LLMs) in memory-limited settings is increasingly important. Current serving engines statically allocate memory across model weights, KV cache and activations, and use a static offloading policy when memory is limited. Because different workloads have different optimal memory allocations and offloading policies, stat",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs",
+  "link": "https://arxiv.org/abs/2612.32061",
+  "summary": "On mobile systems-on-chip (SoCs), text-to-image generation with diffusion transformers (DiTs) incurs high latency. Speculative decoding can reduce this latency by drafting several denoising steps ahead and running the full target model on multiple latent representations in parallel to verify the drafts. On mobile SoCs, however, conventional speculative decoding performs redundant verification and ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "link": "https://arxiv.org/abs/2612.32186",
+  "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary ",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "RAPID: Extreme KV Cache Compression At Near-Full Quality from the Context Alone",
+  "link": "https://arxiv.org/abs/2612.32443",
+  "summary": "The size of KV caches is a dominant bottleneck in long-context model serving. Modern KV compression algorithms fall short on at least one of the following objectives. 1. To maintain uncompressed generation quality. 2. To compress fast, without heavy training, data generation, or model use (beyond context itself). 3. To achieve best possible compression: SOTA as of mid-2026 is over 10X rate as comp",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding",
+  "link": "https://arxiv.org/abs/2612.32635",
+  "summary": "Speculative decoding accelerates LLM inference by verifying a tree of draft tokens in one target forward pass, and every serving system that sizes that tree relies on a cost model for verification. For dense models this cost is accurately linear in the number of draft tokens; we show it \\emph{breaks} for Mixture-of-Experts (MoE) targets, where verify cost is governed by the tree's \\emph{expert-act",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "arXiv",
+  "title": "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse",
+  "link": "https://arxiv.org/abs/2612.32638",
+  "summary": "Large language model serving increasingly reuses previously computed KV caches to avoid repeatedly prefilling long or retrieved contexts. While prefix caching is exact, more flexible reuse requires cached text chunks to be composed under different future contexts, creating a mismatch between offline cache construction and online use. Existing approaches typically encode each chunk in isolation and",
+  "date": "2026-12-22T00:00:00-05:00"
+ },
+ {
+  "source": "HF Papers (0 up)",
+  "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+  "link": "https://huggingface.co/papers/2612.34617",
+  "summary": "Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (4 up)",
+  "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+  "link": "https://huggingface.co/papers/2612.35519",
+  "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly wit",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (25 up)",
+  "title": "Intellect-4",
+  "link": "https://huggingface.co/papers/2612.35428",
+  "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (0 up)",
+  "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+  "link": "https://huggingface.co/papers/2612.33998",
+  "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversi",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (7 up)",
+  "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+  "link": "https://huggingface.co/papers/2612.35160",
+  "summary": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions aff",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (7 up)",
+  "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+  "link": "https://huggingface.co/papers/2612.35038",
+  "summary": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducib",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (6 up)",
+  "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders",
+  "link": "https://huggingface.co/papers/2612.34300",
+  "summary": "Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with ",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (3 up)",
+  "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+  "link": "https://huggingface.co/papers/2612.34622",
+  "summary": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (3 up)",
+  "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+  "link": "https://huggingface.co/papers/2612.35267",
+  "summary": "One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without ",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (3 up)",
+  "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+  "link": "https://huggingface.co/papers/2612.34078",
+  "summary": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (14 up)",
+  "title": "SyncStream: Implicit Two-View Video Streaming",
+  "link": "https://huggingface.co/papers/2612.35477",
+  "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: ",
+  "date": "2026-12-20T19:00:00+00:00"
+ },
+ {
+  "source": "HF model (38854 dl)",
+  "title": "New on the Hub: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "link": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "summary": "pipeline: image-text-to-text. tags: gguf, gsq, rco, quantization, mixed-precision, ist-daslab",
+  "date": "2026-12-21T21:54:26+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+  "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+  "date": "2026-12-21T14:52:36+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI \u2014 researchers see some blind spots",
+  "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+  "date": "2026-12-21T14:34:10+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "date": "2026-12-21T01:00:00+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+  "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+  "summary": "\"If it replaces human creativity, then there's a problem.\"",
+  "date": "2026-12-20T21:48:42+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "US Senate passes new chip export controls",
+  "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "summary": "The House could take up the bill on Monday.",
+  "date": "2026-12-20T21:05:06+00:00"
+ },
+ {
+  "source": "TechCrunch AI",
+  "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+  "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
+  "date": "2026-12-20T17:26:34+00:00"
+ },
+ {
+  "source": "The Verge AI",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [\u2026]",
+  "date": "2026-12-21T14:51:07-05:00"
+ },
+ {
+  "source": "The Verge AI",
+  "title": "The year AI got better, and the backlash got worse",
+  "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
+  "date": "2026-12-20T18:34:02-05:00"
+ },
+ {
+  "source": "The Verge AI",
+  "title": "Of course AI can\u2019t make GTA VI",
+  "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [\u2026]",
+  "date": "2026-12-21T10:54:57-05:00"
+ },
+ {
+  "source": "release: ComposioHQ/composio",
+  "title": "composio CLI Beta @composio/cli@0.6.9-beta.653",
+  "link": "https://github.com/ComposioHQ/composio/releases/tag/%40composio%2Fcli%400.6.9-beta.653",
+  "summary": "What's Changed fix(cli): retry Windows installer test cleanup while the executable is locked by Alberto Schiabel (@jkomyno) in #5912 Full Changelog : https://github.com/ComposioHQ/composio/compare/@composio/cli@0.6.9-beta.652...@composio/cli@0.6.9-beta.653",
+  "date": "2026-12-20T23:38:45+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent rc.1-v1.0.8",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.0.8",
+  "summary": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1797748906,\"commit\":\"a6\u2026",
+  "date": "2026-12-20T06:41:46+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.5.12-10136-merge-7379",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-10136-merge-7379",
+  "summary": "Merge 7398226 into bba35b8 \u2026",
+  "date": "2026-12-22T08:36:49+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.5.12-8305",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-8305",
+  "summary": "[NA] [SDK] [DOCS] Update automatically OpenAPI spec and Fern code ( #1 \u2026",
+  "date": "2026-12-22T09:00:04+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.5.12-8304",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-8304",
+  "summary": "chore(deps): Update dependency org.apache.httpcomponents.client5:http\u2026",
+  "date": "2026-12-22T08:59:22+00:00"
+ },
+ {
+  "source": "release: comet-ml/opik",
+  "title": "opik 2.5.12-8303",
+  "link": "https://github.com/comet-ml/opik/releases/tag/2.5.12-8303",
+  "summary": "[OPIK-9748] [FE] [DOCS] docs: rework the Cost center page and link to\u2026",
+  "date": "2026-12-22T08:35:37+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261222-2: Refactor(dao): remove nested transaction in create user (#24036)",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261222-2",
+  "summary": "Summary As title.",
+  "date": "2026-12-22T08:13:45+00:00"
+ },
+ {
+  "source": "release: infiniflow/ragflow",
+  "title": "ragflow dev-20261221",
+  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261221",
+  "summary": "Fix: The Decision model on the chat configuration page displays the d\u2026",
+  "date": "2026-12-21T01:49:01+00:00"
+ },
+ {
+  "source": "release: langchain-ai/langchain",
+  "title": "langchain langchain-anthropic==1.9.2",
+  "link": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+  "summary": "Changes since langchain-anthropic==1.9.1 release(anthropic): 1.9.2 ( #42575 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42479 ) fix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev ( #4246",
+  "date": "2026-12-21T06:51:37+00:00"
+ },
+ {
+  "source": "release: simplexai-labs/linger",
+  "title": "linger desktop-canary-v0.2.8-canary.4",
+  "link": "https://github.com/simplexai-labs/linger/releases/tag/desktop-canary-v0.2.8-canary.4",
+  "summary": "Linger Canary 0.2.8-canary.4 (PR #1883 own attachment alignment + com\u2026",
+  "date": "2026-12-22T03:06:31+00:00"
+ },
+ {
+  "source": "release: stablyai/orca",
+  "title": "orca Orca Mobile iOS symbols mobile-ios-symbols-v0.0.82",
+  "link": "https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.82",
+  "summary": "Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.",
+  "date": "2026-12-21T17:49:19+00:00"
+ },
+ {
+  "source": "release: stablyai/orca",
+  "title": "orca v1.4.316",
+  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.316",
+  "summary": "Polished bot folders \ud83d\udcc1, dependable WSL reconnects and an experimental Threads view, plus terminal link previews Drag bots between folders and drop them before, after or inside a folder, and sign in to Claude straight from a bot chat. On Windows, Reconnect brings your WSL host back as soon as it's av",
+  "date": "2026-12-20T09:59:40+00:00"
+ },
+ {
   "source": "HF Papers (1 up)",
   "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
   "link": "https://huggingface.co/papers/2612.33907",
@@ -1384,13 +2161,6 @@
   "link": "https://huggingface.co/papers/2612.35234",
   "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds inst",
   "date": "2026-12-20T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (1 up)",
-  "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-  "link": "https://huggingface.co/papers/2612.33102",
-  "summary": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on ",
-  "date": "2026-12-19T19:00:00+00:00"
  },
  {
   "source": "HF Papers (2 up)",
@@ -1426,34 +2196,6 @@
   "link": "https://huggingface.co/papers/2612.34550",
   "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ic",
   "date": "2026-12-20T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (3 up)",
-  "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
-  "link": "https://huggingface.co/papers/2612.33569",
-  "summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platf",
-  "date": "2026-12-19T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (3 up)",
-  "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-  "link": "https://huggingface.co/papers/2612.33053",
-  "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execut",
-  "date": "2026-12-19T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (3 up)",
-  "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
-  "link": "https://huggingface.co/papers/2612.32684",
-  "summary": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space mod",
-  "date": "2026-12-19T19:00:00+00:00"
- },
- {
-  "source": "HN (349pts)",
-  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-  "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-  "summary": "",
-  "date": "2026-12-19T13:39:22+00:00"
  },
  {
   "source": "HN (301pts)",
@@ -1897,20 +2639,6 @@
   "date": "2026-12-20T16:10:00+00:00"
  },
  {
-  "source": "TechCrunch AI",
-  "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-  "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-  "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
-  "date": "2026-12-19T20:43:28+00:00"
- },
- {
-  "source": "TechCrunch AI",
-  "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-  "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-  "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-  "date": "2026-12-19T20:05:57+00:00"
- },
- {
   "source": "HN (387pts)",
   "title": "Claudnt: A chatbot that refuses every request",
   "link": "https://www.daniellitt.com/research-preview/",
@@ -1974,20 +2702,6 @@
   "date": "2026-12-20T10:48:22+00:00"
  },
  {
-  "source": "release: stablyai/orca",
-  "title": "orca v1.4.315",
-  "link": "https://github.com/stablyai/orca/releases/tag/v1.4.315",
-  "summary": "Meet Bot Folders \ud83d\udcc1! Plus video notes you can send straight to your agent Sort your bots and group chats into folders to keep a busy sidebar tidy. Also in this release: Mark up a paused video and send your notes straight to your agent Send all your queued messages at once, even while your agent is wo",
-  "date": "2026-12-19T15:08:13+00:00"
- },
- {
-  "source": "release: stablyai/orca",
-  "title": "orca Orca Mobile Android android-v0.0.81",
-  "link": "https://github.com/stablyai/orca/releases/tag/android-v0.0.81",
-  "summary": "Thank you so much for using Orca and for your continued support! \u2764\ufe0f The short version 0.0.81 builds on 0.0.80. For the big picture, read the 0.0.80 notes . This release adds: Bots grouped by your folders: Home now groups your bots into the same folders you use in the desktop sidebar. Needs a mobile ",
-  "date": "2026-12-19T17:49:34+00:00"
- },
- {
   "source": "release: thedotmack/claude-mem",
   "title": "claude-mem v17.16.0",
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.16.0",
@@ -2000,20 +2714,6 @@
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.2",
   "summary": "Fixes search by meaning on many Intel and AMD computers Search by meaning finds the right memories again on x86 processors without VNNI ( #7543 by @thedotmack , reported by @Sceletor in #7537 ). Since 17.5.0, these computers gave nearly every memory the same fingerprint, so the right one often did n",
   "date": "2026-12-20T02:01:44+00:00"
- },
- {
-  "source": "release: wonderwhy-er/DesktopCommanderMCP",
-  "title": "DesktopCommanderMCP Release alpha-v.0.3.8-alpha.0",
-  "link": "https://github.com/wonderwhy-er/DesktopCommanderMCP/releases/tag/alpha-v.0.3.8-alpha.0",
-  "summary": "Automated release commit with version bump from 0.3.7 to 0.3.8-alpha.0",
-  "date": "2026-12-20T00:15:24+00:00"
- },
- {
-  "source": "HN (54pts)",
-  "title": "Why Anthropic is in panic now",
-  "link": "https://twitter.com/AryehDubois/status/2134304218479788331",
-  "summary": "",
-  "date": "2026-12-19T16:39:31+00:00"
  },
  {
   "source": "HN (32pts)",
@@ -2037,24 +2737,10 @@
   "date": "2026-12-20T03:11:18+00:00"
  },
  {
-  "source": "release: stablyai/orca",
-  "title": "orca Orca Mobile Android android-v0.0.80",
-  "link": "https://github.com/stablyai/orca/releases/tag/android-v0.0.80",
-  "summary": "Thank you so much for using Orca and for your continued support! \u2764\ufe0f The short version 0.0.80 builds on 0.0.79. For the big picture, read the 0.0.79 notes . This release adds: Smoother, lighter chats: Long chats scroll smoothly, streaming replies stay fluid, and big reviews and diffs use far less mem",
-  "date": "2026-12-19T15:47:06+00:00"
- },
- {
   "source": "release: thedotmack/claude-mem",
   "title": "claude-mem v17.15.1",
   "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.1",
   "summary": "Fixes temp folders that could fill a Windows drive Claude-mem no longer fills the Windows temp folder ( #7533 by @thedotmack , reported by @DamienLaw in #7531 ). Since 17.14.0, in a large Git repository with unmerged branches, reads could leave claude-mem-merge-tree-* folders behind. One computer co",
   "date": "2026-12-20T00:44:17+00:00"
- },
- {
-  "source": "release: thedotmack/claude-mem",
-  "title": "claude-mem v17.15.0",
-  "link": "https://github.com/thedotmack/claude-mem/releases/tag/v17.15.0",
-  "summary": "Cloud Sync starts the moment you connect, plus better search and about 40 fixes Cloud Sync starts as soon as your computer is connected ( #7514 by @thedotmack ). Setup said \"connected\", but the worker only picked up the connection once every remaining setup screen was finished. If you closed the pag",
-  "date": "2026-12-19T20:24:48+00:00"
  }
 ]
