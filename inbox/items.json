@@ -246,6 +246,20 @@
  },
  {
   "source": "InfoQ",
+  "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+  "link": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3. Its terminal performs comparably to Alacritty and Ghostty in vtebench tests. Extensions use a gRPC API. An optional contributor revenue-share program exists, but its terms are unfinished. Only Go and Python have first-class language support so far. By Olimpiu Pop",
+  "date": "2027-01-02T05:05:00+00:00"
+ },
+ {
+  "source": "InfoQ",
+  "title": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+  "link": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+  "summary": "Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications. Drawing from scaling Phoenix, she details how to design representative datasets, align LLM-as-judge prompts with human annotators, enforce custom guardrails, and close the feedback loop between development and production via canary releases and trace observability. By Clara Matos",
+  "date": "2027-01-01T11:00:00+00:00"
+ },
+ {
+  "source": "InfoQ",
   "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
   "link": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
   "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain. Users should check skill folders and rotate credentials. By Olimpiu Pop",
@@ -336,13 +350,6 @@
   "date": "2026-12-30T09:00:00+00:00"
  },
  {
-  "source": "InfoQ",
-  "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
-  "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "summary": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features are removed or missing. A December benchmark showed mixed results. By Daniel Curtis",
-  "date": "2026-12-30T07:52:00+00:00"
- },
- {
   "source": "ByteByteGo",
   "title": "The Hidden Infrastructure of the Internet",
   "link": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
@@ -357,7 +364,7 @@
   "date": "2026-12-30T16:31:00+00:00"
  },
  {
-  "source": "HN (621pts)",
+  "source": "HN (622pts)",
   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
   "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
   "summary": "",
@@ -371,14 +378,14 @@
   "date": "2026-12-30T18:09:34+00:00"
  },
  {
-  "source": "HN (420pts)",
+  "source": "HN (424pts)",
   "title": "Tell HN: You can't ever change your Anthropic email",
   "link": "https://news.ycombinator.com/item?id=51145835",
   "summary": "",
   "date": "2027-01-01T12:02:37+00:00"
  },
  {
-  "source": "HN (410pts)",
+  "source": "HN (411pts)",
   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
   "link": "https://twitter.com/thdxr/status/2138493207973376212",
   "summary": "",
@@ -420,25 +427,25 @@
   "date": "2026-12-31T06:05:19+00:00"
  },
  {
-  "source": "HN (1431pts)",
-  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-  "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-  "summary": "",
-  "date": "2026-12-30T04:39:27+00:00"
- },
- {
-  "source": "HN (1363pts)",
+  "source": "HN (1365pts)",
   "title": "Claude Sift Beacon Evidence",
   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "summary": "",
   "date": "2026-12-31T08:50:46+00:00"
  },
  {
-  "source": "HN (536pts)",
+  "source": "HN (542pts)",
   "title": "Ask HN: Good alternatives to Claude?",
   "link": "https://news.ycombinator.com/item?id=51139409",
   "summary": "",
   "date": "2026-12-31T22:05:00+00:00"
+ },
+ {
+  "source": "HN (296pts)",
+  "title": "Newer Claude seems more willing to implement user tracking",
+  "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+  "summary": "",
+  "date": "2027-01-01T16:38:30+00:00"
  },
  {
   "source": "HN (288pts)",
@@ -448,14 +455,7 @@
   "date": "2026-12-31T04:22:03+00:00"
  },
  {
-  "source": "HN (279pts)",
-  "title": "Newer Claude seems more willing to implement user tracking",
-  "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-  "summary": "",
-  "date": "2027-01-01T16:38:30+00:00"
- },
- {
-  "source": "HN (127pts)",
+  "source": "HN (128pts)",
   "title": "Unrequested \"safety\" changes by Claude",
   "link": "https://claude-safety-audit.hambonethewise.workers.dev",
   "summary": "",
@@ -476,7 +476,7 @@
   "date": "2026-12-30T12:10:02+00:00"
  },
  {
-  "source": "HN (1149pts)",
+  "source": "HN (1150pts)",
   "title": "How LLMs work, an intuitive and visual guide",
   "link": "https://www.jonathanlhuang.com/llms/",
   "summary": "",
@@ -497,14 +497,14 @@
   "date": "2026-12-31T11:11:00+00:00"
  },
  {
-  "source": "HN (77pts)",
+  "source": "HN (78pts)",
   "title": "Microsoft's AI Chief: 15 predictions for 2027",
   "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
   "summary": "",
   "date": "2026-12-31T16:34:00+00:00"
  },
  {
-  "source": "HN (126pts)",
+  "source": "HN (134pts)",
   "title": "Show HN: Big Wide \u2013 A social network built on RSS",
   "link": "https://bigwide.net/",
   "summary": "",
@@ -525,6 +525,13 @@
   "date": "2026-12-31T09:58:59+00:00"
  },
  {
+  "source": "HN (43pts)",
+  "title": "Gemini 4 Neon is in a sustained nerf",
+  "link": "https://www.nerfcheck.com",
+  "summary": "",
+  "date": "2027-01-02T01:39:18+00:00"
+ },
+ {
   "source": "HN (54pts)",
   "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
   "link": "https://henrygetz.github.io/PhotoBomb3D/",
@@ -532,14 +539,14 @@
   "date": "2027-01-01T06:00:27+00:00"
  },
  {
-  "source": "HN (382pts)",
+  "source": "HN (488pts)",
   "title": "Ask HN: What tools are you using to avoid AI lock in?",
   "link": "https://news.ycombinator.com/item?id=51147014",
   "summary": "",
   "date": "2027-01-01T14:12:19+00:00"
  },
  {
-  "source": "HN (31pts)",
+  "source": "HN (38pts)",
   "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
   "link": "https://news.ycombinator.com/item?id=51153304",
   "summary": "",
@@ -560,14 +567,14 @@
   "date": "2027-01-01T11:50:41+00:00"
  },
  {
-  "source": "HN (893pts)",
+  "source": "HN (895pts)",
   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
   "link": "https://news.ycombinator.com/item?id=51139671",
   "summary": "",
   "date": "2026-12-31T22:33:02+00:00"
  },
  {
-  "source": "HN (157pts)",
+  "source": "HN (158pts)",
   "title": "Tell HN: Today I have some hope about programming",
   "link": "https://news.ycombinator.com/item?id=51142125",
   "summary": "",
@@ -593,13 +600,6 @@
   "link": "https://github.com/78/xiaozhi-esp32/releases/tag/v2.8.1",
   "summary": "205 firmware variants for 170 board directories, built with ESP-IDF 6.1.0. Source: 5575c3dcd40fa311b4149ad52e4729f7664e4c84 . Build and validation . Each firmware ZIP contains merged-binary.bin . SHA-256 checksums and the complete variant manifest are attached. Builds and package checks do not repla",
   "date": "2026-12-31T07:46:53+00:00"
- },
- {
-  "source": "release: BerriAI/litellm",
-  "title": "litellm v1.117.0-rc.1",
-  "link": "https://github.com/BerriAI/litellm/releases/tag/v1.117.0-rc.1",
-  "summary": "Verify this release cosign verify \\ --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\ --certificate-oidc-issuer https://token.actions.githubusercontent.com \\ ghcr.io/berriai/litellm:v1.117.0-rc.1 Same command for the docker.io/litellm/",
-  "date": "2026-12-30T04:36:34+00:00"
  },
  {
   "source": "release: BerriAI/litellm",
@@ -652,6 +652,13 @@
  },
  {
   "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent canary canary.20270102T064450Z-v1.1.3",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270102T064450Z-v1.1.3",
+  "summary": "Hermes Agent v1.1.3+canary.20270102T064450Z (canary.20270102T064450Z-v1.1.3) Release Date: January 02, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manu",
+  "date": "2027-01-02T07:20:11+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
   "title": "hermes-agent Hermes Agent v1.1.3",
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3",
   "summary": "Hermes Agent v1.1.3 Release Date: January 1, 2027 Patch release. This tag rolls up the 1,691 PRs merged since v1.1.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curat",
@@ -670,13 +677,6 @@
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T192859Z-v1.1.3",
   "summary": "Hermes Agent v1.1.3+canary.20270101T192859Z (canary.20270101T192859Z-v1.1.3) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manu",
   "date": "2027-01-01T20:05:42+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent Hermes Agent canary canary.20270101T064715Z-v1.1.2",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
-  "summary": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manu",
-  "date": "2027-01-01T07:22:21+00:00"
  },
  {
   "source": "release: PrefectHQ/fastmcp",
@@ -907,7 +907,7 @@
   "title": "mlflow Model Catalog",
   "link": "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest",
   "summary": "Per-provider model catalog files. Updated weekly by CI.",
-  "date": "2027-01-02T03:53:35+00:00"
+  "date": "2027-01-02T07:49:03+00:00"
  },
  {
   "source": "release: modelcontextprotocol/servers",
@@ -1050,13 +1050,6 @@
   "date": "2026-12-30T17:36:02+00:00"
  },
  {
-  "source": "release: walidboulanouar/freefall",
-  "title": "freefall Freefall v0.5.0",
-  "link": "https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0",
-  "summary": "Freefall v0.5.0 shows when you share your whole screen and checks more carefully before reporting success. On six Macs, it completed 380 of 412 runs and reported success incorrectly once. Download Freefall v0.5.0 from GitHub Releases Whole-screen sharing and consent Choose Share whole screen & keep ",
-  "date": "2026-12-30T07:08:53+00:00"
- },
- {
   "source": "release: xerj-org/xerj",
   "title": "xerj XERJ v1.0.0-rc.108",
   "link": "https://github.com/xerj-org/xerj/releases/tag/v1.0.0-rc.108",
@@ -1069,6 +1062,76 @@
   "link": "https://github.com/xerj-org/xerj/releases/tag/mcpb-v1.0.0-rc.108",
   "summary": "Cross-platform MCPB bundle (spec 0.3) for v1.0.0-rc.108 , referenced by server.json ( io.github.xerj-org/xerj ).",
   "date": "2027-01-02T00:37:07+00:00"
+ },
+ {
+  "source": "HF Papers (28 up)",
+  "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+  "link": "https://huggingface.co/papers/2612.49973",
+  "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge re",
+  "date": "2026-12-30T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (2 up)",
+  "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+  "link": "https://huggingface.co/papers/2612.51060",
+  "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stud",
+  "date": "2026-12-30T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (22 up)",
+  "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+  "link": "https://huggingface.co/papers/2612.51119",
+  "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen",
+  "date": "2026-12-30T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (2 up)",
+  "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+  "link": "https://huggingface.co/papers/2612.50249",
+  "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressi",
+  "date": "2026-12-30T19:00:00+00:00"
+ },
+ {
+  "source": "HF Papers (38 up)",
+  "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+  "link": "https://huggingface.co/papers/2612.51192",
+  "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined vide",
+  "date": "2026-12-30T19:00:00+00:00"
+ },
+ {
+  "source": "HF model (15 dl)",
+  "title": "New on the Hub: riverai-org/River-1-Base",
+  "link": "https://huggingface.co/riverai-org/River-1-Base",
+  "summary": "pipeline: text-generation. tags: transformers, safetensors, river_1, text-generation, custom_code",
+  "date": "2026-12-31T02:52:44+00:00"
+ },
+ {
+  "source": "HF model (98 dl)",
+  "title": "New on the Hub: Agnes-AI/Agnes-3.1-Flash",
+  "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, agnes_moe, text-generation, agnes-ai, conversational",
+  "date": "2026-12-31T09:49:16+00:00"
+ },
+ {
+  "source": "HF model (65 dl)",
+  "title": "New on the Hub: Agnes-AI/Agnes-3.1-Pro",
+  "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, agnes_pro, text-generation, agnes-ai, conversational",
+  "date": "2026-12-31T09:50:00+00:00"
+ },
+ {
+  "source": "HF model (0 dl)",
+  "title": "New on the Hub: ByteDance/DreamLite2",
+  "link": "https://huggingface.co/ByteDance/DreamLite2",
+  "summary": "pipeline: text-to-image. tags: diffusers, safetensors, Text-to-Image, Diffusers, Safetensors, DreamLite2MobilePipeline",
+  "date": "2026-12-30T12:01:33+00:00"
+ },
+ {
+  "source": "release: NousResearch/hermes-agent",
+  "title": "hermes-agent Hermes Agent canary canary.20270101T064715Z-v1.1.2",
+  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
+  "summary": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manu",
+  "date": "2027-01-01T07:22:21+00:00"
  },
  {
   "source": "arXiv",
@@ -1372,62 +1435,6 @@
   "date": "2027-01-01T00:00:00-05:00"
  },
  {
-  "source": "HF Papers (28 up)",
-  "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
-  "link": "https://huggingface.co/papers/2612.49973",
-  "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge re",
-  "date": "2026-12-30T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (2 up)",
-  "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-  "link": "https://huggingface.co/papers/2612.51060",
-  "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this stud",
-  "date": "2026-12-30T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (22 up)",
-  "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-  "link": "https://huggingface.co/papers/2612.51119",
-  "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen",
-  "date": "2026-12-30T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (2 up)",
-  "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-  "link": "https://huggingface.co/papers/2612.50249",
-  "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressi",
-  "date": "2026-12-30T19:00:00+00:00"
- },
- {
-  "source": "HF Papers (36 up)",
-  "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-  "link": "https://huggingface.co/papers/2612.51192",
-  "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined vide",
-  "date": "2026-12-30T19:00:00+00:00"
- },
- {
-  "source": "HF model (15 dl)",
-  "title": "New on the Hub: riverai-org/River-1-Base",
-  "link": "https://huggingface.co/riverai-org/River-1-Base",
-  "summary": "pipeline: text-generation. tags: transformers, safetensors, river_1, text-generation, custom_code",
-  "date": "2026-12-31T02:52:44+00:00"
- },
- {
-  "source": "HF model (98 dl)",
-  "title": "New on the Hub: Agnes-AI/Agnes-3.1-Flash",
-  "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
-  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, agnes_moe, text-generation, agnes-ai, conversational",
-  "date": "2026-12-31T09:49:16+00:00"
- },
- {
-  "source": "HF model (65 dl)",
-  "title": "New on the Hub: Agnes-AI/Agnes-3.1-Pro",
-  "link": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
-  "summary": "pipeline: image-text-to-text. tags: transformers, safetensors, agnes_pro, text-generation, agnes-ai, conversational",
-  "date": "2026-12-31T09:50:00+00:00"
- },
- {
   "source": "HN (117pts)",
   "title": "We exposed customer account details on December 30",
   "link": "https://37signals.com/notice/2026-12-30/post-mortem",
@@ -1447,20 +1454,6 @@
   "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
   "summary": "Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2) Release Date: December 31, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (man",
   "date": "2026-12-31T07:30:29+00:00"
- },
- {
-  "source": "release: NousResearch/hermes-agent",
-  "title": "hermes-agent Hermes Agent canary canary.20261230T064714Z-v1.1.2",
-  "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
-  "summary": "Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2) Release Date: December 30, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (man",
-  "date": "2026-12-30T07:24:50+00:00"
- },
- {
-  "source": "release: Significant-Gravitas/AutoGPT",
-  "title": "AutoGPT \ud83d\ude80 AutoGPT Platform v0.12.29",
-  "link": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.29",
-  "summary": "\ud83d\udee0\ufe0f For self-hosters and developers The backend now uses pyarrow 26.0.1. There are no database or configuration changes ( #18913 , @ntindle ) \ud83c\udf89 Thanks to our contributors @ntindle Full Changelog: autogpt-platform-beta-v0.12.28...autogpt-platform-beta-v0.12.29 \ud83d\udcdd Feedback and issues If you encounter an",
-  "date": "2026-12-30T05:44:54+00:00"
  },
  {
   "source": "release: apache/airflow",
@@ -1981,20 +1974,6 @@
   "date": "2026-12-30T13:00:22+00:00"
  },
  {
-  "source": "release: ruvnet/ruflo",
-  "title": "ruflo v3.88.5 \u2014 AutoMemory with a global install, distill DB paths, quieter stdio MCP",
-  "link": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.5",
-  "summary": "What's fixed AutoMemory works with a globally installed ruflo. With npm i -g ruflo and a fresh worktree, the session-start import reported self-learning imports as disabled because it never looked in the global install. It now also checks NPM_CONFIG_PREFIX and node's own global prefix, and remembers",
-  "date": "2026-12-30T07:38:33+00:00"
- },
- {
-  "source": "release: ruvnet/ruflo",
-  "title": "ruflo v3.88.4 \u2014 hook, gateway and memory reliability fixes",
-  "link": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.4",
-  "summary": "What's fixed Hooks no longer drop an event when stdin is briefly not ready. The Claude Code hook script retries a non-blocking read for a short time and treats end-of-input as the end, instead of losing the event ( #5532 ). The x-gateway can't be filled up by clients that leave mid-handshake. An upg",
-  "date": "2026-12-30T04:55:55+00:00"
- },
- {
   "source": "release: stablyai/orca",
   "title": "orca Orca Mobile Android android-v0.0.89",
   "link": "https://github.com/stablyai/orca/releases/tag/android-v0.0.89",
@@ -2044,265 +2023,6 @@
   "date": "2026-12-30T11:16:49+00:00"
  },
  {
-  "source": "arXiv",
-  "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
-  "link": "https://arxiv.org/abs/2612.46020",
-  "summary": "Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten. We propose ToNiC (Tone-Noise Correction), a forward loss correction applied to the tonal tier of a CTC recogniser, whose noise channel is estimated",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "UniDiar: Joint Diarization of Speakers and Anonymous Sound Events",
-  "link": "https://arxiv.org/abs/2612.46179",
-  "summary": "We study how to track individual speakers and recurring non-speech sounds in a conversation without speaker enrollment or a predefined event vocabulary. Within each window, we group speech intervals by speaker and non-speech intervals by sound category. We introduce UniDiar, which predicts both sets of anonymous tracks from single-channel audio. Speaker and event queries interact in a shared decod",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "RAPTORS: Overlap-aware Speech-augmented Language Modeling for Speaker Diarization and Recognition via Overlap Event Vector",
-  "link": "https://arxiv.org/abs/2612.46221",
-  "summary": "Speaker diarization and recognition (SDR) aims to jointly determine 'who spoke when and what was said,' figuring prominently in conversational speech. Recent advances in large language models (LLMs) have catalyzed the development of unified speech-language models (SLMs), recasting SDR into next-word prediction. Despite impressive progress, the performance of SLM-based SDR models remains capped in ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech",
-  "link": "https://arxiv.org/abs/2612.46294",
-  "summary": "Streaming text-to-speech (TTS) and speech-output omni-modal serving balances time-to-first-audio (TTFA) and playback-continuity service-level objectives (SLOs) against per-GPU goodput. Unlike text generation, where prefill produces the first token, typical streaming TTS runs several autoregressive (AR) decode steps before the vocoder emits the first audio chunk, whereas subsequent decode steps onl",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-  "link": "https://arxiv.org/abs/2612.46430",
-  "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
-  "link": "https://arxiv.org/abs/2612.46803",
-  "summary": "Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-  "link": "https://arxiv.org/abs/2612.45556",
-  "summary": "This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for valid",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
-  "link": "https://arxiv.org/abs/2612.45641",
-  "summary": "Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second, open-weight model: 28,500 graded conversations in a",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
-  "link": "https://arxiv.org/abs/2612.45789",
-  "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
-  "link": "https://arxiv.org/abs/2612.45906",
-  "summary": "Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures. Authorizing these actions requires tracking prior approvals, protected data accesses, and cumulative resource use. However, the relevant history depends on each policy's logical authorization scope, which may not align with runtime session or",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
-  "link": "https://arxiv.org/abs/2612.45911",
-  "summary": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory for",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-  "link": "https://arxiv.org/abs/2612.46406",
-  "summary": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decision models. We present SPOF-Bench, an open deterministic underwriting benchmark over hidden two- and",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
-  "link": "https://arxiv.org/abs/2612.46899",
-  "summary": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For ea",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry",
-  "link": "https://arxiv.org/abs/2612.38047",
-  "summary": "Agents now hire and pay other agents, yet a new identity costs at most a few cents, so the exposure a platform gives newcomers can be obtained repeatedly. We study how reputation can coordinate such markets, with a proof, simulations seeded by the graph of REP Web, a 35,991-account attestation platform, evidence from 3.4 million registered accounts of a REP mini-app and 1.23 million public ERC-800",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
-  "link": "https://arxiv.org/abs/2612.45692",
-  "summary": "Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they modify. Existing guardrails typically enforce safety specifications over simplified views of application state, which may omit relationships needed to enforce them correctly. This can cause guardrails to ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Behavioral Control and Capability Transfer with Closed-Form Weight Edits in Language Models",
-  "link": "https://arxiv.org/abs/2612.45750",
-  "summary": "A closed-form weight edit can change a model's decisions. Does it also improve the outcome? We compute edits from activations by projection or constrained regression. On Qwen3.8-27B, two policies shared one output direction per layer. Together they raised the decline rate on fresh medication-dosing requests from 2.3% to 83.7% and lowered it on a previously used benign set from 68.3% to 5.5%. We me",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
-  "link": "https://arxiv.org/abs/2612.45942",
-  "summary": "An LLM-based safety guardrail can recognize risk in its intermediate layers yet make the wrong final decision. We call this late-layer decision instability and distinguish two forms. Later layers may overturn a correct judgment and sustain that reversal through the final layer, or they may amplify an existing error. We observe sustained reversal in all ten guardrails we test and error amplificatio",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
-  "link": "https://arxiv.org/abs/2612.46006",
-  "summary": "Applications built on Vision-Language Models (VLMs) often rely on untrusted external images to support user tasks, making them vulnerable to visual indirect prompt injection (IPI), in which malicious instructions embedded in images may hijack model behavior. However, existing defenses struggle to cope with increasingly visually concealed attacks or incur substantial inference cost. To address thes",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-  "link": "https://arxiv.org/abs/2612.46389",
-  "summary": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an attacker-controlled deletion primitive. An adaptive attacker places a mild trigger near a value they cannot modify directly. When the sanitize",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
-  "link": "https://arxiv.org/abs/2612.46545",
-  "summary": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unauthorized attempts when OS permissions prevent realized harm. To evaluate agent behav",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-  "link": "https://arxiv.org/abs/2612.47121",
-  "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privac",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
-  "link": "https://arxiv.org/abs/2612.45628",
-  "summary": "Language models are increasingly used as judges of whether a text carries new information, or originality. We report ten preregistered experiments on such LLM-as-a-judge novelty scores, built on a bank of true, unpublished quantitative findings whose absence from the web holds by construction. When surface specificity is matched, a forced-choice judge separates generic claims from genuinely novel ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
-  "link": "https://arxiv.org/abs/2612.46110",
-  "summary": "Evaluating open-ended responses is central to LLM-as-a-Judge systems, process reward modeling, and educational grading. Valid answers can differ in both reasoning and content: a student may pose a different valid question about a chart, defend an unexpected position, or identify only one of two emotions in a poem. Comparing the response with a single solution cannot reliably distinguish these case",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports",
-  "link": "https://arxiv.org/abs/2612.46721",
-  "summary": "Vast intelligence archives make analogical recall a hard problem for both humans and machines. Humans tend to retrieve cases by superficial features instead of relational structures like modus operandi (MO). This paper presents a two-stage pipeline, modeled on MAC/FAC, over a synthetic criminal intelligence corpus, and tests whether machines perpetuate that human bias and whether LLMs can recover ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
-  "link": "https://arxiv.org/abs/2612.46405",
-  "summary": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
-  "link": "https://arxiv.org/abs/2612.45573",
-  "summary": "KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task performance score, a.k.a. the task score. We present BRACE-KV, a framework that selects a cache budget for each request whi",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
-  "link": "https://arxiv.org/abs/2612.45583",
-  "summary": "Large language models (LLMs) are increasingly used in long-context applications, such as code understanding, document analysis, and agents. In long-context inference, the key-value (KV) cache becomes the bottleneck of both GPU memory and decoding speed. Existing optimizations for long-context inference cannot achieve low GPU memory, high speed, and high accuracy at the same time. We present CacheS",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-  "link": "https://arxiv.org/abs/2612.45943",
-  "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer fro",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
-  "link": "https://arxiv.org/abs/2612.45999",
-  "summary": "Two-bit key-value (KV) cache quantization commonly applies one reconstruction codebook to all models, although the codebook that minimizes language-model loss can differ between keys and values and across model families. This paper studies an offline procedure that assigns each model a single fixed pair of key and value codebooks. The pair is chosen from a small candidate set by minimizing the joi",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "FLASHLight: Preserving Accepted Prefixes in Low-Bit Speculative Decoding",
-  "link": "https://arxiv.org/abs/2612.46042",
-  "summary": "Target quantization accelerates speculative verification, making draft execution cost increasingly important. W4A4 drafting reduces this cost, but lower verifier agreement can offset the gain. On DFlash and DSpark, the conditional-acceptance gap to a 16-bit draft widens toward later positions even under basis-consistent rotation-based PTQ (Aligned PTQ). We call this phenomenon quantization-induced",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-  "link": "https://arxiv.org/abs/2612.46239",
-  "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping als",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
-  "link": "https://arxiv.org/abs/2612.46264",
-  "summary": "Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving. Generating each token requires rescanning the growing key-value (KV) cache, placing high demands on memory bandwidth and matrix computation efficiency. Servers equipped with the Arm Scalable Matrix Extension (SME) and multiple high-bandwidth memory (HBM) domains combine high band",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
-  "link": "https://arxiv.org/abs/2612.46444",
-  "summary": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes the drafter difficult to reuse when the target changes. LoRA adaptation shifts these features, and ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
-  "link": "https://arxiv.org/abs/2612.46468",
-  "summary": "AI agents on Internet of Things (IoT) devices increasingly pair an always-on small language model (SLM) with on-demand large language models (LLMs) at the edge or in the cloud. Evaluating these agents requires more than model accuracy because their practical value depends on task success, end-to-end latency, device energy, transmitted bytes, monetary cost, resilience to intermittent connectivity, ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
-  "link": "https://arxiv.org/abs/2612.46493",
-  "summary": "Looped language models scale effective depth and latent reasoning by reusing shared Transformer blocks, but sequential per-token recurrence severely bottlenecks autoregressive decoding. Self-speculative decoding pipelines candidate tokens across positions and depths; however, indiscriminately expanding execution batches wastes compute on rejected branches and inflates per-step latency. We propose ",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "When Mismatches Overlap: Concurrent Verification for Speculative Decoding",
-  "link": "https://arxiv.org/abs/2612.46503",
-  "summary": "Speculative decoding (SD) accelerates large language model inference by verifying multiple draft tokens in a single target-model pass. Strict verification stops at the first mismatch and discards all remaining drafts, even though the target model has already computed predictions for later positions. Deferred verification addresses this waste by treating subsequent target outputs as evidence: inste",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
-  "source": "arXiv",
-  "title": "DStream: Parallel Speculative Decoding with Streaming Target Features",
-  "link": "https://arxiv.org/abs/2612.46599",
-  "summary": "Parallel drafters accelerate speculative decoding by predicting multiple tokens in one forward pass. However, accuracy declines at later positions, and early errors can block the acceptance of subsequent correct tokens. Iterative refinement can address both issues, but each additional pass incurs latency. We introduce DStream, a parallel speculative decoding framework that exploits the progressive",
-  "date": "2026-12-30T00:00:00-05:00"
- },
- {
   "source": "release: infiniflow/ragflow",
   "title": "ragflow dev-20261230-8",
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261230-8",
@@ -2315,20 +2035,6 @@
   "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261230-7",
   "summary": "fix(ingestion): handle chunk normalization errors in the embedding ca\u2026",
   "date": "2026-12-30T08:03:05+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261230-6",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261230-6",
-  "summary": "fix(sdk): send list_memory owner filter as owner_ids ( #24443 )",
-  "date": "2026-12-30T07:25:15+00:00"
- },
- {
-  "source": "release: infiniflow/ragflow",
-  "title": "ragflow dev-20261230-5",
-  "link": "https://github.com/infiniflow/ragflow/releases/tag/dev-20261230-5",
-  "summary": "refactor(chunk): support independently stored JSON object fields ( #24 \u2026",
-  "date": "2026-12-30T05:36:50+00:00"
  },
  {
   "source": "release: n8n-io/n8n",
